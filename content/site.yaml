@@ -1,0 +1,46 @@
+# 全站配置：站名、简介、导航与界面文案集中在此。
+# 改这里即可，无需改模板。
+
+title: 投资大师档案
+title_en: Investor Archive
+# 一句话定位，用于页眉下方、搜索结果描述与分享卡片
+tagline: 已故与在世投资人的长期档案
+description: 收录已故与在世投资人的生平、理念、语录、经历与来源。条目按模块编订，随馆藏稿陆续刊出，每条记录标明出处。
+lang: zh-CN
+
+# 线上地址（不含末尾斜杠）。用 GitHub Actions 部署时会自动以仓库的 Pages 地址覆盖。
+url: https://example.github.io/investor-archive
+
+# 创刊时间，仅用于页脚题记
+founded: 2026 年 12 月
+
+nav:
+  - label: 名录
+    url: /people/
+  - label: 索引
+    url: /indexes/
+  - label: 凡例
+    url: /about/
+  - label: 刊记
+    url: /changelog/
+
+home:
+  # 首页名录最多展示的人数；更多时引导至完整名录
+  roster_limit: 24
+  # 首页刊记展示条数
+  changelog_limit: 4
+  lead: 一座长期经营的档案。每位人物一个条目，条目由模块组成，模块由一条条可考的记录组成；新稿到来，便一块一块补上。
+
+directory:
+  # 名录人数达到此值时按姓名首字母分组
+  group_threshold: 16
+
+# 界面文案。空位一律用邀请式口吻，像刊物预告下一期。
+copy:
+  forthcoming_mark: 敬请期待
+  forthcoming_default: 本栏随馆藏稿陆续刊出。
+  section_forthcoming: 本栏记录陆续刊出。
+  roster_forthcoming_title: 首批人物条目编订中
+  roster_forthcoming_text: 名录只收已决定收录的人物。首批条目确认后将在此刊出，并记入刊记。
+  view_all: 查看全部
+  back_to_top: 回到页首
