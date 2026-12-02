@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+permalink: /indexes/eras/
+title: 年代
+description: 按出生年代排列投资大师档案已收录的人物。
+---
+{%- import "macros/archive.njk" as a with context -%}
+<header class="page-head wrap">
+  <nav class="crumbs" aria-label="位置"><ol><li><a href="/">首页</a></li><li><a href="/indexes/">索引</a></li><li aria-current="page">年代</li></ol></nav>
+  <h1>年代</h1>
+  <p class="lead">按出生年代排列已收录人物。生年经确认后，人物自动归入相应年代。</p>
+</header>
+<div class="wrap">
+  <section class="band" aria-label="年代">
+    {%- if archive.eras.length %}
+    {%- for era in archive.eras %}
+    <div class="index-group" id="d{{ era.decade }}">
+      <h2>{{ era.label | nums | safe }}</h2>
+      <ol class="roster-list">{% for p in era.people %}{{ a.rosterRow(p) }}{% endfor %}</ol>
+    </div>
+    {%- endfor %}
+    {%- else %}
+    {{ a.forthcoming("年代索引将随人物条目的刊出自动生成。", [], archive.site.copy.forthcoming_default, "large") }}
+    {%- endif %}
+  </section>
+</div>
