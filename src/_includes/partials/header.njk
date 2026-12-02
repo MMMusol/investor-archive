@@ -7,8 +7,8 @@
     </a>
     {%- if site.credit %}
     <a class="credit" href="{{ site.credit.url }}" rel="noopener" lang="en">
-      <img class="credit-avatar" src="{{ site.credit.avatar }}" alt="{{ site.credit.avatar_alt }}" width="24" height="24">
       <span class="credit-text"><span class="credit-label">{{ site.credit.label }}</span><span class="credit-sep" aria-hidden="true">·</span><span class="credit-handle">{{ site.credit.platform }}: {{ site.credit.handle }}</span></span>
+      <img class="credit-avatar" src="{{ site.credit.avatar }}?v={{ buildTime | version }}" alt="{{ site.credit.avatar_alt }}" width="26" height="26" style="width:26px;height:26px;border-radius:50%;display:inline-block">
     </a>
     {%- endif %}
     <nav class="site-nav" aria-label="主导航">
