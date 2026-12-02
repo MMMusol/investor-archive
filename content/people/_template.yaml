@@ -1,0 +1,150 @@
+# ==========================================================================
+#  人物条目模板 · 复制本文件以新增一位人物
+# --------------------------------------------------------------------------
+#  1. 复制为 content/people/<slug>.yaml，例如 warren-buffett.yaml
+#     文件名即网址：/people/warren-buffett/ ；只用小写字母、数字、连字符。
+#  2. 只填已经确认的内容。没有的字段整行删除或留空，页面会自动处理：
+#     - 人物信息栏缺项不显示；
+#     - 模块、栏目没有记录时，以「敬请期待」呈现。
+#  3. 以下划线开头的文件（如本文件）不参与构建，可当作草稿区。
+#  4. 改完运行 npm run check 校验，再 npm start 本地预览。
+#
+#  事实、语录、日期、数字、出处只来自馆藏稿或明确给定的材料。
+# ==========================================================================
+
+# ---------- 人物信息（卷首） ----------
+name:
+  zh: ""            # 中文名，例：沃伦·巴菲特（间隔号用 ·）
+  en: ""            # 英文名，例：Warren Buffett
+  original: ""      # 原文姓名（非英文时），可省略
+
+no:                 # 馆藏编号（整数），决定名录次序；定下后不要改
+listed: true        # false = 页面照常生成，但不进入名录与索引
+status:             # living（在世）| deceased（已故）；不确定就留空
+born:
+  date: ""          # "1930" 或 "1930-08" 或 "1930-08-30"，照稿填写
+  place: ""
+died:
+  date: ""
+  place: ""
+nationality: ""
+roles: []           # 身份，例：[投资人, 基金管理人]
+summary: ""         # 一句话简述：用于名录与卷首导语，依稿照录
+topics: []          # 主题 id，须先登记于 content/topics.yaml
+sort_key: ""        # 名录排序键（可省略，默认用英文名）
+updated: ""         # 条目最近更新日期 YYYY-MM-DD
+
+# 肖像（可省略；省略时卷首只排文字，不留灰块）
+# portrait:
+#   src: people/<slug>/portrait.jpg   # 放在 content/media/ 下的相对路径
+#   alt: ""                           # 必填：图片替代文本
+#   caption: ""
+#   credit: ""                        # 图像来源 / 摄影者
+#   source_url: ""
+#   license: ""
+
+# ---------- 模块 ----------
+# 模块 id 与顺序由 content/modules.yaml 决定；这里只写已有内容的部分。
+# 没写到的模块，页面上自动以「敬请期待」出现在原位。
+#
+# 每个模块可用的字段：
+#   intro        模块导语（Markdown）
+#   body         模块正文（Markdown，主要用于 prose 类模块，如简介）
+#   sections     栏目列表；每个栏目：id、title、title_en、period、intro、body、entries
+#   entries      不分栏时直接挂记录
+#   forthcoming  覆盖本模块的预告语（空位时显示）
+#   hidden       true = 结构保留、页面暂不展开
+#   inline_limit 人物页最多内联几条，余下在模块独立页
+#
+# 每条记录都必须有 id（小写字母、数字、连字符），它就是这条记录的永久锚点。
+# 任一记录、栏目、模块写 draft: true，即保留在文件中但不上线。
+
+modules:
+
+  # 简介 · prose ------------------------------------------------------------
+  overview:
+    body: |
+
+  # 生平 · timeline：按时期分栏，栏目下是一条条事件 ---------------------------
+  life:
+    sections:
+      # - id: early-years
+      #   title: 早年
+      #   period: "1930–1950"
+      #   intro: ""
+      #   entries:
+      #     - id: born
+      #       date: ""            # 事件日期，照稿
+      #       end: ""             # 起止型事件的结束日期（可省略）
+      #       title: ""
+      #       body: ""            # Markdown
+      #       place: ""
+      #       sources: []         # 引用来源模块中的来源 id，例：[letter-1965]
+
+  # 理念与方法 · principles ---------------------------------------------------
+  philosophy:
+    sections:
+      # - id: core
+      #   title: ""
+      #   entries:
+      #     - id: ""
+      #       title: ""           # 一条理念的标题
+      #       body: ""            # 阐释（依稿）
+      #       sources: []
+      #       quotes: []          # 相关语录 id（可省略）
+
+  # 语录 · quotes：按主题或出处分栏 --------------------------------------------
+  quotes:
+    sections:
+      # - id: on-risk
+      #   title: ""
+      #   entries:
+      #     - id: ""
+      #       text: ""            # 页面主文（中文译文，或原文照录）
+      #       original: ""        # 原文（可省略）
+      #       lang: en            # 原文语言；无 original 时指 text 的语言
+      #       translator: ""      # 译者；本站自译写「本站译」
+      #       source: ""          # 必填：来源 id；或内联 { title, url, publisher, date }
+      #       locator: ""         # 页码、段落、时间点
+      #       date: ""
+      #       context: ""         # 语境说明（可省略）
+      #       topics: []
+
+  # 经历与作品 · works ---------------------------------------------------------
+  works:
+    sections:
+      # - id: books
+      #   title: 著作
+      #   entries:
+      #     - id: ""
+      #       title: ""
+      #       title_original: ""
+      #       kind: ""            # 著作 / 信件 / 机构 / 基金 / 经历……
+      #       date: ""
+      #       publisher: ""
+      #       description: ""
+      #       url: ""             # 官方或原始页面
+      #       sources: []
+
+  # 来源 · sources：一手文献优先 ----------------------------------------------
+  sources:
+    sections:
+      # - id: primary
+      #   title: 一手文献
+      #   entries:
+      #     - id: ""              # 其他记录用这个 id 引用本条
+      #       title: ""
+      #       title_original: ""
+      #       author: ""
+      #       publisher: ""
+      #       date: ""
+      #       url: ""             # 原始页面
+      #       archive_url: ""     # 存档链接（可省略）
+      #       kind: ""            # 股东信 / 演讲 / 访谈 / 报道……
+      #       primary: true       # 一手来源
+      #       accessed: ""        # 访问日期 YYYY-MM-DD
+      #       note: ""
+      # - id: speeches
+      #   title: 演讲与访谈
+      # - id: reports
+      #   title: 报道与研究
