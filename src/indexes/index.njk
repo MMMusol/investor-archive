@@ -1,0 +1,37 @@
+---
+layout: layouts/base.njk
+permalink: /indexes/
+title: 索引
+description: 按来源、主题与年代检索档案。索引随条目增长自动生成。
+---
+{%- set topicCount = 0 -%}
+{%- for t in archive.topics %}{% if t.people.length or t.entries.length %}{% set topicCount = topicCount + 1 %}{% endif %}{% endfor -%}
+{%- set items = [
+  { url: "/indexes/sources/", title: "来源总目", en: "Sources", desc: "汇集各条目所据的全部文献，按人物排列，一手来源标出。", count: archive.sourceCount, unit: "条" },
+  { url: "/indexes/topics/", title: "主题", en: "Topics", desc: "按主题词把散在各条目中的理念、语录与经历聚到一处。", count: topicCount, unit: "个主题" },
+  { url: "/indexes/eras/", title: "年代", en: "Eras", desc: "按出生年代排列已收录人物，看一代代投资人的前后承接。", count: archive.eras.length, unit: "个年代" }
+] -%}
+<header class="page-head wrap">
+  <p class="eyebrow"><span class="smallcaps" lang="en">Indexes</span></p>
+  <h1>索引</h1>
+  <p class="lead">索引由条目自动生成：条目每增补一条记录，相应的索引随之更新。</p>
+</header>
+<div class="wrap">
+  <section class="band" aria-label="索引列表">
+    <ul class="index-list">
+      {%- for it in items %}
+      <li>
+        <a href="{{ it.url }}">
+          <span class="i-title">{{ it.title }}<span class="smallcaps" lang="en">{{ it.en }}</span></span>
+          <span class="i-desc">{{ it.desc }}</span>
+          {%- if it.count %}
+          <span class="i-state"><span class="num">{{ it.count }}</span> {{ it.unit }}</span>
+          {%- else %}
+          <span class="i-state is-forthcoming">{{ archive.site.copy.forthcoming_mark }}</span>
+          {%- endif %}
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+</div>
