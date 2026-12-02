@@ -1,0 +1,11 @@
+# 主题词表：受控词汇，供人物与记录的 topics 字段引用。
+# 先在此登记，再在内容文件中使用 id。词表为空时，主题索引以「敬请期待」呈现。
+#
+# 示例（取消注释即可启用）：
+# topics:
+#   - id: value-investing
+#     title: 价值投资
+#     title_en: Value Investing
+#     description: 一句话说明本主题收录什么。
+
+topics: []
