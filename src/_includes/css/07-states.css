@@ -1,0 +1,50 @@
+/* =========================================================
+   07 · 空位：「敬请期待」
+   空位与已刊内容同样完整：有标题、有说明、有节奏。
+   语气是预告，不是进度条。
+   ========================================================= */
+.forthcoming { max-width: var(--measure); }
+.fc-desc { color: var(--ink-2); }
+.fc-plan {
+  margin-top: var(--s4);
+  font-size: var(--fs-small);
+  color: var(--ink-2);
+  line-height: 1.8;
+}
+.fc-plan .fc-label { color: var(--ink-3); letter-spacing: 0.08em; margin-right: 0.8em; }
+.fc-plan .fc-item + .fc-item::before { content: "·"; margin: 0 0.6em; color: var(--ink-3); }
+
+.fc-mark {
+  position: relative;
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: var(--s1) var(--s4);
+}
+.fc-mark::before {
+  content: "";
+  position: absolute; top: 0; left: 0;
+  width: 2.5rem; border-top: 1px solid var(--rule-ink);
+}
+.fc-mark .fc-word {
+  display: inline-flex; align-items: center; gap: 0.6em;
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  color: var(--ink);
+}
+.fc-mark .fc-word::before {
+  content: "";
+  width: 6px; height: 6px;
+  background: var(--mark);
+  flex: none;
+}
+.fc-mark .fc-note { font-size: var(--fs-small); color: var(--ink-3); }
+
+/* 栏目级：紧凑一行 */
+.forthcoming.is-compact .fc-mark { margin-top: 0; padding-top: 0; }
+.forthcoming.is-compact .fc-mark::before { display: none; }
+.forthcoming.is-compact .fc-word { font-size: var(--fs-small); }
+
+/* 大号：用于名录、索引整页尚未刊出时 */
+.forthcoming.is-large .fc-word { font-size: var(--fs-h4); }
