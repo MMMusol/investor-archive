@@ -44,6 +44,8 @@ export default function (eleventyConfig) {
     const x = new Date(d);
     return `${x.getFullYear()} 年 ${x.getMonth() + 1} 月 ${x.getDate()} 日`;
   });
+  // 静态资源版本号（构建时间戳），用于让浏览器在更新后立即取用新样式
+  eleventyConfig.addFilter("version", (d) => new Date(d).getTime().toString(36));
   eleventyConfig.addFilter("pad", (n, w = 2) => String(n).padStart(w, "0"));
   eleventyConfig.addFilter("isActive", (pageUrl, navUrl) => navUrl !== "/" && pageUrl.startsWith(navUrl));
   eleventyConfig.addFilter("stripTags", (s) => String(s || "").replace(/<[^>]+>/g, ""));
