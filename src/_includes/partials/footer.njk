@@ -1,0 +1,30 @@
+<footer class="colophon">
+  <div class="wrap">
+    <div class="rule">
+      <div class="colophon-grid">
+        <div>
+          <p><a class="wordmark" href="/"><span class="seal" aria-hidden="true"></span><span class="wordmark-zh">{{ site.title }}</span></a></p>
+          <p lang="en" class="latin">{{ site.title_en }}</p>
+        </div>
+        <div>
+          <p>{{ site.description }}</p>
+          <p>创刊于 {{ site.founded }}，长期经营，陆续增补。</p>
+        </div>
+        <nav aria-label="页脚导航">
+          <ul>
+            {%- for item in site.nav %}
+            <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+            {%- endfor %}
+          </ul>
+        </nav>
+      </div>
+      <div class="fine">
+        <p>
+          {%- if archive.lastUpdated %}最近更新 <time datetime="{{ archive.lastUpdated.date }}">{{ archive.lastUpdated.dateLabel }}</time>　{% endif -%}
+          本站内容不构成任何投资建议。
+        </p>
+        <p><a href="#main">{{ site.copy.back_to_top }} <span class="latin" aria-hidden="true">↑</span></a></p>
+      </div>
+    </div>
+  </div>
+</footer>
