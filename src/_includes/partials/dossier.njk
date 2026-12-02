@@ -1,0 +1,122 @@
+{#- 人物条目：卷首 + 目次 + 模块。样张与真实人物共用同一模板。 -#}
+{%- import "macros/archive.njk" as a with context -%}
+{%- set statusLabel = {"living": "在世", "deceased": "已故"}[person.status] -%}
+<article class="dossier">
+  <header class="dossier-head wrap">
+    <nav class="crumbs" aria-label="位置">
+      <ol>
+        <li><a href="/">首页</a></li>
+        {%- if person.isSpecimen %}
+        <li><a href="/about/">凡例</a></li>
+        {%- else %}
+        <li><a href="/people/">名录</a></li>
+        {%- endif %}
+        <li aria-current="page">{{ person.displayName }}</li>
+      </ol>
+    </nav>
+    <div class="dossier-title-grid{% if person.portrait %} has-portrait{% endif %}">
+      <div>
+        <p class="eyebrow">
+          {%- if person.noLabel %}<span class="num">{{ person.noLabel }}</span><span class="sep" aria-hidden="true">/</span>{% endif -%}
+          <span>{{ "版式样张 · 不入名录" if person.isSpecimen else "人物条目" }}</span>
+          {%- if statusLabel %}<span class="sep" aria-hidden="true">/</span><span>{{ statusLabel }}</span>{% endif -%}
+          {%- if person.lifespan %}<span class="sep" aria-hidden="true">/</span><span class="num">{{ person.lifespan }}</span>{% endif -%}
+        </p>
+        <h1 class="name">{{ person.name.zh or person.name.en }}</h1>
+        {%- if person.name.zh and person.name.en %}
+        <p class="name-en" lang="en">{{ person.name.en }}{% if person.name.original %}<span class="orig" lang="">{{ person.name.original }}</span>{% endif %}</p>
+        {%- endif %}
+        {%- if person.summaryHtml %}
+        <p class="dossier-lead">{{ person.summaryHtml | safe }}</p>
+        {%- endif %}
+        {%- if person.born.label or person.died.label or person.nationality or person.roles.length %}
+        <dl class="facts">
+          {%- if person.born.label %}<div><dt>出生</dt><dd>{{ person.born.label | nums | safe }}{% if person.born.place %}<br>{{ person.born.place }}{% endif %}</dd></div>{% endif %}
+          {%- if person.died.label %}<div><dt>逝世</dt><dd>{{ person.died.label | nums | safe }}{% if person.died.place %}<br>{{ person.died.place }}{% endif %}</dd></div>{% endif %}
+          {%- if person.nationality %}<div><dt>国籍</dt><dd>{{ person.nationality }}</dd></div>{% endif %}
+          {%- if person.roles.length %}<div><dt>身份</dt><dd>{{ person.roles | join("、") }}</dd></div>{% endif %}
+        </dl>
+        {%- endif %}
+      </div>
+      {%- if person.portrait %}
+      <figure class="portrait">
+        <img src="{{ person.portrait.src }}" alt="{{ person.portrait.alt }}" loading="eager" decoding="async">
+        {%- if person.portrait.captionHtml or person.portrait.credit %}
+        <figcaption>
+          {{ person.portrait.captionHtml | safe }}
+          {%- if person.portrait.credit %}<span class="credit">图像：{% if person.portrait.sourceUrl %}<a href="{{ person.portrait.sourceUrl }}">{{ person.portrait.credit }}</a>{% else %}{{ person.portrait.credit }}{% endif %}{% if person.portrait.license %}　{{ person.portrait.license }}{% endif %}</span>{% endif %}
+        </figcaption>
+        {%- endif %}
+      </figure>
+      {%- endif %}
+    </div>
+  </header>
+
+  <div class="wrap">
+    {%- if person.isSpecimen and person.specimenNoteHtml %}
+    <section class="band specimen-note" aria-labelledby="specimen-note-t">
+      <div class="band-grid">
+        <div class="band-label"><h2 id="specimen-note-t">样张说明</h2><span class="smallcaps" lang="en">About this specimen</span></div>
+        <div class="prose">{{ person.specimenNoteHtml | safe }}</div>
+      </div>
+    </section>
+    {%- endif %}
+
+    <nav class="band" aria-labelledby="contents-t">
+      <div class="band-grid">
+        <div class="band-label">
+          <h2 id="contents-t">目次</h2>
+          <span class="smallcaps" lang="en">Contents</span>
+          {%- if person.updatedLabel %}<p class="band-aside">条目更新于 {{ person.updatedLabel | nums | safe }}</p>{% endif %}
+        </div>
+        <ol class="contents-list">
+          {%- for m in person.visibleModules %}
+          <li>
+            <a href="#{{ m.anchor }}">
+              <span class="c-num num">{{ m.number }}</span>
+              <span class="c-title">{{ m.title }}</span>
+              {%- if m.isEmpty %}
+              <span class="c-state is-forthcoming">{{ archive.site.copy.forthcoming_mark }}</span>
+              {%- elif m.entryCount %}
+              <span class="c-state"><span class="num">{{ m.entryCount }}</span> 条</span>
+              {%- else %}
+              <span class="c-state"></span>
+              {%- endif %}
+            </a>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </nav>
+
+    {%- for m in person.visibleModules %}
+    {{ a.module(m, person, 2, "inline") }}
+    {%- endfor %}
+
+    {%- if person.isSpecimen and person.records %}
+    <section class="module" id="records" aria-labelledby="records-title">
+      <header class="module-head">
+        <span class="module-num" aria-hidden="true">附</span>
+        <h2 class="module-title" id="records-title">记录式样</h2>
+        <span class="smallcaps" lang="en">Record Types</span>
+        <p class="module-meta">式样内容取自本站凡例与刊记，仅示意各类记录的排版，不涉及任何人物。</p>
+      </header>
+      <div class="module-body">
+        {%- for r in archive.registry %}
+        {%- set list = person.records[r.type] %}
+        {%- if list %}
+        <section class="section" id="records--{{ r.type }}" aria-labelledby="records--{{ r.type }}-t">
+          <header class="section-head"><h3 id="records--{{ r.type }}-t">{{ r.title }}</h3><span class="smallcaps" lang="en">type: {{ r.type }}</span></header>
+          {%- if r.type == "prose" %}
+          <div class="prose">{{ list | safe }}</div>
+          {%- else %}
+          {{ a.recordList(list, r.type, 4) }}
+          {%- endif %}
+        </section>
+        {%- endif %}
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
+  </div>
+</article>
