@@ -1,0 +1,183 @@
+/* =========================================================
+   03 · 版式骨架：页边、刊头条、页脚、页题
+   ========================================================= */
+.wrap {
+  width: 100%;
+  max-width: calc(var(--page-max) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---- 刊头条 ---- */
+.site-bar {
+  border-bottom: 1px solid var(--rule);
+}
+.site-bar .wrap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s4) var(--s6);
+  flex-wrap: wrap;
+  padding-block: var(--s5) var(--s4);
+}
+.wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--s3);
+  text-decoration: none;
+}
+.wordmark-zh {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.1875rem;
+  letter-spacing: 0.12em;
+}
+.wordmark-en { display: none; }
+.seal {
+  /* 站标：一枚朱色小印，与 favicon 同形 */
+  width: 0.6rem; height: 0.6rem;
+  background: var(--mark);
+  align-self: center;
+  flex: none;
+}
+.site-nav ul {
+  display: flex;
+  gap: var(--s1) clamp(1.25rem, 0.8rem + 1.6vw, 2.25rem);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+.site-nav a {
+  position: relative;
+  display: inline-block;
+  font-size: var(--fs-small);
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
+  text-decoration: none;
+  padding-block: var(--s1);
+}
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current] { color: var(--ink); }
+.site-nav a[aria-current]::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: -0.55rem;
+  width: 4px; height: 4px;
+  margin-left: -2px;
+  background: var(--mark);
+}
+@media (min-width: 48rem) {
+  .wordmark-en { display: inline; }
+}
+
+main { display: block; }
+main:focus { outline: none; }
+
+/* ---- 页题（非人物页通用） ---- */
+.page-head {
+  padding-block: clamp(3.5rem, 2rem + 6vw, 7.5rem) clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+}
+.page-head .eyebrow { margin-bottom: var(--s5); }
+.page-head h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-tight);
+  letter-spacing: 0.04em;
+}
+.page-head .lead {
+  margin-top: var(--s5);
+  max-width: var(--measure-narrow);
+  font-size: var(--fs-lead);
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+
+.eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s2) var(--s3);
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  letter-spacing: 0.06em;
+}
+.eyebrow .sep { color: var(--rule); }
+
+/* 面包屑 */
+.crumbs ol {
+  display: flex; flex-wrap: wrap; gap: var(--s2);
+  list-style: none; margin: 0; padding: 0;
+  font-size: var(--fs-meta); color: var(--ink-3); letter-spacing: 0.04em;
+}
+.crumbs li + li::before { content: "/"; margin-right: var(--s2); color: var(--rule); }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--mark); }
+
+/* ---- 区块：左栏标签 + 右栏正文 ---- */
+.band {
+  border-top: 1px solid var(--rule-ink);
+  padding-top: var(--s5);
+  margin-top: var(--section-gap);
+}
+.band:first-child { margin-top: 0; }
+.band-grid {
+  display: grid;
+  gap: var(--s5) var(--rail-gap);
+}
+@media (min-width: 60rem) {
+  .band-grid { grid-template-columns: var(--rail) minmax(0, 1fr); }
+}
+.band-label h2 {
+  font-size: var(--fs-h3);
+  letter-spacing: 0.08em;
+}
+.band-label .smallcaps { display: block; margin-top: var(--s1); }
+.band-label .band-aside {
+  margin-top: var(--s4);
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  line-height: var(--lh-meta);
+}
+.band-label .band-aside a { color: var(--ink-2); }
+
+.more-link {
+  display: inline-flex; gap: 0.4em; align-items: baseline;
+  font-size: var(--fs-small);
+  color: var(--ink-2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 2px;
+  transition: border-color .18s var(--ease), color .18s var(--ease);
+}
+.more-link:hover { color: var(--ink); border-color: var(--mark); }
+.more-link .arrow { font-family: var(--latin); }
+
+/* ---- 页脚 ---- */
+.colophon {
+  margin-top: var(--section-gap);
+  padding-bottom: var(--s8);
+  color: var(--ink-3);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+}
+.colophon .wrap > .rule { border-top: 1px solid var(--rule-ink); padding-top: var(--s6); }
+.colophon-grid {
+  display: grid;
+  gap: var(--s6) var(--rail-gap);
+}
+@media (min-width: 48rem) {
+  .colophon-grid { grid-template-columns: var(--rail) minmax(0, 1fr) auto; }
+}
+.colophon .wordmark-zh { font-size: 1rem; color: var(--ink); }
+.colophon p + p { margin-top: var(--s2); }
+.colophon ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); }
+.colophon a { color: var(--ink-2); text-decoration: none; }
+.colophon a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--mark); }
+.colophon .fine {
+  margin-top: var(--s7);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s3) var(--s6);
+  align-items: baseline;
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s4);
+}
+.colophon .fine p { margin: 0; }
