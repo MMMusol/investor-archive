@@ -1,0 +1,74 @@
+# 条目样张：不对应任何真实人物，不进入名录与索引，网址为 /specimen/。
+# 用途：检验一个「刚建好、尚无正文」的人物条目在页面上的完整呈现，
+# 以及各类记录（语录、来源、生平事件……）的排版。
+#
+# 上半部分（modules）刻意留空：所有模块都以「敬请期待」呈现。
+# 下半部分（records）是记录式样，内容全部取自本站自己的凡例与刊记，
+# 不涉及任何人物事实。
+
+name:
+  zh: 条目样张
+  en: Entry Specimen
+
+specimen_note: |
+  本页展示一位人物条目在正文到来之前的样子：模块、栏目与层级都已就位，各栏以「敬请期待」预告。页末附各类记录的排版式样，式样内容取自本站凡例与刊记，不涉及任何人物。
+
+modules:
+  overview: {}
+  life: {}
+  philosophy: {}
+  quotes: {}
+  works: {}
+  sources: {}
+
+records:
+  prose: |
+    简介模块的正文以无衬线字体排印，每行约三十六字，行距放宽，以便长文阅读。正文依馆藏稿刊出，只做必要的排版，不改写措辞。
+
+  timeline:
+    - id: first-edition
+      date: 2026-12-02
+      title: 投资大师档案第一版刊出
+      body: 名录、索引、凡例与人物条目样张同时上线。
+      sources: [site-changelog]
+
+  principles:
+    - id: sources-first
+      title: 来源先于结论
+      body: 每一条记录先确认出处，再上站；无法确认出处的内容不收录。
+      sources: [site-about]
+
+  quotes:
+    - id: facts-only
+      text: 事实只来自馆藏稿或明确给定的材料。
+      original: Facts come only from archival manuscripts or explicitly provided materials.
+      lang: en
+      translator: 本站自译，供式样参照
+      source: site-about
+      locator: 内容原则
+      date: 2026-12-02
+
+  works:
+    - id: the-archive
+      title: 投资大师档案
+      title_original: Investor Archive
+      kind: 网站
+      date: 2026-12
+      description: 本站。条目按模块编订，随馆藏稿陆续增补。
+      url: /
+
+  sources:
+    - id: site-about
+      title: 凡例
+      author: 投资大师档案
+      date: 2026-12-02
+      url: /about/
+      kind: 本站文献
+      primary: true
+    - id: site-changelog
+      title: 刊记
+      author: 投资大师档案
+      date: 2026-12-02
+      url: /changelog/
+      kind: 本站文献
+      primary: true
