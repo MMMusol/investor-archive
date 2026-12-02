@@ -1,0 +1,63 @@
+# 模块登记表：决定每位人物条目由哪些大模块组成、以何种顺序出现。
+#
+# 新增一个所有人通用的模块：在此追加一项。所有人物页自动出现该模块，
+# 内容文件未填写时以「敬请期待」呈现，无需逐一修改人物文件。
+#
+# 字段：
+#   id           模块 id，成为网址与锚点（/people/<人物>/<id>/），定下后不要改
+#   type         记录类型，决定模板与字段：prose | timeline | principles | quotes | works | sources
+#   title        中文标题        title_en   英文副题（小号排印）
+#   description  这一栏收什么，空位时作为预告文字显示
+#   forthcoming  空位时的补充说明（可选，人物文件中可覆盖）
+#   sections     预设栏目（可选）。仅在人物文件尚未自定栏目时，作为「本栏将分」的预告
+#   inline_limit 人物页内联最多展示的记录数，超出部分在模块独立页完整呈现（0 = 不限）
+#   default      false 表示不自动加入每个人物，需在人物文件中显式写出
+
+modules:
+  - id: overview
+    type: prose
+    title: 简介
+    title_en: Profile
+    description: 以简短的篇幅交代人物是谁、以何闻名、何以收录。
+    forthcoming: 简介依馆藏稿刊出。
+
+  - id: life
+    type: timeline
+    title: 生平
+    title_en: Life
+    description: 按时期分栏，逐段记下年份、事件与去处。
+    forthcoming: 各时期将逐段刊出，每段注明依据。
+
+  - id: philosophy
+    type: principles
+    title: 理念与方法
+    title_en: Ideas & Method
+    description: 整理其投资理念与方法，一条一条列出。
+    forthcoming: 每一条都将指向本人的原始表述。
+
+  - id: quotes
+    type: quotes
+    title: 语录
+    title_en: In Their Words
+    description: 按主题或出处分栏，短引原话。
+    forthcoming: 每条语录附原文与出处；出处无从查考者不收。
+    inline_limit: 12
+
+  - id: works
+    type: works
+    title: 经历与作品
+    title_en: Record & Works
+    description: 代表性的著作、信件、机构与经历，按类别收录。
+    forthcoming: 随馆藏稿陆续刊出。
+
+  - id: sources
+    type: sources
+    title: 来源
+    title_en: Sources
+    description: 本条目所据的文献，按类别排列。
+    forthcoming: 一手来源优先，并尽量链接至原始页面。
+    inline_limit: 30
+    sections:
+      - title: 一手文献
+      - title: 演讲与访谈
+      - title: 报道与研究
