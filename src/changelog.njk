@@ -1,0 +1,32 @@
+---
+layout: layouts/base.njk
+permalink: /changelog/
+title: 刊记
+description: 投资大师档案的更新记录：新刊人物、模块与成批记录。
+---
+{%- import "macros/archive.njk" as a with context -%}
+<header class="page-head wrap">
+  <p class="eyebrow"><span class="smallcaps" lang="en">Dispatches</span></p>
+  <h1>刊记</h1>
+  <p class="lead">每次刊出新人物、新模块或成批记录，都记在这里。最新在前。</p>
+</header>
+<div class="wrap">
+  <section class="band" aria-label="全部刊记">
+    {%- if archive.changelog.length %}
+    <ol class="dispatch">
+      {%- for d in archive.changelog %}
+      <li id="d-{{ d.date }}-{{ loop.revindex }}">
+        <time datetime="{{ d.date }}">{{ d.dateLabel | nums | safe }}</time>
+        <div>
+          {%- if d.title %}<h2 class="d-title">{{ d.title }}</h2>{% endif %}
+          <p class="d-text">{{ d.html | safe }}</p>
+          {%- if d.links.length %}<p class="d-links">{% for l in d.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- else %}
+    {{ a.forthcoming("", [], archive.site.copy.forthcoming_default, "large") }}
+    {%- endif %}
+  </section>
+</div>
