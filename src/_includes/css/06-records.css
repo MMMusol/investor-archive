@@ -1,0 +1,120 @@
+/* =========================================================
+   06 · 记录：生平事件、理念、语录、作品、来源
+   ========================================================= */
+.records { list-style: none; margin: 0; padding: 0; max-width: var(--measure); }
+.record { position: relative; scroll-margin-top: var(--s6); }
+.record + .record { margin-top: var(--s7); }
+
+/* 本条链接：宽屏在左侧页边悬停出现；触屏常驻淡显 */
+.pin {
+  position: absolute; left: -1.5rem; top: 0.15em;
+  font-family: var(--latin);
+  font-size: var(--fs-small);
+  color: var(--ink-3);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity .18s var(--ease), color .18s var(--ease);
+}
+.record:hover .pin, .pin:focus-visible { opacity: 1; }
+.pin:hover { color: var(--mark); }
+@media (hover: none) { .pin { opacity: 0.45; left: -1.1rem; } }
+
+.record h3, .record h4 { font-size: var(--fs-h4); letter-spacing: 0.04em; line-height: 1.55; }
+.record .prose { margin-top: var(--s2); }
+.record-meta { font-size: var(--fs-meta); color: var(--ink-3); line-height: var(--lh-meta); letter-spacing: 0.02em; }
+
+/* 依据 / 出处 */
+.cite {
+  margin-top: var(--s3);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+  color: var(--ink-3);
+}
+.cite .label { letter-spacing: 0.12em; margin-right: 0.6em; }
+.cite a { color: var(--ink-2); }
+.cite .item + .item::before { content: "；"; }
+.cite .loc::before { content: "，"; }
+
+/* ---- 生平事件 / 作品：左侧日期列 ---- */
+.event, .work {
+  display: grid;
+  gap: var(--s1) var(--s5);
+}
+@media (min-width: 40rem) {
+  .event, .work { grid-template-columns: 7.5rem minmax(0, 1fr); }
+}
+.event .when, .work .when {
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  padding-top: 0.32em;
+  line-height: var(--lh-meta);
+}
+.event .when .num, .work .when .num { font-size: var(--fs-small); color: var(--ink-2); }
+.work .kind { display: block; letter-spacing: 0.08em; }
+.work .orig { font-family: var(--latin); font-style: italic; font-weight: 400; color: var(--ink-3); margin-left: 0.5em; letter-spacing: 0; }
+.work .visit { display: inline-block; margin-top: var(--s2); font-size: var(--fs-small); }
+
+/* ---- 理念 ---- */
+.principle { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: var(--s3); }
+.principle .p-num { font-family: var(--latin); color: var(--ink-3); font-size: var(--fs-h4); line-height: 1.55; }
+
+/* ---- 语录 ---- */
+.quote blockquote {
+  position: relative;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.125rem, 1.04rem + 0.4vw, 1.375rem);
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+.quote blockquote p + p { margin-top: 0.8em; }
+.quote .original {
+  margin-top: var(--s3);
+  font-style: italic;
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+.quote figcaption {
+  margin-top: var(--s4);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) 0;
+  font-size: var(--fs-small);
+  color: var(--ink-2);
+  line-height: var(--lh-meta);
+}
+.quote .dash { font-family: var(--serif); color: var(--ink-3); margin-right: 0.4em; letter-spacing: -0.05em; }
+.quote figcaption .q-date::before, .quote figcaption .q-loc::before { content: "，"; }
+.quote .translator { flex-basis: 100%; font-size: var(--fs-meta); color: var(--ink-3); margin-top: var(--s1); }
+.quote .context { margin-top: var(--s3); font-size: var(--fs-small); color: var(--ink-2); }
+
+/* ---- 来源：书目式 ---- */
+.sources-list .record + .record { margin-top: 0; }
+.sources-list .record { border-top: 1px solid var(--rule); padding-block: var(--s4); }
+.sources-list .record:first-child { border-top: 0; padding-top: 0; }
+.sources-list .record:last-child { border-bottom: 1px solid var(--rule); }
+.source .s-title { font-family: var(--serif); font-weight: 600; letter-spacing: 0.02em; line-height: 1.6; }
+.source .s-title .orig { font-family: var(--latin); font-style: italic; font-weight: 400; color: var(--ink-2); margin-left: 0.4em; }
+.source .record-meta { margin-top: var(--s1); }
+.source .record-meta > span + span::before { content: "·"; margin: 0 0.55em; color: var(--ink-3); }
+.source .primary {
+  display: inline-block;
+  font-size: var(--fs-micro);
+  letter-spacing: 0.12em;
+  color: var(--ink-2);
+  border: 1px solid var(--rule);
+  padding: 0 0.45em;
+  margin-left: 0.6em;
+  vertical-align: 0.15em;
+  line-height: 1.6;
+}
+.source .note { margin-top: var(--s2); font-size: var(--fs-small); color: var(--ink-2); }
+
+/* 到达锚点：短暂的纸色加深，帮助定位被引用的记录 */
+@media (prefers-reduced-motion: no-preference) {
+  .record:target, .section:target { animation: arrive 2.6s var(--ease) 1; }
+}
+@keyframes arrive {
+  0%, 35% { background: var(--paper-deep); box-shadow: 0 0 0 0.75rem var(--paper-deep); }
+  100% { background: transparent; box-shadow: 0 0 0 0.75rem transparent; }
+}
