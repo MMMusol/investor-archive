@@ -32,7 +32,8 @@ for (const f of files) {
   const html = fs.readFileSync(f, "utf8");
   for (const [, href] of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     if (/^(https?:|mailto:|data:)/.test(href)) continue;
-    const [p, hash] = href.split("#");
+    const [p0, hash] = href.split("#");
+    const p = p0.split("?")[0];
     const target = p ? toFile(p) : f;
     if (!target || !fs.existsSync(target)) { console.log(`✗ ${f} → ${href}（页面不存在）`); broken++; continue; }
     if (hash && target.endsWith(".html") && !ids.get(target)?.has(decodeURIComponent(hash))) {
