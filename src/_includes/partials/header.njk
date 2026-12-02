@@ -5,6 +5,12 @@
       <span class="wordmark-zh">{{ site.title }}</span>
       <span class="wordmark-en smallcaps" lang="en">{{ site.title_en }}</span>
     </a>
+    {%- if site.credit %}
+    <a class="credit" href="{{ site.credit.url }}" rel="noopener" lang="en">
+      <img class="credit-avatar" src="{{ site.credit.avatar }}" alt="{{ site.credit.avatar_alt }}" width="24" height="24">
+      <span class="credit-text"><span class="credit-label">{{ site.credit.label }}</span><span class="credit-sep" aria-hidden="true">·</span><span class="credit-handle">{{ site.credit.platform }}: {{ site.credit.handle }}</span></span>
+    </a>
+    {%- endif %}
     <nav class="site-nav" aria-label="主导航">
       <ul>
         {%- for item in site.nav %}
