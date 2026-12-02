@@ -1,0 +1,22 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "archive.allPeople", size: 1, alias: "person", addAllPagesToCollections: true },
+  permalink: "{{ person.url }}",
+  ogType: "profile",
+  eleventyComputed: {
+    title: (d) => d.person.displayName,
+    description: (d) => d.person.summary || `${d.person.displayName}的档案条目：${d.person.visibleModules.map((m) => m.title).join("、")}，随馆藏稿陆续刊出。`,
+    noindex: (d) => !d.person.listed,
+    jsonld: (d) => {
+      const p = d.person;
+      const o = { "@context": "https://schema.org", "@type": "Person", name: p.name.zh || p.name.en, url: new URL(p.url.slice(1), d.archive.site.url + "/").href };
+      if (p.name.en && p.name.zh) o.alternateName = p.name.en;
+      if (p.born.date) o.birthDate = p.born.date;
+      if (p.died.date) o.deathDate = p.died.date;
+      return o;
+    }
+  }
+}
+---
+{% include "partials/dossier.njk" %}
