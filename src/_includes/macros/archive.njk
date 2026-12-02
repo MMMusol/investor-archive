@@ -1,0 +1,233 @@
+{#- =========================================================
+    档案宏：所有页面共用的模块、栏目、记录与空位组件。
+    页面只负责组合，不在这里写任何具体内容。
+    调用方式：{% import "macros/archive.njk" as a with context %}
+    ========================================================= -#}
+
+{#- 空位：邀请式预告 -#}
+{% macro forthcoming(desc="", planned=[], note="", variant="") -%}
+<div class="forthcoming{% if variant %} is-{{ variant }}{% endif %}">
+  {%- if desc %}<p class="fc-desc">{{ desc }}</p>{% endif %}
+  {%- if planned and planned.length %}
+  <p class="fc-plan"><span class="fc-label">本栏将分</span>{% for t in planned %}<span class="fc-item">{{ t }}</span>{% endfor %}</p>
+  {%- endif %}
+  <p class="fc-mark"><span class="fc-word">{{ archive.site.copy.forthcoming_mark }}</span>{% if note %}<span class="fc-note">{{ note }}</span>{% endif %}</p>
+</div>
+{%- endmacro %}
+
+{#- 来源链接：站内已登记的来源指向来源模块中的该条；内联出处直接指向原址 -#}
+{% macro sourceLink(s) -%}
+{%- if s -%}
+{%- set href = s.href or s.url -%}
+{%- if href %}<a href="{{ href }}">{{ s.title }}</a>{% else %}{{ s.title }}{% endif -%}
+{%- endif -%}
+{%- endmacro %}
+
+{% macro cite(sources, label="依据") -%}
+{%- if sources and sources.length %}
+<p class="cite"><span class="label">{{ label }}</span>{% for s in sources %}<span class="item">{{ sourceLink(s) }}{% if s.locator %}<span class="loc">{{ s.locator }}</span>{% endif %}</span>{% endfor %}</p>
+{%- endif %}
+{%- endmacro %}
+
+{% macro note(e) -%}
+{%- if e.noteHtml %}<p class="record-meta note">{{ e.noteHtml | safe }}</p>{% endif -%}
+{%- endmacro %}
+
+{#- ---------- 各类记录 ---------- -#}
+{% macro event(e, level) -%}
+<div class="event">
+  <p class="when">
+    {%- if e.date %}<time datetime="{{ e.date }}">{{ e.dateLabel | nums | safe }}</time>{% endif -%}
+    {%- if e.end %} 至 <time datetime="{{ e.end }}">{{ e.endLabel | nums | safe }}</time>{% endif -%}
+    {%- if e.place %}<br>{{ e.place }}{% endif -%}
+  </p>
+  <div>
+    {%- if e.title %}<h{{ level }}>{{ e.title }}</h{{ level }}>{% endif %}
+    {%- if e.bodyHtml %}<div class="prose">{{ e.bodyHtml | safe }}</div>{% endif %}
+    {{- cite(e.sources) }}
+    {{- note(e) }}
+  </div>
+</div>
+{%- endmacro %}
+
+{% macro principle(e, level, index) -%}
+<div class="principle">
+  <span class="p-num" aria-hidden="true">{{ index }}</span>
+  <div>
+    <h{{ level }}>{{ e.title }}</h{{ level }}>
+    {%- if e.bodyHtml %}<div class="prose">{{ e.bodyHtml | safe }}</div>{% endif %}
+    {{- cite(e.sources) }}
+    {{- note(e) }}
+  </div>
+</div>
+{%- endmacro %}
+
+{% macro quote(e) -%}
+<figure class="quote">
+  <blockquote{% if e.citation and e.citation.url and e.citation.url.startsWith("http") %} cite="{{ e.citation.url }}"{% endif %}{% if e.lang and not e.original %} lang="{{ e.lang }}"{% endif %}>{{ e.textHtml | safe }}</blockquote>
+  {%- if e.original %}
+  <div class="original" lang="{{ e.lang or 'en' }}">{{ e.originalHtml | safe }}</div>
+  {%- endif %}
+  <figcaption>
+    <span class="dash" aria-hidden="true">——</span><span class="visually-hidden">出处：</span>{{ sourceLink(e.citation) }}
+    {%- if e.locator %}<span class="q-loc">{{ e.locator }}</span>{% endif %}
+    {%- if e.dateLabel %}<span class="q-date">{{ e.dateLabel | nums | safe }}</span>{% endif %}
+    {%- if e.translator %}<span class="translator">译文：{{ e.translator }}</span>{% endif %}
+  </figcaption>
+  {%- if e.contextHtml %}<div class="context prose">{{ e.contextHtml | safe }}</div>{% endif %}
+  {{- note(e) }}
+</figure>
+{%- endmacro %}
+
+{% macro work(e, level) -%}
+<div class="work">
+  <p class="when">
+    {%- if e.kind %}<span class="kind">{{ e.kind }}</span>{% endif -%}
+    {%- if e.dateLabel %}<time datetime="{{ e.date }}">{{ e.dateLabel | nums | safe }}</time>{% endif -%}
+  </p>
+  <div>
+    <h{{ level }}>{{ e.title }}{% if e.titleOriginal %}<span class="orig">{{ e.titleOriginal }}</span>{% endif %}</h{{ level }}>
+    {%- if e.publisher %}<p class="record-meta">{{ e.publisher }}</p>{% endif %}
+    {%- if e.descriptionHtml %}<div class="prose">{{ e.descriptionHtml | safe }}</div>{% endif %}
+    {%- if e.url %}<a class="visit" href="{{ e.url }}">查看原页 <span class="latin" aria-hidden="true">→</span></a>{% endif %}
+    {{- cite(e.sources) }}
+    {{- note(e) }}
+  </div>
+</div>
+{%- endmacro %}
+
+{% macro source(e) -%}
+<div class="source">
+  <p class="s-title">
+    {%- if e.url %}<a href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif -%}
+    {%- if e.titleOriginal %}<span class="orig">{{ e.titleOriginal }}</span>{% endif -%}
+    {%- if e.primary %}<span class="primary" title="一手来源">一手</span>{% endif -%}
+  </p>
+  {%- if e.author or e.publisher or e.dateLabel or e.kind or e.archiveUrl or e.accessed %}
+  <p class="record-meta">
+    {%- if e.author %}<span>{{ e.author }}</span>{% endif -%}
+    {%- if e.publisher %}<span>{{ e.publisher }}</span>{% endif -%}
+    {%- if e.dateLabel %}<span><time datetime="{{ e.date }}">{{ e.dateLabel | nums | safe }}</time></span>{% endif -%}
+    {%- if e.kind %}<span>{{ e.kind }}</span>{% endif -%}
+    {%- if e.archiveUrl %}<span><a href="{{ e.archiveUrl }}">存档</a></span>{% endif -%}
+    {%- if e.accessed %}<span>访问于 {{ e.accessedLabel | nums | safe }}</span>{% endif -%}
+  </p>
+  {%- endif %}
+  {{- note(e) }}
+</div>
+{%- endmacro %}
+
+{#- 记录分发：按类型调用对应排版 -#}
+{% macro record(e, level, index) -%}
+<li class="record" id="{{ e.anchor }}">
+  <a class="pin" href="#{{ e.anchor }}" aria-label="本条链接" title="本条链接">¶</a>
+  {%- if e.type == "timeline" %}{{ event(e, level) }}
+  {%- elif e.type == "principles" %}{{ principle(e, level, index) }}
+  {%- elif e.type == "quotes" %}{{ quote(e) }}
+  {%- elif e.type == "works" %}{{ work(e, level) }}
+  {%- elif e.type == "sources" %}{{ source(e) }}
+  {%- endif %}
+</li>
+{%- endmacro %}
+
+{% macro recordList(entries, type, level) -%}
+{%- set tag = "ol" if (type == "timeline" or type == "principles") else "ul" -%}
+<{{ tag }} class="records{% if type == 'sources' %} sources-list{% endif %}">
+  {%- for e in entries %}
+  {{ record(e, level, loop.index) }}
+  {%- endfor %}
+</{{ tag }}>
+{%- endmacro %}
+
+{#- ---------- 栏目 ---------- -#}
+{% macro section(s, m, level) -%}
+<section class="section"{% if not s.anonymous %} id="{{ s.anchor }}" aria-labelledby="{{ s.anchor }}-t"{% endif %}>
+  {%- if not s.anonymous %}
+  <header class="section-head">
+    <h{{ level }} id="{{ s.anchor }}-t">{{ s.title }}</h{{ level }}>
+    {%- if s.period %}<span class="period num">{{ s.period }}</span>{% endif %}
+    {%- if s.titleEn %}<span class="smallcaps" lang="en">{{ s.titleEn }}</span>{% endif %}
+  </header>
+  {%- endif %}
+  {%- if s.introHtml %}<div class="section-intro prose">{{ s.introHtml | safe }}</div>{% endif %}
+  {%- if s.bodyHtml %}<div class="prose">{{ s.bodyHtml | safe }}</div>{% endif %}
+  {%- if s.entries.length %}
+  {{ recordList(s.entries, m.type, level + 1) }}
+  {%- if s.partial %}<p class="cite">本栏余下记录见<a href="{{ m.url }}#{{ s.anchor }}">本栏页面</a></p>{% endif %}
+  {%- elif not s.bodyHtml %}
+  {{ forthcoming("", [], s.forthcomingNote or archive.site.copy.section_forthcoming, "compact") }}
+  {%- endif %}
+</section>
+{%- endmacro %}
+
+{#- ---------- 模块 ----------
+    mode = "inline"：人物页内（可能截断）；"page"：模块独立页（完整） -#}
+{% macro module(m, person, level=2, mode="inline") -%}
+{%- set sections = m.preview if mode == "inline" else m.sections -%}
+<section class="module module--{{ m.type }}{% if m.isEmpty %} is-forthcoming{% endif %}" id="{{ m.anchor }}" aria-labelledby="{{ m.anchor }}-title">
+  <header class="module-head">
+    <span class="module-num" aria-hidden="true">{{ m.number }}</span>
+    <h{{ level }} class="module-title" id="{{ m.anchor }}-title">{{ m.title }}</h{{ level }}>
+    {%- if m.titleEn %}<span class="smallcaps" lang="en">{{ m.titleEn }}</span>{% endif %}
+    {%- if not m.isEmpty and mode == "inline" %}
+    <p class="module-meta">{% if m.entryCount %}<span class="num">{{ m.entryCount }}</span> 条<span aria-hidden="true">　</span>{% endif %}<a href="{{ m.url }}">本栏页面</a></p>
+    {%- endif %}
+  </header>
+  <div class="module-body">
+    {%- if m.isEmpty %}
+    {{ forthcoming(m.description, m.plannedSections, m.forthcomingNote or archive.site.copy.forthcoming_default) }}
+    {%- else %}
+    {%- if m.introHtml %}<div class="module-intro prose">{{ m.introHtml | safe }}</div>{% endif %}
+    {%- if m.bodyHtml %}<div class="prose">{{ m.bodyHtml | safe }}</div>{% endif %}
+    {%- for s in sections %}
+    {{ section(s, m, level + 1) }}
+    {%- endfor %}
+    {%- if mode == "inline" and m.truncated %}
+    <p class="module-more"><a class="more-link" href="{{ m.url }}">{{ archive.site.copy.view_all }} <span class="num">{{ m.entryCount }}</span> 条<span class="arrow" aria-hidden="true">→</span></a></p>
+    {%- endif %}
+    {%- endif %}
+  </div>
+</section>
+{%- endmacro %}
+
+{#- ---------- 名录 ---------- -#}
+{% macro rosterHeads() -%}
+<div class="roster-heads" aria-hidden="true"><span>编号</span><span>姓名</span><span>生卒</span><span>简述</span></div>
+{%- endmacro %}
+
+{% macro rosterRow(p) -%}
+<li class="roster-row">
+  <a href="{{ p.url }}">
+    <span class="r-no num">{{ p.no | pad(3) if p.no else "" }}</span>
+    <span class="r-name"><span class="zh">{{ p.name.zh or p.name.en }}</span>{% if p.name.zh and p.name.en %}<span class="en" lang="en">{{ p.name.en }}</span>{% endif %}</span>
+    <span class="r-life num">{{ p.lifespan }}</span>
+    <span class="r-summary">{{ p.summary }}</span>
+  </a>
+</li>
+{%- endmacro %}
+
+{% macro rosterForthcoming(level=3) -%}
+{%- set copy = archive.site.copy -%}
+<div class="roster-forthcoming">
+  <h{{ level }}>{{ copy.roster_forthcoming_title }}</h{{ level }}>
+  <p>{{ copy.roster_forthcoming_text }}</p>
+  {{ forthcoming("", [], "", "large") }}
+  <p class="links">
+    {%- if archive.specimen %}<a class="more-link" href="/specimen/">先看一份条目样张<span class="arrow" aria-hidden="true">→</span></a>{% endif %}
+    <a class="more-link" href="/about/">凡例<span class="arrow" aria-hidden="true">→</span></a>
+  </p>
+</div>
+{%- endmacro %}
+
+{#- 条目体例：直接读取模块登记表，登记表一改，这里随之更新 -#}
+{% macro anatomy(extraClass="") -%}
+<ol class="anatomy {{ extraClass }}">
+  {%- for r in archive.registry %}{% if r.default != false %}
+  <li>
+    <div class="a-head"><span class="a-num num">{{ loop.index | pad }}</span><h3>{{ r.title }}</h3></div>
+    {%- if r.title_en %}<span class="smallcaps" lang="en">{{ r.title_en }}</span>{% endif %}
+    <p>{{ r.description }}</p>
+  </li>
+  {%- endif %}{% endfor %}
+</ol>
+{%- endmacro %}
