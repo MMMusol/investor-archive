@@ -1,0 +1,14 @@
+# 刊记：站点的更新记录，最新在前（构建时自动按日期排序）。
+# 每次上线新人物、新模块或成批记录时追加一条。
+#
+# 字段：date（YYYY-MM-DD）、title（可选）、text（支持行内 Markdown）、links（可选）
+
+entries:
+  - date: 2026-12-02
+    title: 第一版刊出
+    text: 名录、索引、凡例与人物条目样张同时上线。人物条目将依馆藏稿陆续刊出。
+    links:
+      - label: 凡例
+        url: /about/
+      - label: 条目样张
+        url: /specimen/
