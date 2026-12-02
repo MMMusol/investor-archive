@@ -1,0 +1,55 @@
+# 推送到 main 分支后，自动校验内容、构建并发布到 GitHub Pages。
+# 首次使用：仓库 Settings → Pages → Build and deployment → Source 选择「GitHub Actions」。
+name: 发布到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm ci
+      - name: 校验内容
+        run: npm run check
+      - name: 构建
+        run: npm run build
+        env:
+          # 项目站点位于 /<仓库名>/ 之下；自定义域名时 base_path 为空，结果为 "/"
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: 检查站内链接
+        run: npm run check:links
+        env:
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
