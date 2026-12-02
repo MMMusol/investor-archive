@@ -1,0 +1,100 @@
+---
+layout: layouts/base.njk
+permalink: /
+---
+{%- import "macros/archive.njk" as a with context -%}
+{%- set site = archive.site -%}
+<section class="hero wrap" aria-labelledby="site-title">
+  <p class="folio">
+    <span class="smallcaps" lang="en">{{ site.title_en }}</span>
+    {%- if archive.lastUpdated %}<span>最近更新 <time datetime="{{ archive.lastUpdated.date }}">{{ archive.lastUpdated.dateLabel | nums | safe }}</time></span>{% endif %}
+    {%- if archive.people.length %}<span>收录 <span class="num">{{ archive.people.length }}</span> 位人物</span>{% endif %}
+  </p>
+  <h1 class="display" id="site-title">{{ site.title }}</h1>
+  <p class="hero-tagline">{{ site.tagline }}</p>
+  <div class="hero-body">
+    <p class="hero-lead">{{ site.home.lead }}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="band" aria-labelledby="roster-t">
+    <div class="band-grid">
+      <div class="band-label">
+        <h2 id="roster-t">名录</h2>
+        <span class="smallcaps" lang="en">Directory</span>
+        {%- if archive.people.length %}
+        <p class="band-aside">收录 <span class="num">{{ archive.people.length }}</span> 位<br><a href="/people/">完整名录</a></p>
+        {%- endif %}
+      </div>
+      <div>
+        {%- if archive.people.length %}
+        {{ a.rosterHeads() }}
+        <ol class="roster-list">
+          {%- for p in archive.people | limit(site.home.roster_limit) %}
+          {{ a.rosterRow(p) }}
+          {%- endfor %}
+        </ol>
+        {%- if archive.people.length > site.home.roster_limit %}
+        <p class="module-more"><a class="more-link" href="/people/">查看完整名录 <span class="num">{{ archive.people.length }}</span> 位<span class="arrow" aria-hidden="true">→</span></a></p>
+        {%- endif %}
+        {%- else %}
+        {{ a.rosterHeads() }}
+        {{ a.rosterForthcoming(3) }}
+        {%- endif %}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="anatomy-t">
+    <div class="band-grid">
+      <div class="band-label">
+        <h2 id="anatomy-t">条目体例</h2>
+        <span class="smallcaps" lang="en">Anatomy of an Entry</span>
+        <p class="band-aside">每位人物一个条目，条目由以下模块组成；模块下分栏目，栏目下是一条条记录，均可单独增补。{% if archive.specimen %}<br><a href="/specimen/">查看条目样张</a>{% endif %}</p>
+      </div>
+      {{ a.anatomy() }}
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="dispatch-t">
+    <div class="band-grid">
+      <div class="band-label">
+        <h2 id="dispatch-t">刊记</h2>
+        <span class="smallcaps" lang="en">Dispatches</span>
+        <p class="band-aside"><a href="/changelog/">全部刊记</a></p>
+      </div>
+      {%- if archive.changelog.length %}
+      <ol class="dispatch">
+        {%- for d in archive.changelog | limit(site.home.changelog_limit) %}
+        <li>
+          <time datetime="{{ d.date }}">{{ d.dateLabel | nums | safe }}</time>
+          <div>
+            {%- if d.title %}<p class="d-title">{{ d.title }}</p>{% endif %}
+            <p class="d-text">{{ d.html | safe }}</p>
+            {%- if d.links.length %}<p class="d-links">{% for l in d.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+          </div>
+        </li>
+        {%- endfor %}
+      </ol>
+      {%- else %}
+      {{ a.forthcoming("", [], archive.site.copy.forthcoming_default) }}
+      {%- endif %}
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="tenets-t">
+    <div class="band-grid">
+      <div class="band-label">
+        <h2 id="tenets-t">凡例要点</h2>
+        <span class="smallcaps" lang="en">Principles</span>
+        <p class="band-aside"><a href="/about/">阅读凡例全文</a></p>
+      </div>
+      <ul class="tenets">
+        <li><strong>来源标明</strong><span>每条记录注明出处，一手文献优先，并尽量链接至原始页面。</span></li>
+        <li><strong>不作编造</strong><span>事实只来自馆藏稿或明确给定的材料；原稿措辞照录，只做必要的排版。</span></li>
+        <li><strong>陆续增补</strong><span>条目按模块与记录逐步刊出；尚未刊出的部分以「敬请期待」预告，位置与网址不变。</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
