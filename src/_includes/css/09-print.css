@@ -1,0 +1,12 @@
+/* =========================================================
+   09 · 打印：档案应能直接打印存档
+   ========================================================= */
+@media print {
+  :root { --paper: #fff; --section-gap: 2.5rem; }
+  body { font-size: 10.5pt; line-height: 1.75; }
+  .site-nav, .skip-link, .pin, .colophon ul, .pager, .module-more { display: none !important; }
+  .module-head { position: static !important; }
+  .module, .section, .record { break-inside: avoid-page; }
+  .source a[href^="http"]::after { content: " <" attr(href) ">"; font-size: 8pt; color: #555; word-break: break-all; }
+  a { text-decoration: none; }
+}
