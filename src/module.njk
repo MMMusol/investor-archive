@@ -1,0 +1,35 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "archive.modulePages", size: 1, alias: "mp", addAllPagesToCollections: true },
+  permalink: "{{ mp.module.url }}",
+  eleventyComputed: {
+    title: (d) => `${d.mp.module.title} · ${d.mp.person.displayName}`,
+    description: (d) => `${d.mp.person.displayName}条目的「${d.mp.module.title}」模块。${d.mp.module.description}`,
+    noindex: (d) => d.mp.module.isEmpty || !d.mp.person.listed
+  }
+}
+---
+{%- import "macros/archive.njk" as a with context -%}
+{%- set person = mp.person -%}
+{%- set m = mp.module -%}
+<div class="module-page">
+  <header class="page-head wrap">
+    <nav class="crumbs" aria-label="位置">
+      <ol>
+        <li><a href="/">首页</a></li>
+        {%- if person.isSpecimen %}<li><a href="/about/">凡例</a></li>{% else %}<li><a href="/people/">名录</a></li>{% endif %}
+        <li><a href="{{ person.url }}">{{ person.displayName }}</a></li>
+        <li aria-current="page">{{ m.title }}</li>
+      </ol>
+    </nav>
+  </header>
+  <div class="wrap">
+    {{ a.module(m, person, 1, "page") }}
+    <nav class="pager" aria-label="本条目的其他模块">
+      {%- if mp.prev %}<a class="prev" href="{{ mp.prev.url }}"><span class="p-label">上一栏 · <span class="num">{{ mp.prev.number }}</span></span><span class="p-title">{{ mp.prev.title }}</span></a>{% endif %}
+      {%- if mp.next %}<a class="next" href="{{ mp.next.url }}"><span class="p-label">下一栏 · <span class="num">{{ mp.next.number }}</span></span><span class="p-title">{{ mp.next.title }}</span></a>{% endif %}
+    </nav>
+    <p class="module-more"><a class="more-link" href="{{ person.url }}">返回条目：{{ person.displayName }}<span class="arrow" aria-hidden="true">→</span></a></p>
+  </div>
+</div>
