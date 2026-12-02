@@ -1,0 +1,11 @@
+---js
+{
+  layout: "layouts/base.njk",
+  permalink: "/specimen/",
+  title: "条目样张",
+  description: "人物条目的版式样张：模块、栏目与各类记录在正文到来之前与之后的呈现方式。",
+  noindex: true,
+  eleventyComputed: { person: (d) => d.archive.specimen }
+}
+---
+{% if person %}{% include "partials/dossier.njk" %}{% endif %}
