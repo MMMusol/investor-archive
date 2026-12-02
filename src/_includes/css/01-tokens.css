@@ -1,0 +1,60 @@
+/* =========================================================
+   01 · 设计变量
+   所有颜色、字体、字号、间距只在这里定义。
+   ========================================================= */
+:root {
+  color-scheme: light;
+
+  /* 色彩：纸、墨与一点朱色。朱色只用于「标记」——
+     导航当前项、敬请期待的印记、链接悬停与键盘焦点。 */
+  --paper: #fcfbf8;
+  --paper-deep: #f4f1ea;      /* 锚点到达时的短暂底色 */
+  --ink: #1b1a18;             /* 正文与标题 */
+  --ink-2: #45433e;           /* 次级正文 */
+  --ink-3: #6b675f;           /* 注释、元信息（对纸色对比度 ≥ 5:1） */
+  --rule: #e2ded5;            /* 细分隔 */
+  --rule-ink: #1b1a18;        /* 栏目分界：墨线 */
+  --mark: #a3361f;            /* 朱 */
+
+  /* 字体：标题用思源宋体（Noto Serif SC），西文与数字用 Newsreader，
+     正文用各平台自带的中文无衬线，安静、加载零成本。 */
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
+  --latin: "Newsreader", "Noto Serif SC", Georgia, serif;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Source Han Sans SC",
+          "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+
+  /* 字号阶梯（以 16px 为根）。小屏到大屏流式过渡。 */
+  --fs-micro: 0.75rem;                                   /* 12 · 西文小型大写标签 */
+  --fs-meta: 0.8125rem;                                  /* 13 · 元信息 */
+  --fs-small: 0.9375rem;                                 /* 15 · 注释、来源 */
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);   /* 16→17 · 正文 */
+  --fs-lead: clamp(1.125rem, 1.06rem + 0.3vw, 1.3125rem);/* 18→21 · 导语 */
+  --fs-h4: clamp(1.0625rem, 1.02rem + 0.2vw, 1.1875rem); /* 17→19 · 记录标题 */
+  --fs-h3: clamp(1.1875rem, 1.1rem + 0.4vw, 1.4375rem);  /* 19→23 · 栏目标题 */
+  --fs-h2: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);     /* 24→34 · 模块标题 */
+  --fs-h1: clamp(2.25rem, 1.5rem + 3.4vw, 4.25rem);      /* 36→68 · 人物姓名 / 页题 */
+  --fs-display: clamp(2.75rem, 1.4rem + 6vw, 6rem);      /* 44→96 · 刊头 */
+
+  /* 行距 */
+  --lh-tight: 1.2;
+  --lh-head: 1.4;
+  --lh-body: 1.9;     /* 中文长文 */
+  --lh-meta: 1.6;
+
+  /* 行长：中文以字宽计，约 34–38 字一行 */
+  --measure: 36em;
+  --measure-narrow: 30em;
+
+  /* 间距阶梯（4 的倍数） */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4rem; --s9: 6rem; --s10: 8rem;
+  --section-gap: clamp(4rem, 2.5rem + 6vw, 8.5rem);
+
+  /* 栅格 */
+  --page-max: 76rem;
+  --gutter: clamp(1.25rem, 0.6rem + 3.6vw, 4rem);
+  --rail: 14rem;      /* 左栏：模块标题、栏目标签 */
+  --rail-gap: clamp(2rem, 1rem + 4.5vw, 6rem);
+
+  --ease: cubic-bezier(.2, .6, .2, 1);
+}
