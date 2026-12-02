@@ -1,0 +1,16 @@
+<header class="site-bar">
+  <div class="wrap">
+    <a class="wordmark" href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>
+      <span class="seal" aria-hidden="true"></span>
+      <span class="wordmark-zh">{{ site.title }}</span>
+      <span class="wordmark-en smallcaps" lang="en">{{ site.title_en }}</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <ul>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if page.url | isActive(item.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
