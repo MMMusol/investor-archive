@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+permalink: /people/
+title: 名录
+description: 投资大师档案已收录人物的完整名录。
+---
+{%- import "macros/archive.njk" as a with context -%}
+<header class="page-head wrap">
+  <p class="eyebrow"><span class="smallcaps" lang="en">Directory</span></p>
+  <h1>名录</h1>
+  <p class="lead">名录只收已决定收录的人物，按编号排列；人数增多后按姓名首字母分组。{% if archive.people.length %}现收录 <span class="num">{{ archive.people.length }}</span> 位。{% endif %}</p>
+</header>
+<div class="wrap">
+  <section class="band" aria-label="人物名录">
+    {%- if archive.groups %}
+    <nav class="letter-nav" aria-label="按首字母跳转">
+      {%- for g in archive.groups %}<a href="#letter-{{ g.letter }}" lang="en">{{ g.letter }}</a>{% endfor %}
+    </nav>
+    {%- for g in archive.groups %}
+    <div class="roster-group band-grid" id="letter-{{ g.letter }}">
+      <h2 class="roster-letter" lang="en">{{ g.letter }}</h2>
+      <ol class="roster-list">{% for p in g.people %}{{ a.rosterRow(p) }}{% endfor %}</ol>
+    </div>
+    {%- endfor %}
+    {%- elif archive.people.length %}
+    {{ a.rosterHeads() }}
+    <ol class="roster-list">{% for p in archive.people %}{{ a.rosterRow(p) }}{% endfor %}</ol>
+    {%- else %}
+    {{ a.rosterHeads() }}
+    {{ a.rosterForthcoming(2) }}
+    {%- endif %}
+  </section>
+</div>
