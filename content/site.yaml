@@ -44,3 +44,12 @@ copy:
   roster_forthcoming_text: 名录只收已决定收录的人物。首批条目确认后将在此刊出，并记入刊记。
   view_all: 查看全部
   back_to_top: 回到页首
+
+# 署名：显示在页眉中间。删除整段即不显示。
+credit:
+  label: Made by Musol
+  handle: "@MMMusol"
+  platform: X
+  url: https://x.com/MMMusol
+  avatar: /avatar-musol.svg
+  avatar_alt: Musol 的头像
