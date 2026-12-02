@@ -75,7 +75,7 @@
 .credit {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.6rem;
   font-family: var(--latin);
   font-size: var(--fs-meta);
   letter-spacing: 0.02em;
@@ -84,7 +84,8 @@
   white-space: nowrap;
 }
 .credit-avatar {
-  width: 24px; height: 24px;
+  display: inline-block;
+  width: 26px; height: 26px;
   border-radius: 50%;
   box-shadow: 0 0 0 1px var(--rule);
   flex: none;
