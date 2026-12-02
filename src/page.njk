@@ -1,0 +1,40 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "archive.pages", size: 1, alias: "doc", addAllPagesToCollections: true },
+  permalink: "{{ doc.url }}",
+  eleventyComputed: {
+    title: (d) => d.doc.title,
+    description: (d) => d.doc.description
+  }
+}
+---
+{#- content/pages/*.md 渲染为独立页面。正文中独占一段的 [[体例]] 会替换为模块登记表。 -#}
+{%- import "macros/archive.njk" as a with context -%}
+<header class="page-head wrap">
+  {%- if doc.titleEn %}<p class="eyebrow"><span class="smallcaps" lang="en">{{ doc.titleEn }}</span></p>{% endif %}
+  <h1>{{ doc.title }}</h1>
+  {%- if doc.lead %}<p class="lead">{{ doc.lead }}</p>{% endif %}
+</header>
+<div class="wrap doc-body">
+  <div class="band">
+    <div class="band-grid">
+      {%- if doc.toc.length > 1 %}
+      <nav class="band-label doc-toc" aria-labelledby="toc-t">
+        <h2 id="toc-t">本页</h2>
+        <span class="smallcaps" lang="en">On this page</span>
+        <ol>{% for t in doc.toc %}<li><a href="#{{ t.id }}">{{ t.html | safe }}</a></li>{% endfor %}</ol>
+      </nav>
+      {%- else %}
+      <div class="band-label" aria-hidden="true"></div>
+      {%- endif %}
+      <div class="doc-col">
+        {%- set parts = doc.html.split("<p>[[体例]]</p>") %}
+        {%- for part in parts %}
+        <div class="prose">{{ part | safe }}</div>
+        {%- if not loop.last %}{{ a.anatomy("doc-anatomy") }}{% endif %}
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</div>
