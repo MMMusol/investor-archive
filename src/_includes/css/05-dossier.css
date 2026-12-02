@@ -1,0 +1,177 @@
+/* =========================================================
+   05 · 人物条目：卷首、目次、模块、栏目
+   ========================================================= */
+.dossier-head {
+  padding-block: clamp(2.5rem, 1.5rem + 4vw, 5rem) clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+.dossier-head .crumbs { margin-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem); }
+.dossier-title-grid {
+  display: grid;
+  gap: var(--s7) var(--rail-gap);
+  align-items: end;
+}
+@media (min-width: 60rem) {
+  .dossier-title-grid.has-portrait { grid-template-columns: minmax(0, 1fr) 17rem; }
+}
+.dossier-head .eyebrow { margin-bottom: var(--s5); }
+.name {
+  font-size: var(--fs-h1);
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  margin-left: -0.04em;
+}
+.name-en {
+  margin-top: var(--s3);
+  font-style: italic;
+  font-size: var(--fs-h3);
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+.name-en .orig { font-style: normal; margin-left: var(--s3); }
+.dossier-lead {
+  margin-top: var(--s6);
+  max-width: var(--measure-narrow);
+  font-size: var(--fs-lead);
+  line-height: 1.85;
+  color: var(--ink-2);
+}
+.facts {
+  margin-top: var(--s7);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0 var(--s6);
+  max-width: 54rem;
+}
+.facts > div { border-top: 1px solid var(--rule); padding-block: var(--s3); }
+.facts dt { font-size: var(--fs-meta); color: var(--ink-3); letter-spacing: 0.08em; }
+.facts dd { margin: var(--s1) 0 0; font-size: var(--fs-small); line-height: 1.7; }
+
+/* 肖像：档案式处理——固定比例裁切、细图注，不加边框与阴影 */
+.portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 30%;
+  background: var(--paper-deep);
+}
+.portrait figcaption {
+  margin-top: var(--s3);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+  color: var(--ink-3);
+}
+.portrait .credit { display: block; margin-top: var(--s1); }
+
+/* ---- 目次 ---- */
+.contents-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 0 var(--s7);
+}
+@media (min-width: 40rem) { .contents-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.contents-list li { border-top: 1px solid var(--rule); }
+.contents-list a {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: var(--s3);
+  padding-block: var(--s3);
+  text-decoration: none;
+}
+.contents-list .c-num { font-size: var(--fs-meta); color: var(--ink-3); }
+.contents-list .c-title {
+  font-family: var(--serif); font-weight: 600; letter-spacing: 0.06em;
+  text-decoration: underline; text-decoration-color: transparent;
+  text-underline-offset: 0.3em; text-decoration-thickness: 1px;
+  transition: text-decoration-color .18s var(--ease);
+}
+.contents-list a:hover .c-title { text-decoration-color: var(--mark); }
+.contents-list .c-state { font-size: var(--fs-meta); color: var(--ink-3); white-space: nowrap; }
+.contents-list .c-state.is-forthcoming::before {
+  content: ""; display: inline-block;
+  width: 5px; height: 5px; margin-right: 0.5em;
+  vertical-align: 0.15em;
+  background: var(--mark);
+}
+
+/* ---- 模块 ---- */
+.module {
+  border-top: 1px solid var(--rule-ink);
+  padding-top: var(--s5);
+  margin-top: var(--section-gap);
+  display: grid;
+  gap: var(--s6) var(--rail-gap);
+  scroll-margin-top: var(--s5);
+}
+@media (min-width: 60rem) {
+  .module { grid-template-columns: var(--rail) minmax(0, 1fr); }
+  .module-head { position: sticky; top: var(--s6); align-self: start; }
+}
+.module-num {
+  display: block;
+  font-family: var(--latin);
+  font-size: var(--fs-h3);
+  line-height: 1;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums;
+  margin-bottom: var(--s4);
+}
+.module-title { font-size: var(--fs-h2); letter-spacing: 0.08em; line-height: 1.3; }
+.module-head .smallcaps { display: block; margin-top: var(--s2); }
+.module-head .module-meta {
+  margin-top: var(--s5);
+  font-size: var(--fs-meta);
+  color: var(--ink-3);
+  line-height: var(--lh-meta);
+}
+.module-head .module-meta a { color: var(--ink-2); }
+@media (max-width: 59.99rem) {
+  .module-head { display: grid; grid-template-columns: auto 1fr; column-gap: var(--s4); align-items: baseline; }
+  .module-num { margin: 0; grid-row: span 2; font-size: var(--fs-h4); }
+  .module-head .smallcaps { margin-top: var(--s1); }
+  .module-head .module-meta { grid-column: 2; margin-top: var(--s3); }
+}
+/* 尚未刊出的模块：节奏收紧，连续出现时不显空旷 */
+.module.is-forthcoming { margin-top: clamp(3.5rem, 2.5rem + 3vw, 5.5rem); }
+.module.is-forthcoming .module-head { position: static; }
+.module-body { min-width: 0; }
+.module-intro { max-width: var(--measure); color: var(--ink-2); margin-bottom: var(--s7); }
+
+/* ---- 栏目 ---- */
+.section { scroll-margin-top: var(--s5); }
+.section + .section { margin-top: clamp(3rem, 2rem + 3vw, 4.5rem); }
+.section-head {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: var(--s1) var(--s4);
+  padding-bottom: var(--s3);
+  margin-bottom: var(--s6);
+  border-bottom: 1px solid var(--rule);
+  max-width: var(--measure);
+}
+.section-head h3, .section-head h2 { font-size: var(--fs-h3); letter-spacing: 0.06em; }
+.section-head .period { font-size: var(--fs-small); color: var(--ink-3); }
+.section-head .smallcaps { margin-left: auto; }
+.section-intro { max-width: var(--measure); color: var(--ink-2); margin-bottom: var(--s6); }
+.section > .prose + .records { margin-top: var(--s6); }
+
+.module-more { margin-top: var(--s7); }
+
+/* ---- 模块独立页 ---- */
+.module-page .module { margin-top: 0; }
+.pager {
+  margin-top: var(--section-gap);
+  border-top: 1px solid var(--rule-ink);
+  display: grid; gap: 0 var(--s7);
+}
+@media (min-width: 40rem) { .pager { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pager a {
+  display: block; padding-block: var(--s5);
+  text-decoration: none; border-bottom: 1px solid var(--rule);
+}
+.pager .p-label { display: block; font-size: var(--fs-meta); color: var(--ink-3); letter-spacing: 0.08em; }
+.pager .p-title { font-family: var(--serif); font-weight: 600; font-size: var(--fs-h4); letter-spacing: 0.06em; }
+.pager .next { text-align: right; }
+@media (min-width: 40rem) { .pager .next { grid-column: 2; } }
+.pager a:hover .p-title { text-decoration: underline; text-decoration-color: var(--mark); text-underline-offset: 0.3em; text-decoration-thickness: 1px; }
+
+/* ---- 样张说明 ---- */
+.specimen-note .prose { color: var(--ink-2); }
