@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+permalink: /indexes/sources/
+title: 来源总目
+description: 投资大师档案各条目所据文献的总目，按人物排列。
+---
+{%- import "macros/archive.njk" as a with context -%}
+<header class="page-head wrap">
+  <nav class="crumbs" aria-label="位置"><ol><li><a href="/">首页</a></li><li><a href="/indexes/">索引</a></li><li aria-current="page">来源总目</li></ol></nav>
+  <h1>来源总目</h1>
+  <p class="lead">各条目所据文献的汇总。一手来源标为「一手」，并尽量链接至原始页面。</p>
+</header>
+<div class="wrap">
+  <section class="band" aria-label="来源">
+    {%- if archive.sourcesIndex.length %}
+    {%- for g in archive.sourcesIndex %}
+    <div class="index-group">
+      <h2><a href="{{ g.module.url }}">{{ g.person.displayName }}</a>{% if g.person.name.en and g.person.name.zh %}<span class="smallcaps" lang="en">{{ g.person.name.en }}</span>{% endif %}</h2>
+      {{ a.recordList(g.entries, "sources", 3) }}
+    </div>
+    {%- endfor %}
+    {%- else %}
+    {{ a.forthcoming("来源总目将随各人物条目的来源模块自动生成。", [], archive.site.copy.forthcoming_default, "large") }}
+    {%- endif %}
+  </section>
+</div>
