@@ -158,11 +158,13 @@ main:focus { outline: none; }
 .band:first-child { margin-top: 0; }
 .band-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s5) var(--rail-gap);
 }
 @media (min-width: 60rem) {
   .band-grid { grid-template-columns: var(--rail) minmax(0, 1fr); }
 }
+.band-grid > * { min-width: 0; }
 .band-label h2 {
   font-size: var(--fs-h3);
   letter-spacing: 0.08em;
