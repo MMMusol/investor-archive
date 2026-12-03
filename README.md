@@ -34,6 +34,7 @@ npm start            # 本地预览，默认 http://localhost:8080 ，修改内�
 npm run check        # 只校验内容（错误会列出文件与位置）
 npm run build        # 构建到 _site/
 npm run check:links  # 构建后检查全部站内链接与锚点
+npm run audit        # 构建后逐页巡检文献全文（有无漏译、漏配原文、未渲染的标记）
 ```
 
 ## 目录
