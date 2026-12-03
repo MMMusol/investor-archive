@@ -1,0 +1,511 @@
+# 沃伦·巴菲特 · 人物条目
+# 事实均出自下方「来源」模块所列一手文献；中文为本站撰写与翻译。
+# 文献目录见同目录 documents.yaml。
+
+name:
+  zh: 沃伦·巴菲特
+  en: Warren E. Buffett
+no: 1
+sort_key: buffett
+status: deceased
+born:
+  date: "1930"
+  place: 内布拉斯加州奥马哈
+died:
+  date: 2026-12-01
+nationality: 美国
+roles: [投资人, 伯克希尔·哈撒韦荣誉董事长]
+summary: 执掌伯克希尔·哈撒韦六十年，以一年一度的致股东信与年会问答，把投资与经营之道公之于众。
+updated: 2026-12-03
+
+memorial:
+  text: 沃伦·巴菲特于 2026 年 12 月 1 日安详辞世，享年 96 岁。谨以此条目，致以最深的敬意。
+  source: berkshire-passing-2026
+  feature: true
+
+portrait:
+  src: people/warren-buffett/portrait.svg
+  alt: 沃伦·巴菲特的黑白肖像。白发，戴眼镜，身着深色细条纹西装与领带。
+  caption: 2015 年 4 月，美国精选投资峰会（SelectUSA Investment Summit）。
+  credit: 美国国际贸易管理局
+  source_url: https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg
+  license: 公有领域
+
+modules:
+
+  overview:
+    body: |
+      沃伦·E. 巴菲特（Warren E. Buffett，1930–2026），美国投资人、企业经营者。1930 年生于内布拉斯加州奥马哈，2026 年 12 月 1 日辞世，享年 96 岁。
+
+      1954 年，他赴纽约任职，在本·格雷厄姆与杰里·纽曼身边工作；一年半后回到奥马哈，以亲友的资金创办投资合伙，此后再没有离开这座城市。1965 年，他取得新英格兰纺织企业伯克希尔·哈撒韦的控制权。六十年间，这家当年连所得税都交不出的纺织厂，成长为业务遍及保险、铁路、能源、制造与零售的企业集团，并在 2024 年缴纳了美国企业史上最大的一笔所得税。
+
+      他与查理·芒格相交六十余年，是彼此唯一的事业伙伴。比投资成就更为人称道的，是他把所学公开传授的方式：一年一度的致股东信，以及在奥马哈股东大会上一答就是数小时的问答。2025 年底，他把首席执行官一职交给格雷格·阿贝尔；2026 年 9 月出任荣誉董事长。
+
+  life:
+    sections:
+      - id: early-years
+        title: 早年
+        period: 1930–1956
+        entries:
+          - id: born
+            date: "1930"
+            title: 生于奥马哈
+            body: 生于内布拉斯加州奥马哈。他后来写道，自己生于 1930 年，健康、还算聪明、是白人、是男性，又生在美国——「谢谢你，幸运女神。」
+            sources: [berkshire-passing-2026, thanksgiving-2025]
+          - id: father-congress
+            date: "1942"
+            title: 父亲当选国会议员
+            body: 父亲霍华德·巴菲特在国会选举中意外击败一位四届连任的议员。此后数年，巴菲特随家人在华盛顿度过少年时光。
+            sources: [thanksgiving-2025]
+          - id: new-york
+            date: "1954"
+            title: 赴纽约任职
+            body: 在曼哈顿接受了一份原以为会做一辈子的工作，在本·格雷厄姆与杰里·纽曼身边受到厚待，结识了许多终身的朋友。
+            sources: [thanksgiving-2025]
+          - id: return-omaha
+            date: "1956"
+            title: 回到奥马哈
+            body: 在纽约工作一年半后返回奥马哈，「从此再未远行」。
+            sources: [thanksgiving-2025]
+
+      - id: partnership-years
+        title: 合伙年代
+        period: 1956–1969
+        entries:
+          - id: home-1958
+            date: "1958"
+            title: 买下一生唯一的住宅
+            body: 在奥马哈买下自己第一处、也是唯一一处住宅，离他长大的地方约两英里，此后一直住在那里。
+            sources: [thanksgiving-2025]
+          - id: first-partner-letter
+            date: 1959-02-11
+            title: 现存最早的致合伙人信
+            body: rbcpa 公开存档中最早的一封致合伙人信，回顾 1958 年的股市。
+            sources: [rbcpa-letters-index]
+          - id: meets-munger
+            date: "1959"
+            title: 结识查理·芒格
+            body: 这一年，29 岁的巴菲特与 35 岁的芒格初次相识。两人此后相交六十余年。
+            sources: [thanksgiving-2025]
+          - id: berkshire-control
+            date: "1965"
+            title: 取得伯克希尔·哈撒韦的控制权
+            body: 伯克希尔当时是一家新英格兰纺织厂，当年一分所得税也没有缴纳。六十年后，他在信中称这次收购是「我的错误」——价格看似便宜，生意却注定衰亡；芒格当即看出了这一点。
+            sources: [berkshire-letter-2024, berkshire-passing-2026]
+          - id: only-dividend
+            date: 1967-01-03
+            title: 唯一一次现金分红
+            body: 伯克希尔发放公司史上唯一一次现金分红，每股 A 类股 10 美分，共 101,755 美元。
+            sources: [berkshire-letter-2024]
+          - id: national-indemnity
+            date: "1967"
+            title: 收购国民保险公司
+            body: 杰克·林沃尔特把他创办的国民保险公司（National Indemnity）卖给伯克希尔，这家公司日后成为伯克希尔庞大财产险业务的根基。
+            sources: [thanksgiving-2025]
+
+      - id: berkshire-years
+        title: 伯克希尔年代
+        period: 1970–2024
+        entries:
+          - id: letters-1977
+            date: "1977"
+            title: 官网现存最早的致股东信
+            body: 伯克希尔官网收录的致股东信始于 1977 年度。
+            sources: [berkshire-letters-index]
+          - id: principles-1983
+            date: "1983"
+            title: 写下 13 条所有者原则
+            body: 伯克希尔与蓝筹印花公司合并时，他写下 13 条「与所有者相关的经营原则」，后来收入《股东手册》。
+            sources: [berkshire-owners-manual]
+          - id: midamerican
+            date: "1999"
+            title: 中美能源并入伯克希尔
+            body: 经老友沃尔特·斯科特促成，中美能源（MidAmerican Energy）并入伯克希尔。格雷格·阿贝尔与巴菲特在这一年相识。
+            sources: [thanksgiving-2025, berkshire-passing-2026]
+          - id: buy-american
+            date: "2008"
+            title: 公开买入美国股票
+            body: 在人们对美国企业信心动摇之际，他公开写道，正在为个人账户买入美国股票——在此之前，这个账户只持有政府债券。
+            sources: [berkshire-passing-2026, nyt-2008-buy-american]
+          - id: fiftieth
+            date: "2014"
+            title: 伯克希尔五十周年
+            body: 与芒格各写一封回顾过去、展望未来的五十周年信。
+            sources: [berkshire-fiftieth]
+          - id: japan
+            date: 2019-07
+            title: 投资日本五大商社
+            body: 伯克希尔首次买入伊藤忠、丸红、三菱、三井、住友五家日本商社的股份。2023 年春，92 岁的巴菲特与阿贝尔同赴东京，会见五家公司的负责人。
+            sources: [berkshire-letter-2024, berkshire-passing-2026]
+
+      - id: final-years
+        title: 晚年
+        period: 2025–2026
+        entries:
+          - id: last-annual-letter
+            date: 2025-02-22
+            title: 最后一封致股东年信
+            body: 2024 年度致股东信落款。这是他亲笔撰写的最后一封年信。
+            sources: [berkshire-letter-2024, berkshire-letters-index]
+          - id: going-quiet
+            date: 2025-11-10
+            title: 「我要安静下来了」
+            body: 在感恩节寄语中宣布不再撰写年报信、不再在年会上长谈，此后改以每年的感恩节寄语与股东联系；格雷格·阿贝尔于年底接任首席执行官。
+            sources: [thanksgiving-2025]
+          - id: chairman-emeritus
+            date: 2026-09-18
+            title: 出任荣誉董事长
+            body: 出任荣誉董事长并留任董事，其子霍华德·巴菲特接任董事长。
+            sources: [berkshire-chairman-emeritus]
+          - id: last-thanksgiving
+            date: 2026-11-16
+            title: 最后一则感恩节寄语
+            body: 寄语只强调一件事：善意也会复利增长。
+            sources: [thanksgiving-2026]
+          - id: passing
+            date: 2026-12-01
+            title: 辞世
+            body: 安详辞世，享年 96 岁。伯克希尔宣布，将在下一届股东大会上与巴菲特家族一同纪念他的一生。
+            sources: [berkshire-passing-2026]
+
+  philosophy:
+    intro: 以下各条依据他本人的文字整理，表述为本站概括；原话见「语录」与「文献」。
+    sections:
+      - id: owner-principles
+        title: 与所有者相关的经营原则
+        intro: 1983 年写下，收入《股东手册》。这里择要列出。
+        entries:
+          - id: partnership-attitude
+            title: 公司是形式，合伙是态度
+            body: 股东是所有者兼合伙人，经营者自视为管理合伙人；公司只是股东拥有资产的通道，而不是资产的最终主人。
+            sources: [berkshire-owners-manual]
+          - id: eat-own-cooking
+            title: 与股东同舟
+            body: 董事们把大部分身家投在公司里——「吃自己做的饭」。
+            sources: [berkshire-owners-manual]
+          - id: per-share-value
+            title: 以每股内在价值论成败
+            body: 长期目标是提高每股内在价值的年均增长率；衡量成绩看每股的进步，而不看公司规模。
+            sources: [berkshire-owners-manual]
+          - id: sparing-debt
+            title: 审慎举债
+            body: 借钱尽量采用长期固定利率；宁可放弃有吸引力的机会，也不让资产负债表过度负债。
+            sources: [berkshire-owners-manual]
+          - id: no-wish-list
+            title: 只做用自己的钱也会做的事
+            body: 不拿股东的钱满足管理层的「愿望清单」；只有换回同等的企业价值时才发行新股。
+            sources: [berkshire-owners-manual]
+          - id: candor
+            title: 坦诚相告
+            body: 以「如果角色互换，我们想知道什么」为准绳，好坏都向股东交代清楚。
+            sources: [berkshire-owners-manual, berkshire-letter-2024]
+
+      - id: managing
+        title: 经营与用人
+        entries:
+          - id: correct-mistakes
+            title: 认错，并且及时纠正
+            body: 判断企业前景与评估经理人都会出错；最大的罪过是拖延纠错。问题不会因为一厢情愿而消失。
+            sources: [berkshire-letter-2024]
+          - id: never-the-school
+            title: 看人，不看学校
+            body: 挑选经理人从不看对方毕业于哪所学校。伟大的经营者也可能只读到六年级。
+            sources: [berkshire-letter-2024]
+          - id: praise-by-name
+            title: 表扬点名，批评论类
+            body: 谈到子公司的问题时，遵循汤姆·墨菲六十年前给他的建议：表扬时点名，批评时只论类别。
+            sources: [berkshire-letter-2024]
+          - id: equities-over-cash
+            title: 股权优先于现金
+            body: 伯克希尔的大部分资金永远投在股权上——无论全资控股还是部分持有，都不会把现金等价物看得比好企业更重。
+            sources: [berkshire-letter-2024]
+          - id: reinvest
+            title: 再投资与复利
+            body: 股东六十年放弃分红、持续再投资，起初微不足道，随时间滚成巨大的成果。
+            sources: [berkshire-letter-2024]
+
+  quotes:
+    inline_limit: 20
+    sections:
+      - id: on-life
+        title: 论人生
+        entries:
+          - id: obituary
+            text: 想好你希望讣告里怎样写你，然后去过配得上它的一生。
+            original: Decide what you would like your obituary to say and live the life to deserve it.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+          - id: kindness-priceless
+            text: 善意不花分文，却无价可估。
+            original: Kindness is costless but also priceless.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+          - id: kindness-compounds
+            text: 善意也会复利增长，而且比查理和我买过的任何东西都增长得更快。
+            original: "[Kindness] compounds, and at a better rate than anything Charlie and I ever bought."
+            translator: 本站译
+            source: thanksgiving-2026
+            date: 2026-11-16
+          - id: heroes
+            text: 慎选你的榜样，然后效仿他们。你永远不会完美，但总能变得更好。
+            original: Choose your heroes very carefully and then emulate them. You will never be perfect, but you can always be better.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+          - id: cleaning-lady
+            text: 请记住，清洁女工和董事长一样，都是有血有肉的人。
+            original: Keep in mind that the cleaning lady is as much a human being as the Chairman.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+          - id: never-too-late
+            text: 不要为过去的错误苛责自己——至少从中学到一点，然后继续向前。改进永远不嫌晚。
+            original: Don’t beat yourself up over past mistakes – learn at least a little from them and move on. It is never too late to improve.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+
+      - id: on-business
+        title: 论经营
+        entries:
+          - id: mistakes-fade
+            text: 错误终会淡去，赢家却能长久繁盛。
+            original: Mistakes fade away; winners can forever blossom.
+            translator: 本站译
+            source: berkshire-letter-2024
+            locator: 原件第 3 页
+          - id: partnership
+            text: 我们的形式是公司，我们的态度是合伙。
+            original: Although our form is corporate, our attitude is partnership.
+            translator: 本站译
+            source: berkshire-owners-manual
+            locator: 原则第 1 条
+          - id: cardinal-sin
+            text: 最大的罪过，是迟迟不去纠正错误。
+            original: The cardinal sin is delaying the correction of mistakes.
+            translator: 本站译
+            source: berkshire-letter-2024
+            locator: 原件第 1 页
+          - id: never-look-at-school
+            text: 我从不看候选人上的是哪所学校。从不！
+            original: I never look at where a candidate has gone to school. Never!
+            translator: 本站译
+            source: berkshire-letter-2024
+            locator: 原件第 3 页
+
+      - id: farewell
+        title: 告别
+        entries:
+          - id: going-quiet
+            text: 用英国人的话说，我要「安静下来」了。——差不多吧。
+            original: As the British would say, I’m “going quiet.” Sort of.
+            translator: 本站译
+            source: thanksgiving-2025
+            date: 2025-11-10
+          - id: father-time
+            text: 时间老人总是赢家。不过，他待我一向慷慨。
+            original: Father Time always wins. He has, however, been generous with me.
+            translator: 本站译
+            source: berkshire-chairman-emeritus
+            date: 2026-09-18
+          - id: best-job
+            text: 六十多年过去，我仍然拥有世界上最好的工作。
+            original: Sixty-plus years in, I still have the best job in the world.
+            translator: 本站译
+            source: berkshire-chairman-emeritus
+            date: 2026-09-18
+
+  works:
+    sections:
+      - id: writings
+        title: 著述
+        entries:
+          - id: security-i-like-best
+            title: 我最喜欢的证券
+            title_original: The Security I Like Best
+            kind: 文章
+            date: 1951-12-06
+            publisher: The Commercial and Financial Chronicle
+            description: 谈 GEICO 的投资文章。
+            url: https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/december-6-1951-555659
+          - id: partnership-letters
+            title: 致合伙人信
+            title_original: Letters to Partners
+            kind: 信件
+            date: 1959–1969
+            description: 合伙时期写给合伙人的信，见本条目「文献」。
+            url: https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/
+          - id: superinvestors
+            title: 格雷厄姆-多德都市的超级投资者
+            title_original: The Superinvestors of Graham-and-Doddsville
+            kind: 文章
+            date: "1984"
+            publisher: Hermes（哥伦比亚商学院刊物），1984 年秋季号
+            description: 链接为重印扫描件。
+            url: https://grahamanddoddsville.net/files/buffett__superinvestors_of_graham_and_doddsville.pdf
+          - id: shareholder-letters
+            title: 致伯克希尔股东信
+            title_original: Letters to Berkshire Hathaway Shareholders
+            kind: 信件
+            date: 1977–2024
+            description: 一年一度的致股东信；官网收录 1977–2024 年度。见本条目「文献」。
+            url: https://www.berkshirehathaway.com/letters/letters.html
+          - id: owners-manual
+            title: 股东手册
+            title_original: An Owner's Manual
+            kind: 手册
+            date: "1996"
+            description: 13 条与所有者相关的经营原则及评注。
+            url: https://www.berkshirehathaway.com/owners.html
+          - id: buy-american-op-ed
+            title: 买入美国。我正在买。
+            title_original: "Buy American. I Am."
+            kind: 评论
+            date: 2008-10-17
+            publisher: 《纽约时报》
+            url: https://www.nytimes.com/2008/10/17/opinion/17buffett.html
+          - id: past-present-future
+            title: 伯克希尔：过去、现在与未来
+            title_original: Berkshire – Past, Present and Future
+            kind: 信件
+            date: "2014"
+            description: 伯克希尔五十周年之际写给股东的长信。
+            url: https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf
+
+      - id: acquisitions
+        title: 收购与投资
+        entries:
+          - id: national-indemnity
+            title: 国民保险公司
+            title_original: National Indemnity
+            kind: 收购
+            date: "1967"
+            description: 伯克希尔财产险业务的根基。
+            sources: [thanksgiving-2025]
+          - id: midamerican
+            title: 中美能源
+            title_original: MidAmerican Energy
+            kind: 收购
+            date: "1999"
+            description: 由沃尔特·斯科特促成。格雷格·阿贝尔与巴菲特即在这一年相识。
+            sources: [thanksgiving-2025, berkshire-passing-2026]
+          - id: forest-river
+            title: 森林河
+            title_original: Forest River
+            kind: 收购
+            date: "2005"
+            description: 房车制造商。创办人皮特·利格尔主动提出出售给伯克希尔，此后经营十九年。
+            sources: [berkshire-letter-2024]
+          - id: japanese-trading-houses
+            title: 日本五大商社
+            title_original: ITOCHU, Marubeni, Mitsubishi, Mitsui, Sumitomo
+            kind: 投资
+            date: 2019-07
+            description: 长期持有的少数股权投资，2024 年底市值 235 亿美元。
+            sources: [berkshire-letter-2024]
+
+  sources:
+    sections:
+      - id: primary
+        title: 一手文献
+        entries:
+          - id: berkshire-passing-2026
+            title: Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus
+            note: 附首席执行官格雷格·阿贝尔所撰悼词「Warren Buffett, The Great American」。
+            author: Berkshire Hathaway Inc.
+            date: 2026-12-01
+            url: https://www.berkshirehathaway.com/dec0126.pdf
+            kind: 公司公告
+            primary: true
+            accessed: 2026-12-03
+          - id: thanksgiving-2026
+            title: 感恩节寄语（2026 年 11 月 16 日）
+            title_original: News Release, November 16, 2026
+            author: Warren E. Buffett
+            date: 2026-11-16
+            url: https://www.berkshirehathaway.com/news/nov1626.pdf
+            kind: 寄语
+            primary: true
+          - id: berkshire-chairman-emeritus
+            title: Warren E. Buffett Becomes Chairman Emeritus, Remains Director
+            note: 附巴菲特致股东信。
+            author: Berkshire Hathaway Inc.
+            date: 2026-09-18
+            url: https://www.berkshirehathaway.com/news/sep1826.pdf
+            kind: 公司公告
+            primary: true
+          - id: thanksgiving-2025
+            title: 感恩节寄语（2025 年 11 月 10 日）
+            title_original: News Release, November 10, 2025
+            author: Warren E. Buffett
+            date: 2025-11-10
+            url: https://www.berkshirehathaway.com/news/nov1025.pdf
+            kind: 寄语
+            primary: true
+          - id: berkshire-letter-2024
+            title: 2024 年致股东信
+            title_original: Letter to the Shareholders of Berkshire Hathaway Inc., 2024
+            author: Warren E. Buffett
+            date: 2025-02-22
+            url: https://www.berkshirehathaway.com/letters/2024ltr.pdf
+            kind: 股东信
+            primary: true
+          - id: berkshire-fiftieth
+            title: Berkshire – Past, Present and Future
+            author: Warren E. Buffett
+            url: https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf
+            kind: 特别信件
+            primary: true
+          - id: berkshire-owners-manual
+            title: An Owner's Manual
+            author: Warren E. Buffett
+            publisher: Berkshire Hathaway Inc.
+            date: "1996"
+            url: https://www.berkshirehathaway.com/owners.html
+            kind: 手册
+            primary: true
+          - id: berkshire-letters-index
+            title: Warren Buffett's Letters to Berkshire Shareholders
+            publisher: 伯克希尔·哈撒韦官网
+            url: https://www.berkshirehathaway.com/letters/letters.html
+            kind: 官网目录
+            primary: true
+          - id: berkshire-reports-index
+            title: Berkshire Hathaway Annual & Interim Reports
+            publisher: 伯克希尔·哈撒韦官网
+            url: https://www.berkshirehathaway.com/reports.html
+            kind: 官网目录
+            primary: true
+
+      - id: archives
+        title: 机构存档
+        entries:
+          - id: rbcpa-letters-index
+            title: Buffett Letters 1959 – Present
+            publisher: Redfield, Blonsky & Starinsky, LLC
+            url: https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/
+            kind: 信件存档目录
+          - id: fraser-fcic
+            title: FCIC Interview of Warren Buffett
+            publisher: 圣路易斯联邦储备银行 FRASER
+            date: 2010-05-26
+            url: https://fraser.stlouisfed.org/files/docs/historical/fct/fcic/fcic_interview_buffett_20100526.pdf
+            kind: 访谈记录
+
+      - id: media
+        title: 影像与报道
+        entries:
+          - id: cnbc-archive
+            title: Warren Buffett Archive
+            publisher: CNBC
+            url: https://buffett.cnbc.com/warren-buffett-archive
+            kind: 年会影像与逐字稿
+          - id: nyt-2008-buy-american
+            title: "Buy American. I Am."
+            author: Warren E. Buffett
+            publisher: The New York Times
+            date: 2008-10-17
+            url: https://www.nytimes.com/2008/10/17/opinion/17buffett.html
+            kind: 署名评论
