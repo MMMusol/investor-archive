@@ -185,6 +185,35 @@ content/people/warren-buffett/
 
 **补一篇导读**：找到该文献条目，加上 `summary` 与 `excerpts`，它会自动出现「中文导读」标记，并计入人物页的导读数。
 
+#### 全文（中英对照）
+
+每份文献可以有一份全文文件：`content/people/<slug>/<模块 id>/<文献 id>.md`（仅目录写法的人物）。有全文时，文献页以中文全文为主体，读者可一键切换「中英对照」，每段中文下方显示对应原文；左栏提供本篇目录与「查看原页」。
+
+```markdown
+---
+title_original: 2024 Letter to Berkshire Shareholders
+credits:
+  - 中文翻译：某某
+  - 校译：某某
+translation_source: pzponge/Yestoday        # 本站自译写「本站译」
+translation_source_url: https://github.com/...
+translation_license: GPL-3.0
+---
+
+英文段落。
+
+对应的中文段落。
+
+## 小节标题（可中英并列）
+
+英文段落……
+```
+
+- 中英段落交替排列即可，先英后中或先中后英都能自动识别；表格、列表、脚注（`[^1]`）照常书写。
+- 只放行 `<br>`、`<u>`、`<sup>`、`<sub>` 等少数内联标签，其余 HTML 会被转义。
+- 年报等以数据为主的文献可不放全文，用 `companion: <文献 id>` 指向对应的全文信件。
+- 构建后运行 `npm run audit`，逐页检查全文是否完整、有无漏配原文或未渲染的标记。
+
 ## 已故人物与纪念
 
 ```yaml
