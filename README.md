@@ -79,6 +79,7 @@ docs/DESIGN.md            设计说明（字体、色彩、字号、栅格、组
 | 语录 `quotes` | `id`、`text`、**`source`** | `original`、`lang`、`translator`、`locator`、`date`、`context` |
 | 作品与经历 `works` | `id`、`title` | `title_original`、`kind`、`date`、`publisher`、`description`、`url` |
 | 来源 `sources` | `id`、`title` | `author`、`publisher`、`date`、`url`、`archive_url`、`kind`、`primary`、`accessed` |
+| 文献 `documents` | `id`、`title` | `year`、`date`、`url`、`pages`、`cover`、`summary`（中文导读）、`excerpts`（摘译：`zh` / `en` / `locator`）、`featured` |
 
 构建时会校验：语录没有出处、引用了不存在的来源、`id` 重复或缺失等情况，都会让构建失败并指出位置。
 
