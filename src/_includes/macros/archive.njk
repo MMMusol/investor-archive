@@ -260,7 +260,7 @@
     <span class="d-meta">
       {%- if e.dateLabel %}<span>{{ e.dateLabel | nums | safe }}</span>{% endif -%}
       {%- if e.pages %}<span><span class="num">{{ e.pages }}</span> 页</span>{% endif -%}
-      {%- if e.hasReading %}<span class="d-badge">中文导读</span>{% endif -%}
+      {%- if e.hasFulltext %}<span class="d-badge">中英全文</span>{% elif e.hasReading %}<span class="d-badge">中文导读</span>{% endif -%}
     </span>
   </a>
 </li>
@@ -271,7 +271,7 @@
   <a href="{{ e.url }}" class="tilt">
     {{ docCover(e) }}
     <span class="dk-title">{{ e.title }}</span>
-    <span class="dk-meta">{% if e.pages %}<span class="num">{{ e.pages }}</span> 页{% endif %}{% if e.hasReading %} · 中文导读{% endif %}</span>
+    <span class="dk-meta">{% if e.pages %}<span class="num">{{ e.pages }}</span> 页{% endif %}{% if e.companion %} · 附致股东信全文{% endif %}</span>
   </a>
 </li>
 {%- endmacro %}
@@ -280,7 +280,7 @@
 {% macro documentsInline(m) -%}
 {%- if m.introHtml %}<div class="module-intro prose">{{ m.introHtml | safe }}</div>{% endif %}
 <p class="doc-stats">
-  <span>共 <span class="num">{{ m.entryCount }}</span> 份{% if m.readingCount %}，其中 <span class="num">{{ m.readingCount }}</span> 份已有中文导读{% endif %}。</span>
+  <span>共 <span class="num">{{ m.entryCount }}</span> 份{% if m.fulltextCount %}，其中 <span class="num">{{ m.fulltextCount }}</span> 份可直接阅读中英全文{% elif m.readingCount %}，其中 <span class="num">{{ m.readingCount }}</span> 份已有中文导读{% endif %}。</span>
   {%- for st in m.sectionStats %}<a href="{{ m.url }}#{{ st.anchor }}">{{ st.title }} <span class="num">{{ st.count }}</span></a>{% endfor %}
 </p>
 {%- if m.featuredDocs.length %}
