@@ -4,6 +4,14 @@
 # 字段：date（YYYY-MM-DD）、title（可选）、text（支持行内 Markdown）、links（可选）
 
 entries:
+  - date: 2026-12-03
+    title: 刊出首位人物条目：沃伦·巴菲特（1930–2026）
+    text: 沃伦·巴菲特于 2026 年 12 月 1 日辞世。条目以纪念规格刊出：生平时间线 21 条、理念与方法 11 条、语录 13 条，文献目录 119 份（其中 5 份附中文导读与摘译）、年报封面 18 幅；所据一手来源 13 条。同时新增「文献」模块与已故人物的纪念版式。
+    links:
+      - label: 沃伦·巴菲特
+        url: /people/warren-buffett/
+      - label: 文献库
+        url: /people/warren-buffett/documents/
   - date: 2026-12-02
     title: 第一版刊出
     text: 名录、索引、凡例与人物条目样张同时上线。人物条目将依馆藏稿陆续刊出。
