@@ -119,13 +119,14 @@
 
 {#- 记录分发：按类型调用对应排版 -#}
 {% macro record(e, level, index) -%}
-<li class="record" id="{{ e.anchor }}">
+<li class="record reveal" id="{{ e.anchor }}">
   <a class="pin" href="#{{ e.anchor }}" aria-label="本条链接" title="本条链接">¶</a>
   {%- if e.type == "timeline" %}{{ event(e, level) }}
   {%- elif e.type == "principles" %}{{ principle(e, level, index) }}
   {%- elif e.type == "quotes" %}{{ quote(e) }}
   {%- elif e.type == "works" %}{{ work(e, level) }}
   {%- elif e.type == "sources" %}{{ source(e) }}
+  {%- elif e.type == "documents" %}<a href="{{ e.url }}">{{ e.title }}</a>
   {%- endif %}
 </li>
 {%- endmacro %}
@@ -177,6 +178,9 @@
     {%- if m.isEmpty %}
     {{ forthcoming(m.description, m.plannedSections, m.forthcomingNote or archive.site.copy.forthcoming_default) }}
     {%- else %}
+    {%- if m.type == "documents" %}
+    {%- if mode == "inline" %}{{ documentsInline(m) }}{% else %}{{ documentsLibrary(m, level + 1) }}{% endif %}
+    {%- else %}
     {%- if m.introHtml %}<div class="module-intro prose">{{ m.introHtml | safe }}</div>{% endif %}
     {%- if m.bodyHtml %}<div class="prose">{{ m.bodyHtml | safe }}</div>{% endif %}
     {%- for s in sections %}
@@ -184,6 +188,7 @@
     {%- endfor %}
     {%- if mode == "inline" and m.truncated %}
     <p class="module-more"><a class="more-link" href="{{ m.url }}">{{ archive.site.copy.view_all }} <span class="num">{{ m.entryCount }}</span> 条<span class="arrow" aria-hidden="true">→</span></a></p>
+    {%- endif %}
     {%- endif %}
     {%- endif %}
   </div>
@@ -196,11 +201,11 @@
 {%- endmacro %}
 
 {% macro rosterRow(p) -%}
-<li class="roster-row">
+<li class="roster-row spot">
   <a href="{{ p.url }}">
     <span class="r-no num">{{ p.no | pad(3) if p.no else "" }}</span>
     <span class="r-name"><span class="zh">{{ p.name.zh or p.name.en }}</span>{% if p.name.zh and p.name.en %}<span class="en" lang="en">{{ p.name.en }}</span>{% endif %}</span>
-    <span class="r-life num">{{ p.lifespan }}</span>
+    <span class="r-life num">{{ p.lifespan }}{% if p.isDeceased %}<span class="r-mem">纪念</span>{% endif %}</span>
     <span class="r-summary">{{ p.summary }}</span>
   </a>
 </li>
@@ -230,4 +235,94 @@
   </li>
   {%- endif %}{% endfor %}
 </ol>
+{%- endmacro %}
+
+{#- =========================================================
+    文献：封面、条目行、人物页内联、文献库
+    ========================================================= -#}
+
+{#- 封面：有图用图；无图用统一的文字封面（年份 + 类别），不出现灰块 -#}
+{% macro docCover(e, size="") -%}
+<span class="doc-cover{% if size %} is-{{ size }}{% endif %}{% if not e.cover %} is-type{% endif %}" aria-hidden="true">
+  {%- if e.cover %}<img src="{{ e.cover }}" alt="" loading="lazy" decoding="async">
+  {%- else %}<span class="dc-kind">{{ e.sectionTitle }}</span><span class="dc-year num">{{ e.year }}</span><span class="dc-title">{{ e.titleOriginal or e.title }}</span>{% endif -%}
+</span>
+{%- endmacro %}
+
+{% macro docRow(e) -%}
+<li class="doc-row spot reveal" id="{{ e.anchor }}" data-search="{{ e.searchText }} {{ e.title | lower }}">
+  <a href="{{ e.url }}">
+    <span class="d-year num">{{ e.year }}</span>
+    <span class="d-main">
+      <span class="d-title">{{ e.title }}</span>
+      {%- if e.titleOriginal %}<span class="d-orig" lang="{{ e.lang }}">{{ e.titleOriginal }}</span>{% endif %}
+    </span>
+    <span class="d-meta">
+      {%- if e.dateLabel %}<span>{{ e.dateLabel | nums | safe }}</span>{% endif -%}
+      {%- if e.pages %}<span><span class="num">{{ e.pages }}</span> 页</span>{% endif -%}
+      {%- if e.hasReading %}<span class="d-badge">中文导读</span>{% endif -%}
+    </span>
+  </a>
+</li>
+{%- endmacro %}
+
+{% macro docCard(e) -%}
+<li class="doc-card reveal" id="{{ e.anchor }}" data-search="{{ e.searchText }} {{ e.title | lower }}">
+  <a href="{{ e.url }}" class="tilt">
+    {{ docCover(e) }}
+    <span class="dk-title">{{ e.title }}</span>
+    <span class="dk-meta">{% if e.pages %}<span class="num">{{ e.pages }}</span> 页{% endif %}{% if e.hasReading %} · 中文导读{% endif %}</span>
+  </a>
+</li>
+{%- endmacro %}
+
+{#- 人物页内：精选文献 + 封面带 + 各栏数量 + 进入文献库 -#}
+{% macro documentsInline(m) -%}
+{%- if m.introHtml %}<div class="module-intro prose">{{ m.introHtml | safe }}</div>{% endif %}
+<p class="doc-stats">
+  <span>共 <span class="num">{{ m.entryCount }}</span> 份{% if m.readingCount %}，其中 <span class="num">{{ m.readingCount }}</span> 份已有中文导读{% endif %}。</span>
+  {%- for st in m.sectionStats %}<a href="{{ m.url }}#{{ st.anchor }}">{{ st.title }} <span class="num">{{ st.count }}</span></a>{% endfor %}
+</p>
+{%- if m.featuredDocs.length %}
+<h3 class="doc-sub">精选导读</h3>
+<ul class="doc-list">{% for e in m.featuredDocs %}{{ docRow(e) }}{% endfor %}</ul>
+{%- endif %}
+{%- if m.coverDocs.length %}
+<h3 class="doc-sub">封面</h3>
+<ul class="cover-rail" aria-label="封面">{% for e in m.coverDocs %}{{ docCard(e) }}{% endfor %}</ul>
+{%- endif %}
+<p class="module-more"><a class="more-link" href="{{ m.url }}">进入文献库<span class="arrow" aria-hidden="true">→</span></a></p>
+{%- endmacro %}
+
+{#- 文献库（模块独立页）：检索 + 分类 + 按栏展示 -#}
+{% macro documentsLibrary(m, level) -%}
+{%- if m.introHtml %}<div class="module-intro prose">{{ m.introHtml | safe }}</div>{% endif %}
+<div class="lib-tools" data-library>
+  <label class="lib-search"><span class="visually-hidden">搜索文献</span><input type="search" placeholder="搜索标题或年份，例如 1965、owner" autocomplete="off" data-lib-search></label>
+  <div class="lib-chips" role="group" aria-label="按类别筛选">
+    <button type="button" class="chip is-on" data-lib-filter="all">全部 <span class="num">{{ m.entryCount }}</span></button>
+    {%- for st in m.sectionStats %}<button type="button" class="chip" data-lib-filter="{{ st.anchor }}">{{ st.title }} <span class="num">{{ st.count }}</span></button>{% endfor %}
+  </div>
+  <p class="lib-count" aria-live="polite" data-lib-count></p>
+</div>
+{%- for s in m.sections %}
+<section class="section lib-section" id="{{ s.anchor }}" aria-labelledby="{{ s.anchor }}-t" data-lib-section="{{ s.anchor }}">
+  <header class="section-head">
+    <h{{ level }} id="{{ s.anchor }}-t">{{ s.title }}</h{{ level }}>
+    {%- if s.period %}<span class="period num">{{ s.period }}</span>{% endif %}
+    <span class="smallcaps"><span class="num">{{ s.entries.length }}</span></span>
+  </header>
+  {%- if s.introHtml %}<div class="section-intro prose">{{ s.introHtml | safe }}</div>{% endif %}
+  {%- if s.entries.length %}
+    {%- if s.display == "covers" %}
+    <ul class="cover-grid">{% for e in s.entries %}{{ docCard(e) }}{% endfor %}</ul>
+    {%- else %}
+    <ul class="doc-list">{% for e in s.entries %}{{ docRow(e) }}{% endfor %}</ul>
+    {%- endif %}
+  {%- else %}
+  {{ forthcoming("", [], s.forthcomingNote or archive.site.copy.section_forthcoming, "compact") }}
+  {%- endif %}
+</section>
+{%- endfor %}
+<p class="lib-empty" hidden data-lib-empty>没有找到相符的文献。换个关键词试试。</p>
 {%- endmacro %}
