@@ -1,12 +1,22 @@
 # 文献目录：由资料包清单生成，并合并本站撰写的中文导读与摘译。
 # 新增导读：在对应条目下加 summary 与 excerpts（zh / en / locator）。
-intro: 巴菲特一生的书面文字，按类别与年份编目。每份文献都有独立页面：中文导读与摘译为主体，可展开对照英文原文；全文请经「阅读原件」前往一手来源。导读陆续刊出。
+intro: 巴菲特一生的书面文字，按类别与年份编目。点开任意一篇，即是中文全文，可一键切换中英对照；原件链接附在一旁。
 sections:
 - id: partnership
   title: 致合伙人信
-  period: 1959–1969
-  intro: 巴菲特合伙时期写给合伙人的信。依 rbcpa 公开存档编目；1956 年合伙协议与 1957 年的信未见于该存档。
+  period: 1958–1970
+  intro: 巴菲特合伙时期写给合伙人的信。1959–1969 年的 28 封依 rbcpa 公开存档；其余依 The Oracle's Classroom 汇编本。
   entries:
+  - id: partnership-1958-02
+    date: 1958-02
+    year: '1958'
+    title: 1957 年度致合伙人信
+    title_original: 1957 Annual Letter to Partners
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
   - id: partnership-1959-02-11
     date: '1959-02-11'
     year: '1959'
@@ -73,6 +83,16 @@ sections:
     pages: 7
     format: 扫描 PDF
     rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1962-11-01
+    date: '1962-11-01'
+    year: '1962'
+    title: 致合伙人（1962 年 11 月）
+    title_original: 1962 November Letter to Partners
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
   - id: partnership-1962-12-24
     date: '1962-12-24'
     year: '1962'
@@ -315,6 +335,46 @@ sections:
     pages: 4
     format: 扫描 PDF
     rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1969-10-09
+    date: '1969-10-09'
+    year: '1969'
+    title: 致合伙人（1969 年 10 月）
+    title_original: 1969 October Letter to Partners
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
+  - id: partnership-1969-12-05
+    date: '1969-12-05'
+    year: '1969'
+    title: 致合伙人（1969 年 12 月 5 日）
+    title_original: 1969 December Letter to Partners (1)
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
+  - id: partnership-1969-12-26
+    date: '1969-12-26'
+    year: '1969'
+    title: 致合伙人（1969 年 12 月 26 日）
+    title_original: 1969 December Letter to Partners (2)
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
+  - id: partnership-1970-02-25
+    date: '1970-02-25'
+    year: '1970'
+    title: 致合伙人（1970 年 2 月）
+    title_original: 1970 February Letter to Partners
+    author: Warren E. Buffett
+    publisher: The Oracle's Classroom 汇编本《Buffett Partnership Letters 1957–1970》
+    url: https://theoraclesclassroom.com/wp-content/uploads/2020/05/Buffett-Partnership-Letters-1957-1970-High-Quality.pdf
+    format: PDF 汇编
+    rights: 原件版权归作者所有；本站链接公开汇编本。
 - id: letters
   title: 致股东信
   period: 1971–2024
@@ -339,6 +399,16 @@ sections:
     publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
     url: https://www.rbcpa.com/wp-content/uploads/2023/06/1973.03.16.html
     format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1973
+    date: '1974-03-29'
+    year: '1973'
+    title: 1973 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1973
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/berkshire_1973_-letter.pdf
+    format: 扫描 PDF
     rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
   - id: letter-1974
     date: '1975-03-31'
@@ -909,6 +979,16 @@ sections:
   title: 寄语与声明
   period: 2025–2026
   entries:
+  - id: news-2023-11-21
+    date: '2023-11-21'
+    year: '2023'
+    title: 感恩节寄语（2023 年 11 月 21 日）
+    title_original: News Release, November 21, 2023
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/news/nov2123.pdf
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
   - id: thanksgiving-2025
     date: '2025-11-10'
     year: '2025'
@@ -1018,20 +1098,19 @@ sections:
     - zh: 我的好运，很大一部分来自那些善待我、却从不求回报的人。我感激他们每一位。这个感恩节，请谢谢你生命中这样一位无私的人；更好的是，去成为别人的恩人。
       en: Much of my good fortune has come in the form of people who were kind to me and expected nothing in return. I’m grateful to every one of them. This Thanksgiving, thank one of those selfless people in your own life. Better yet, be a benefactor for someone else.
       locator: 原件第 1 页
-- id: testimony
-  title: 访谈与证词
+- id: articles
+  title: 文章
   entries:
-  - id: fcic-interview-2010
-    date: '2010-05-26'
-    year: '2010'
-    title: 金融危机调查委员会访谈记录
-    title_original: FCIC Interview of Warren Buffett, May 26, 2010
-    author: 美国金融危机调查委员会（FCIC）
-    publisher: 圣路易斯联邦储备银行 FRASER 数字档案
-    url: https://fraser.stlouisfed.org/files/docs/historical/fct/fcic/fcic_interview_buffett_20100526.pdf
-    pages: 103
-    format: PDF
-    rights: 按 FRASER 的使用条件引用；本站仅作编目并链接原址。
+  - id: security-i-like-best
+    date: '1951-12-06'
+    year: '1951'
+    title: 我最喜欢的证券
+    title_original: The Security I Like Best
+    author: Warren E. Buffett
+    publisher: The Commercial and Financial Chronicle（重印扫描见 grahamanddoddsville.net）
+    url: https://www.grahamanddoddsville.net/wordpress/Files/Gurus/Warren%20Buffett/The%20Security%20I%20Like%20Best.pdf
+    format: 扫描 PDF
+    rights: 原件版权归作者及原出版方所有。
 - id: annual-reports
   title: 年报
   period: 1995–2025
@@ -1047,6 +1126,7 @@ sections:
     url: https://www.berkshirehathaway.com/1995ar/1995ar.html
     format: HTML
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-1995
   - id: annual-report-1996
     year: '1996'
     title: 1996 年年报
@@ -1056,6 +1136,7 @@ sections:
     url: https://www.berkshirehathaway.com/1996ar/1996.html
     format: HTML
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-1996
   - id: annual-report-1997
     year: '1997'
     title: 1997 年年报
@@ -1065,6 +1146,7 @@ sections:
     url: https://www.berkshirehathaway.com/1997ar/1997.html
     format: HTML
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-1997
   - id: annual-report-1998
     year: '1998'
     title: 1998 年年报
@@ -1075,6 +1157,7 @@ sections:
     pages: 74
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-1998
   - id: annual-report-1999
     year: '1999'
     title: 1999 年年报
@@ -1085,6 +1168,7 @@ sections:
     pages: 74
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-1999
   - id: annual-report-2000
     year: '2000'
     title: 2000 年年报
@@ -1095,6 +1179,7 @@ sections:
     pages: 78
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2000
   - id: annual-report-2001
     year: '2001'
     title: 2001 年年报
@@ -1105,6 +1190,7 @@ sections:
     pages: 74
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2001
   - id: annual-report-2002
     year: '2002'
     title: 2002 年年报
@@ -1115,6 +1201,7 @@ sections:
     pages: 78
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2002
   - id: annual-report-2003
     year: '2003'
     title: 2003 年年报
@@ -1125,6 +1212,7 @@ sections:
     pages: 78
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2003
   - id: annual-report-2004
     year: '2004'
     title: 2004 年年报
@@ -1135,6 +1223,7 @@ sections:
     pages: 82
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2004
   - id: annual-report-2005
     year: '2005'
     title: 2005 年年报
@@ -1145,6 +1234,7 @@ sections:
     pages: 82
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2005
   - id: annual-report-2006
     year: '2006'
     title: 2006 年年报
@@ -1155,6 +1245,7 @@ sections:
     pages: 82
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2006
   - id: annual-report-2007
     year: '2007'
     title: 2007 年年报
@@ -1165,6 +1256,7 @@ sections:
     pages: 78
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    companion: letter-2007
   - id: annual-report-2008
     year: '2008'
     title: 2008 年年报
@@ -1176,6 +1268,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2008.svg
+    companion: letter-2008
   - id: annual-report-2009
     year: '2009'
     title: 2009 年年报
@@ -1187,6 +1280,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2009.svg
+    companion: letter-2009
   - id: annual-report-2010
     year: '2010'
     title: 2010 年年报
@@ -1198,6 +1292,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2010.svg
+    companion: letter-2010
   - id: annual-report-2011
     year: '2011'
     title: 2011 年年报
@@ -1209,6 +1304,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2011.svg
+    companion: letter-2011
   - id: annual-report-2012
     year: '2012'
     title: 2012 年年报
@@ -1220,6 +1316,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2012.svg
+    companion: letter-2012
   - id: annual-report-2013
     year: '2013'
     title: 2013 年年报
@@ -1231,6 +1328,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2013.svg
+    companion: letter-2013
   - id: annual-report-2014
     year: '2014'
     title: 2014 年年报
@@ -1242,6 +1340,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2014.svg
+    companion: letter-2014
   - id: annual-report-2015
     year: '2015'
     title: 2015 年年报
@@ -1253,6 +1352,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2015.svg
+    companion: letter-2015
   - id: annual-report-2016
     year: '2016'
     title: 2016 年年报
@@ -1264,6 +1364,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2016.svg
+    companion: letter-2016
   - id: annual-report-2017
     year: '2017'
     title: 2017 年年报
@@ -1275,6 +1376,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2017.svg
+    companion: letter-2017
   - id: annual-report-2018
     year: '2018'
     title: 2018 年年报
@@ -1286,6 +1388,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2018.svg
+    companion: letter-2018
   - id: annual-report-2019
     year: '2019'
     title: 2019 年年报
@@ -1297,6 +1400,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2019.svg
+    companion: letter-2019
   - id: annual-report-2020
     year: '2020'
     title: 2020 年年报
@@ -1308,6 +1412,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2020.svg
+    companion: letter-2020
   - id: annual-report-2021
     year: '2021'
     title: 2021 年年报
@@ -1319,6 +1424,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2021.svg
+    companion: letter-2021
   - id: annual-report-2022
     year: '2022'
     title: 2022 年年报
@@ -1330,6 +1436,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2022.svg
+    companion: letter-2022
   - id: annual-report-2023
     year: '2023'
     title: 2023 年年报
@@ -1341,6 +1448,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2023.svg
+    companion: letter-2023
   - id: annual-report-2024
     year: '2024'
     title: 2024 年年报
@@ -1352,6 +1460,7 @@ sections:
     format: PDF
     rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
     cover: people/warren-buffett/covers/annual-report-2024.svg
+    companion: letter-2024
   - id: annual-report-2025
     year: '2025'
     title: 2025 年年报
