@@ -7,7 +7,8 @@
     "build": "eleventy",
     "check": "node scripts/check.js",
     "clean": "node -e \"require('fs').rmSync('_site',{recursive:true,force:true})\"",
-    "check:links": "node scripts/check-links.js"
+    "check:links": "node scripts/check-links.js",
+    "audit": "node scripts/audit-documents.js"
   },
   "license": "UNLICENSED",
   "type": "module",
@@ -17,6 +18,7 @@
     "@fontsource/noto-serif-sc": "^5.3.1",
     "js-yaml": "^5.5.0",
     "markdown-it": "^15.0.3",
+    "markdown-it-footnote": "^4.0.0",
     "vanilla-tilt": "^1.8.1"
   },
   "private": true,
