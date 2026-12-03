@@ -162,6 +162,47 @@ content/people/warren-buffett/
 
 其他记录写 `sources: [letter-1965]` 或 `source: letter-1965` 时，页面上的「依据」会链接到来源模块中的这一条；引用了不存在的来源 id，构建会报错。
 
+### 文献 · `documents`
+
+用于本人的信件、报告、演讲与访谈。每条文献会生成独立页面 `/people/<slug>/<模块 id>/<记录 id>/`：中文导读为主体，摘译可展开对照原文，「阅读原件」指向一手来源。
+
+| 字段 | 说明 |
+| --- | --- |
+| `id`、`title` | 必填。`title` 用中文，如「2024 年致股东信」 |
+| `title_original` | 原文标题 |
+| `year` | 列表左侧显示的年份（股东信用业务年度） |
+| `date` | 落款日期 |
+| `author`、`publisher` | 作者；原件所在网站或存档机构 |
+| `url` | 原件链接，一手来源优先 |
+| `pages`、`format` | 原件页数、格式（PDF / HTML / 扫描 PDF） |
+| `cover` | 封面图（相对 `content/media/`）；没有就不写，页面自动排成文字封面 |
+| `summary` | 中文导读（Markdown） |
+| `excerpts` | 摘译列表：`zh`（必填，本站译文）、`en`（原文）、`locator`（页码或小节） |
+| `featured` | `true` 时在人物页「精选导读」中展示 |
+| `rights` | 版权说明 |
+
+栏目上写 `display: covers`，该栏会以封面墙呈现（适合年报、书籍）。文献目录很长时，建议把模块拆到 `content/people/<slug>/documents.yaml`。
+
+**补一篇导读**：找到该文献条目，加上 `summary` 与 `excerpts`，它会自动出现「中文导读」标记，并计入人物页的导读数。
+
+## 已故人物与纪念
+
+```yaml
+status: deceased
+died:
+  date: 2026-12-01
+memorial:
+  text: 一句纪念语（依据讣告原文）
+  source: 来源模块中讣告的 id
+  feature: true        # 在首页「纪念」栏展示
+```
+
+已故人物的肖像自动以黑白呈现，名录中附「纪念」标记。
+
+## 图片
+
+肖像与封面放在 `content/media/people/<slug>/`。用 git 推送时可直接放 JPG/PNG；若经只能写文本的接口同步，可把 JPG 以 base64 包进同名 SVG（现有巴菲特的肖像与封面即如此），页面用法完全相同。肖像务必写明来源与授权（`credit`、`source_url`、`license`），优先使用公有领域或开放授权的图片。
+
 ## 六、日常操作
 
 ### 新增一位人物
