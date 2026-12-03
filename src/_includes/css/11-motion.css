@@ -1,0 +1,41 @@
+/* =========================================================
+   11 · 交互与动效（画龙点睛）
+   只在支持且未要求减少动效时启用；无脚本时一切照常可读。
+   - 光斑：鼠标经过列表行时，一圈极淡的纸色随指针移动
+   - 倾斜：封面随指针轻微倾斜（vanilla-tilt，MIT）
+   - 浮现：记录进入视口时轻轻上浮（CSS 滚动驱动动画）
+   ========================================================= */
+.spot { position: relative; }
+.spot > a { position: relative; z-index: 1; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .spot::before {
+    content: "";
+    position: absolute; inset: 0;
+    background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--paper-deep) 90%, transparent), transparent 70%);
+    opacity: 0;
+    transition: opacity .35s var(--ease);
+    pointer-events: none;
+  }
+  .spot:hover::before { opacity: 1; }
+
+  .tilt { transform-style: preserve-3d; will-change: transform; }
+  .tilt .doc-cover { transition: box-shadow .3s var(--ease); }
+  .tilt:hover .doc-cover { box-shadow: 0 0 0 1px var(--rule), 0 18px 30px -18px rgba(27, 26, 24, 0.35); }
+}
+
+/* 浮现：用浏览器原生的滚动驱动动画实现，不依赖脚本；
+   不支持的浏览器没有动效，内容在任何情况下都可见。 */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@media print { .reveal { animation: none !important; } }
