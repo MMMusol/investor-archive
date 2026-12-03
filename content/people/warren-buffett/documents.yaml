@@ -1,0 +1,1365 @@
+# 文献目录：由资料包清单生成，并合并本站撰写的中文导读与摘译。
+# 新增导读：在对应条目下加 summary 与 excerpts（zh / en / locator）。
+intro: 巴菲特一生的书面文字，按类别与年份编目。每份文献都有独立页面：中文导读与摘译为主体，可展开对照英文原文；全文请经「阅读原件」前往一手来源。导读陆续刊出。
+sections:
+- id: partnership
+  title: 致合伙人信
+  period: 1959–1969
+  intro: 巴菲特合伙时期写给合伙人的信。依 rbcpa 公开存档编目；1956 年合伙协议与 1957 年的信未见于该存档。
+  entries:
+  - id: partnership-1959-02-11
+    date: '1959-02-11'
+    year: '1959'
+    title: 1958 年股市综述
+    title_original: The General Stock Market in 1958
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1959.02.11.pdf
+    pages: 4
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1960-02-20
+    date: '1960-02-20'
+    year: '1960'
+    title: 1959 年股市综述
+    title_original: The General Stock Market in 1959
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1960.02.20.pdf
+    pages: 3
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1961-01-30
+    date: '1961-01-30'
+    year: '1961'
+    title: 1960 年股市综述
+    title_original: The General Stock Market in 1960
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1961.01.30.pdf
+    pages: 8
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1961-07-22
+    date: '1961-07-22'
+    year: '1961'
+    title: 致合伙人（1961 年 7 月）
+    title_original: To My Partners (1961-07-22)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1961.07.22.pdf
+    pages: 3
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1962-01-24
+    date: '1962-01-24'
+    year: '1962'
+    title: 1961 年业绩回顾
+    title_original: Our Performance in 1961
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1962.01.24.pdf
+    pages: 11
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1962-07-06
+    date: '1962-07-06'
+    year: '1962'
+    title: 提醒（1962 年 7 月）
+    title_original: A reminder
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1962.07.06.pdf
+    pages: 7
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1962-12-24
+    date: '1962-12-24'
+    year: '1962'
+    title: 致合伙人（1962 年 12 月）
+    title_original: To all Partners (1962-12-24)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1962.12.24-1.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1963-01-18
+    date: '1963-01-18'
+    year: '1963'
+    title: 基本准则
+    title_original: The Ground rules
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1963.01.18.pdf
+    pages: 13
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1963-07-10
+    date: '1963-07-10'
+    year: '1963'
+    title: 1963 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1963.07.10.pdf
+    pages: 7
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1963-11-06
+    date: '1963-11-06'
+    year: '1963'
+    title: 致合伙人（1963 年 11 月）
+    title_original: To all Partners (1963-11-06)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1963.11.06.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1963-12-26
+    date: '1963-12-26'
+    year: '1963'
+    title: 致合伙人（1963 年 12 月）
+    title_original: To all Partners (1963-12-26)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1963.12.26.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1964-01-18
+    date: '1964-01-18'
+    year: '1964'
+    title: 1963 年业绩回顾
+    title_original: Our Performance in 1963
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1964.01.18.pdf
+    pages: 15
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1964-07-08
+    date: '1964-07-08'
+    year: '1964'
+    title: 1964 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1964.07.08.pdf
+    pages: 5
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1965-01-18
+    date: '1965-01-18'
+    year: '1965'
+    title: 1964 年业绩回顾
+    title_original: Our Performance in 1964
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1965.01.18.pdf
+    pages: 14
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1965-07-09
+    date: '1965-07-09'
+    year: '1965'
+    title: 1965 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1965.07.09.pdf
+    pages: 5
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1965-11-01
+    date: '1965-11-01'
+    year: '1965'
+    title: 致 1966 年度的合伙人
+    title_original: To My Partners of 1966
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1965.11.01.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1966-01-20
+    date: '1966-01-20'
+    year: '1966'
+    title: 1965 年业绩回顾
+    title_original: Our Performance in 1965
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1966.01.20.pdf
+    pages: 14
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1966-07-12
+    date: '1966-07-12'
+    year: '1966'
+    title: 1966 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1966.07.12.pdf
+    pages: 6
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1966-11-01
+    date: '1966-11-01'
+    year: '1966'
+    title: 致 1967 年度的合伙人
+    title_original: To My Partners of 1967
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1966.11.01.pdf
+    pages: 3
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1967-01-25
+    date: '1967-01-25'
+    year: '1967'
+    title: 第一个十年
+    title_original: The First Decade
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1967.01.25.pdf
+    pages: 11
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1967-07-12
+    date: '1967-07-12'
+    year: '1967'
+    title: 1967 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1967.07.12.pdf
+    pages: 4
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1967-10-09
+    date: '1967-10-09'
+    year: '1967'
+    title: 致合伙人（1967 年 10 月）
+    title_original: To My Partners (1967-10-09)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1967.10.09.pdf
+    pages: 6
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1967-11-01
+    date: '1967-11-01'
+    year: '1967'
+    title: 致合伙人（1967 年 11 月）
+    title_original: To My Partners (1967-11-01)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1967.11.01.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1968-01-24
+    date: '1968-01-24'
+    year: '1968'
+    title: 1967 年业绩回顾
+    title_original: Our Performance in 1967
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1968.01.24.pdf
+    pages: 7
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1968-07-11
+    date: '1968-07-11'
+    year: '1968'
+    title: 1968 年上半年业绩
+    title_original: First Half Performance
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1968.07.11.pdf
+    pages: 5
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1968-11-01
+    date: '1968-11-01'
+    year: '1968'
+    title: 致合伙人（1968 年 11 月）
+    title_original: To My Partners (1968-11-01)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1968.11.01.pdf
+    pages: 2
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1969-01-22
+    date: '1969-01-22'
+    year: '1969'
+    title: 1968 年业绩回顾
+    title_original: Our Performance in 1968
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1969.01.22.pdf
+    pages: 9
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+  - id: partnership-1969-05-29
+    date: '1969-05-29'
+    year: '1969'
+    title: 致合伙人（1969 年 5 月）
+    title_original: To My Partners (1969-05-29)
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1969.05.29.pdf
+    pages: 4
+    format: 扫描 PDF
+    rights: 原件版权归作者所有；扫描件由 rbcpa.com 公开存档，本站仅作编目与导读并链接原址。
+- id: letters
+  title: 致股东信
+  period: 1971–2024
+  intro: 按业务年度排列。1971–1976 年度依 rbcpa 存档；1977–2024 年度依伯克希尔官网。2024 年度信是巴菲特亲笔的最后一封年信。
+  entries:
+  - id: letter-1971
+    date: '1972-03-13'
+    year: '1971'
+    title: 1971 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1971
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2023/06/1972.03.13.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1972
+    date: '1973-03-16'
+    year: '1972'
+    title: 1972 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1972
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2023/06/1973.03.16.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1974
+    date: '1975-03-31'
+    year: '1974'
+    title: 1974 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1974
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2023/06/1974_Berkshire_Letter.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1975
+    year: '1975'
+    title: 1975 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1975
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2023/06/1975_Berkshire_Letter.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1976
+    year: '1976'
+    title: 1976 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1976
+    author: Warren E. Buffett
+    publisher: Redfield, Blonsky & Starinsky 会计师事务所（rbcpa.com）公开存档
+    url: https://www.rbcpa.com/wp-content/uploads/2016/12/1976.pdf
+    format: 扫描 PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有；本站仅作编目与导读并链接原址。
+  - id: letter-1977
+    year: '1977'
+    title: 1977 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1977
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1977.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1978
+    year: '1978'
+    title: 1978 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1978
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1978.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1979
+    year: '1979'
+    title: 1979 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1979
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1979.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1980
+    year: '1980'
+    title: 1980 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1980
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1980.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1981
+    year: '1981'
+    title: 1981 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1981
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1981.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1982
+    year: '1982'
+    title: 1982 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1982
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1982.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1983
+    year: '1983'
+    title: 1983 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1983
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1983.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1984
+    year: '1984'
+    title: 1984 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1984
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1984.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1985
+    year: '1985'
+    title: 1985 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1985
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1985.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1986
+    year: '1986'
+    title: 1986 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1986
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1986.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1987
+    year: '1987'
+    title: 1987 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1987
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1987.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1988
+    year: '1988'
+    title: 1988 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1988
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1988.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1989
+    year: '1989'
+    title: 1989 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1989
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1989.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1990
+    year: '1990'
+    title: 1990 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1990
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1990.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1991
+    year: '1991'
+    title: 1991 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1991
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1991.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1992
+    year: '1992'
+    title: 1992 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1992
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1992.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1993
+    year: '1993'
+    title: 1993 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1993
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1993.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1994
+    year: '1994'
+    title: 1994 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1994
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1994.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1995
+    year: '1995'
+    title: 1995 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1995
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1995.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1996
+    year: '1996'
+    title: 1996 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1996
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1996.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1997
+    year: '1997'
+    title: 1997 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1997
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1997.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1998
+    year: '1998'
+    title: 1998 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1998
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/1998pdf.pdf
+    pages: 17
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-1999
+    year: '1999'
+    title: 1999 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 1999
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/final1999pdf.pdf
+    pages: 17
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2000
+    year: '2000'
+    title: 2000 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2000
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2000pdf.pdf
+    pages: 20
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2001
+    year: '2001'
+    title: 2001 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2001
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2001pdf.pdf
+    pages: 18
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2002
+    year: '2002'
+    title: 2002 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2002
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2002pdf.pdf
+    pages: 22
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2003
+    year: '2003'
+    title: 2003 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2003
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2003ltr.pdf
+    pages: 22
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2004
+    year: '2004'
+    title: 2004 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2004
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2004ltr.pdf
+    pages: 25
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2005
+    year: '2005'
+    title: 2005 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2005
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2005ltr.pdf
+    pages: 22
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2006
+    year: '2006'
+    title: 2006 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2006
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2006ltr.pdf
+    pages: 23
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2007
+    year: '2007'
+    title: 2007 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2007
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2007ltr.pdf
+    pages: 21
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2008
+    year: '2008'
+    title: 2008 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2008
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2008ltr.pdf
+    pages: 22
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2009
+    year: '2009'
+    title: 2009 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2009
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2009ltr.pdf
+    pages: 19
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2010
+    year: '2010'
+    title: 2010 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2010
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2010ltr.pdf
+    pages: 27
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2011
+    year: '2011'
+    title: 2011 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2011
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2011ltr.pdf
+    pages: 21
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2012
+    year: '2012'
+    title: 2012 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2012
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2012ltr.pdf
+    pages: 23
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2013
+    year: '2013'
+    title: 2013 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2013
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2013ltr.pdf
+    pages: 23
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2014
+    year: '2014'
+    title: 2014 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2014
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2014ltr.pdf
+    pages: 42
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2015
+    year: '2015'
+    title: 2015 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2015
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2015ltr.pdf
+    pages: 30
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2016
+    year: '2016'
+    title: 2016 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2016
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2016ltr.pdf
+    pages: 28
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2017
+    year: '2017'
+    title: 2017 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2017
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2017ltr.pdf
+    pages: 16
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2018
+    year: '2018'
+    title: 2018 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2018
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2018ltr.pdf
+    pages: 14
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2019
+    year: '2019'
+    title: 2019 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2019
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2019ltr.pdf
+    pages: 13
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2020
+    year: '2020'
+    title: 2020 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2020
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2020ltr.pdf
+    pages: 14
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2021
+    year: '2021'
+    title: 2021 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2021
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2021ltr.pdf
+    pages: 11
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2022
+    year: '2022'
+    title: 2022 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2022
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2022ltr.pdf
+    pages: 10
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2023
+    year: '2023'
+    title: 2023 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2023
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2023ltr.pdf
+    pages: 16
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+  - id: letter-2024
+    year: '2024'
+    title: 2024 年致股东信
+    title_original: Letter to Berkshire Hathaway Shareholders, 2024
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/letters/2024ltr.pdf
+    pages: 15
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+    featured: true
+    date: 2025-02-22
+    summary: '这是巴菲特以董事长身份写给股东的最后一封年信，落款 2025 年 2 月 22 日，时年 94 岁。
+
+
+      信从「报告」二字说起：伯克希尔每年交给股东的，除了法定的数字，还应有对公司实况与经营思路的坦白交代——就像他若是一名把积蓄托付出去的被动投资者，会希望别人怎样对待自己。由此引出全信的第一个主题：认错。他坦言自己在判断企业前景、评估经理人能力与品格上都犯过错，而最要紧的是不要拖延纠错。2019 至 2023 年间，他在信中用过 16 次「错误」一词。
+
+
+      接着他讲了一个人：森林河公司（Forest River）的创办人皮特·利格尔。2005 年两人初次见面，利格尔只要十万美元年薪，外加超额利润一成的奖金；此后十九年，他的业绩无人能及。巴菲特借此说明，自己挑选经理人从不看对方毕业于哪所学校。
+
+
+      全信最有分量的一段，是一项纪录：伯克希尔 2024 年向美国财政部缴纳了 268 亿美元所得税，超过美国政府历来从任何一家公司收到的税款；而 1965 年他接手时，这家纺织厂连一分钱所得税也没交。他把这归功于股东六十年来放弃分红、持续再投资——公司唯一一次现金分红发放于 1967 年。他随即重申：伯克希尔的大部分资金将永远投在股权上，而不是现金。
+
+
+      信的后半谈到对日本五大商社的长期持股、当年奥马哈股东大会的安排，并以他与 91 岁的妹妹伯蒂之间的家常收尾。
+
+      '
+    excerpts:
+    - zh: 最大的罪过，是迟迟不去纠正错误，也就是查理·芒格所说的「吮手指」。他常对我说，问题不会因为一厢情愿就消失，必须采取行动，无论那有多不舒服。
+      en: The cardinal sin is delaying the correction of mistakes or what Charlie Munger called “thumb-sucking.” Problems, he would tell me, cannot be wished away. They require action, however uncomfortable that may be.
+      locator: 原件第 1 页
+    - zh: 我们的经验是，一个正确的决定，假以时日，足以带来惊人的差别。（想想作为业务决策的 GEICO、作为用人决策的阿吉特·贾因，以及我有幸遇到查理·芒格——独一无二的合伙人、私人顾问与始终如一的朋友。）错误终会淡去，赢家却能长久繁盛。
+      en: And our experience is that a single winning decision can make a breathtaking difference over time. (Think GEICO as a business decision, Ajit Jain as a managerial decision and my luck in finding Charlie Munger as a one-of-a-kind partner, personal advisor and steadfast friend.) Mistakes fade away; winners can forever blossom.
+      locator: 原件第 3 页
+    - zh: 无论是全资控股还是部分持有，伯克希尔永远不会把持有现金等价物看得比拥有好企业更重。
+      en: Berkshire will never prefer ownership of cash-equivalent assets over the ownership of good businesses, whether controlled or only partially owned.
+      locator: 原件第 7 页
+- id: specials
+  title: 特别信件与手册
+  entries:
+  - id: owners-manual
+    date: '1996'
+    year: '1996'
+    title: 《股东手册》
+    title_original: An Owner's Manual
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/owners.html
+    format: HTML
+    rights: Copyright © 1996 By Warren E. Buffett. 本站提供中文导读与短段摘译，全文请阅读原件。
+    featured: true
+    summary: '《股东手册》是巴菲特写给伯克希尔股东的一份经营说明书，版权年份为 1996 年；官网现存的版本写于 1999 年 1 月——那一年因与通用再保险合并，伯克希尔的股东人数翻了一倍，约达 25 万人。
+
+
+      手册的核心，是他在 1983 年伯克希尔与蓝筹印花公司（Blue Chip Stamps）合并时写下的 13 条「与所有者相关的经营原则」。原则以斜体列出，每条附一段评注。它们回答的其实是同一个问题：股东把钱交给伯克希尔，可以期待管理层怎样对待这笔钱。
+
+
+      其中几条最见精神：公司是形式，合伙是态度——股东是所有者兼合伙人，经营者自视为管理合伙人；董事们把大部分身家投在公司里，「吃自己做的饭」；衡量成绩看每股内在价值的增长，而不看规模；审慎举债，宁可放弃机会也不过度加杠杆；不拿股东的钱去满足管理层的「愿望清单」；只有换回同等的企业价值时才发行新股；对股东坦诚相告，以「如果我们角色互换，我们想知道什么」为准绳。
+
+      '
+    excerpts:
+    - zh: 我们的形式是公司，我们的态度是合伙。查理·芒格和我把股东视为所有者兼合伙人，把自己视为管理合伙人。
+      en: Although our form is corporate, our attitude is partnership. Charlie Munger and I think of our shareholders as owner-partners, and of ourselves as managing partners.
+      locator: 原则第 1 条
+    - zh: 我们宁可放弃有吸引力的机会，也不让资产负债表过度负债。
+      en: We will reject interesting opportunities rather than over-leverage our balance sheet.
+      locator: 原则第 7 条
+    - zh: 我们的准则是：把我们若与诸位角色互换时想要知道的经营事实，告诉诸位。这是我们起码应尽的本分。
+      en: Our guideline is to tell you the business facts that we would want to know if our positions were reversed. We owe you no less.
+      locator: 原则第 12 条
+  - id: fiftieth-anniversary-letter
+    year: '2014'
+    title: 伯克希尔五十周年信：过去、现在与未来
+    title_original: Berkshire – Past, Present and Future
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf
+    pages: 15
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。
+  - id: message-geico-borsheims
+    title: 致读者：关于 GEICO 与 Borsheim's
+    title_original: A Message from Warren E. Buffett
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/message.html
+    format: HTML
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。
+- id: messages
+  title: 寄语与声明
+  period: 2025–2026
+  entries:
+  - id: thanksgiving-2025
+    date: '2025-11-10'
+    year: '2025'
+    title: 感恩节寄语：「我要安静下来了」
+    title_original: Thanksgiving Message to Fellow Shareholders, November 10, 2025
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/news/nov1025.pdf
+    pages: 8
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+    featured: true
+    summary: '2025 年 11 月 10 日，95 岁的巴菲特随一份股份捐赠公告发出这封长信。开篇便宣布：他将不再撰写伯克希尔的年报，也不再在年会上「没完没了地讲话」——用英国人的说法，他要「安静下来了」，只是「多少还会说一点」：此后每年感恩节，他会写信同股东和子女聊聊伯克希尔。格雷格·阿贝尔将于年底接任首席执行官。
+
+
+      信的前半是回忆。1938 年一次急性阑尾炎险些要了他的命；他细数那些在奥马哈近旁长大、日后深刻影响他一生的人——查理·芒格、斯坦·利普西、沃尔特·斯科特、唐·基奥——并打趣说，莫非奥马哈的水里有什么神奇成分。他认为，生在美国中部、扎根奥马哈，让伯克希尔和他自己都过得更好；而能活到高龄，靠的是一连串好运，和几位就住在附近的好医生。
+
+
+      中段谈身后安排。为了让三个子女趁着盛年处置他几乎全部的遗产，他决定加快向子女三家基金会的生前捐赠，同时保留相当数量的 A 类股，直到股东像信任他和查理那样信任阿贝尔。他也直言高管失智的风险、高管薪酬披露制度适得其反，并提醒股东：伯克希尔的股价今后仍可能跌去一半，不必绝望。
+
+
+      最后是几句人生忠告：不要为过去的错误苛责自己；想好你希望讣告里怎样写你，然后去过配得上它的一生；善意不花分文，却无价可估。
+
+      '
+    excerpts:
+    - zh: '我将不再撰写伯克希尔的年报，也不再在年会上没完没了地讲话。用英国人的话说，我要「安静下来」了。
+
+
+        ——差不多吧。
+
+        '
+      en: 'I will no longer be writing Berkshire’s annual report or talking endlessly at the annual meeting. As the British would say, I’m “going quiet.”
+
+
+        Sort of.
+
+        '
+      locator: 原件第 1 页
+    - zh: 别指望报社弄错来提醒你：想好你希望讣告里怎样写你，然后去过配得上它的一生。
+      en: 'Don’t count on a newsroom mix-up: Decide what you would like your obituary to say and live the life to deserve it.'
+      locator: 「A Few Final Thoughts」一节
+    - zh: 伟大不来自积累巨额的金钱、巨大的名声或政府里的大权。你以千百种方式中的任何一种帮助了某个人，就是帮助了这个世界。善意不花分文，却无价可估。
+      en: Greatness does not come about through accumulating great amounts of money, great amounts of publicity or great power in government. When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless.
+      locator: 「A Few Final Thoughts」一节
+    - zh: 请记住，清洁女工和董事长一样，都是有血有肉的人。
+      en: Keep in mind that the cleaning lady is as much a human being as the Chairman.
+      locator: 「A Few Final Thoughts」一节
+    - zh: 慎选你的榜样，然后效仿他们。你永远不会完美，但总能变得更好。
+      en: Choose your heroes very carefully and then emulate them. You will never be perfect, but you can always be better.
+      locator: 结尾
+  - id: letter-2026-09-18
+    date: '2026-09-18'
+    year: '2026'
+    title: 致股东：出任荣誉董事长
+    title_original: To My Fellow Shareholders, September 18, 2026
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/news/sep1826.pdf
+    pages: 2
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+    featured: true
+    summary: '2026 年 9 月 18 日，伯克希尔宣布巴菲特出任荣誉董事长并继续留任董事，由他的儿子霍华德·巴菲特接任董事长。随公告附上的，是巴菲特写给全体股东的这封短信——他以董事长身份写下的告别信。
+
+
+      信不长，却交代得清清楚楚。他先感谢股东：从一开始，他和查理寻找的就是以十年而不是以季度来思考的所有者。他说自己刚过完 96 岁生日，自 1965 年起为伯克希尔服务，六十多年过去，「仍然拥有世界上最好的工作」。
+
+
+      接着他说明交接的理由。格雷格·阿贝尔已在各方面全面担起首席执行官的职责，做出的重大决定他都无须再三斟酌；霍华德做了 33 年董事，这段「学徒期」比他自己 34 岁接掌公司之前还要长。阿贝尔经营公司，霍华德守护公司的文化与价值观——在巴菲特看来，这两样比资产负债表上的任何东西都更珍贵。
+
+
+      信以平静的一句收束：时间老人总是赢家，但他待我一向慷慨，让我看到伯克希尔走到了一个让我比以往任何时候都更有信心的地方。
+
+      '
+    excerpts:
+    - zh: 格雷格经营公司，霍华德守护公司的文化与价值观——这两样都比我们资产负债表上的任何东西更有价值。不妨把霍华德看作股东们持有的一张保单：有它在，但愿永远不必理赔。
+      en: Greg runs the company; Howard will guard its culture and values – both worth more than anything on our balance sheet. Think of Howard as a policy the shareholders own and hope never to claim against.
+      locator: 原件第 3 页
+    - zh: 担任各位的董事长，是我一生的荣幸；我从未把诸位的信任视为理所当然。时间老人总是赢家。不过，他待我一向慷慨。
+      en: Serving as your Chairman has been the privilege of a lifetime, and I have never taken your trust for granted. Father Time always wins. He has, however, been generous with me.
+      locator: 原件第 3 页
+  - id: thanksgiving-2026
+    date: '2026-11-16'
+    year: '2026'
+    title: 感恩节寄语：善意也会复利
+    title_original: Thanksgiving Message, November 16, 2026
+    author: Warren E. Buffett
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/news/nov1626.pdf
+    pages: 2
+    format: PDF
+    rights: 原件版权归作者及伯克希尔·哈撒韦公司所有。本站提供中文导读与短段摘译，全文请阅读原件。
+    featured: true
+    summary: '2026 年 11 月 16 日，巴菲特将 6,150 股 A 类股转换为 922.5 万股 B 类股，捐给四家家族基金会，并照例附上感恩节寄语。这是他生前的最后一则感恩节寄语；十五天后，他于 12 月 1 日辞世。
+
+
+      寄语很短。他重申，自己持有的全部伯克希尔股份都将捐给这四家基金会，并说对子女的能力与忠诚「百分之百信任」；对伯克希尔的信心，和九月时一样坚定。随后，他只想强调去年说过的一点：善意不花分文，却无价可估——一年之后，他只补充一句：善意也会复利增长，而且比他和查理买过的任何东西都增长得更快。
+
+
+      他感念本·格雷厄姆、乔·罗森菲尔德、汤姆·墨菲这些不求回报的师长，请读者在这个感恩节谢谢生命中那样无私的人；更好的是，去做别人生命里的那个人。
+
+      '
+    excerpts:
+    - zh: 去年感恩节，我写道：善意不花分文，却无价可估。一年过去，我只想再补充一句：善意也会复利增长，而且比查理和我买过的任何东西都增长得更快。
+      en: Last Thanksgiving I wrote that kindness is costless but also priceless. A year later, I would only add that it compounds, and at a better rate than anything Charlie and I ever bought.
+      locator: 原件第 1 页
+    - zh: 我的好运，很大一部分来自那些善待我、却从不求回报的人。我感激他们每一位。这个感恩节，请谢谢你生命中这样一位无私的人；更好的是，去成为别人的恩人。
+      en: Much of my good fortune has come in the form of people who were kind to me and expected nothing in return. I’m grateful to every one of them. This Thanksgiving, thank one of those selfless people in your own life. Better yet, be a benefactor for someone else.
+      locator: 原件第 1 页
+- id: testimony
+  title: 访谈与证词
+  entries:
+  - id: fcic-interview-2010
+    date: '2010-05-26'
+    year: '2010'
+    title: 金融危机调查委员会访谈记录
+    title_original: FCIC Interview of Warren Buffett, May 26, 2010
+    author: 美国金融危机调查委员会（FCIC）
+    publisher: 圣路易斯联邦储备银行 FRASER 数字档案
+    url: https://fraser.stlouisfed.org/files/docs/historical/fct/fcic/fcic_interview_buffett_20100526.pdf
+    pages: 103
+    format: PDF
+    rights: 按 FRASER 的使用条件引用；本站仅作编目并链接原址。
+- id: annual-reports
+  title: 年报
+  period: 1995–2025
+  display: covers
+  intro: 伯克希尔·哈撒韦年报。2008 年起的封面依原件首页缩略；此前各年以文字封面示意。
+  entries:
+  - id: annual-report-1995
+    year: '1995'
+    title: 1995 年年报
+    title_original: Berkshire Hathaway Inc. 1995 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/1995ar/1995ar.html
+    format: HTML
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-1996
+    year: '1996'
+    title: 1996 年年报
+    title_original: Berkshire Hathaway Inc. 1996 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/1996ar/1996.html
+    format: HTML
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-1997
+    year: '1997'
+    title: 1997 年年报
+    title_original: Berkshire Hathaway Inc. 1997 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/1997ar/1997.html
+    format: HTML
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-1998
+    year: '1998'
+    title: 1998 年年报
+    title_original: Berkshire Hathaway Inc. 1998 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/1998ar/1998ar.pdf
+    pages: 74
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-1999
+    year: '1999'
+    title: 1999 年年报
+    title_original: Berkshire Hathaway Inc. 1999 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/1999ar/1999ar.pdf
+    pages: 74
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2000
+    year: '2000'
+    title: 2000 年年报
+    title_original: Berkshire Hathaway Inc. 2000 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2000ar/2000ar.pdf
+    pages: 78
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2001
+    year: '2001'
+    title: 2001 年年报
+    title_original: Berkshire Hathaway Inc. 2001 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2001ar/2001ar.pdf
+    pages: 74
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2002
+    year: '2002'
+    title: 2002 年年报
+    title_original: Berkshire Hathaway Inc. 2002 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2002ar/2002ar.pdf
+    pages: 78
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2003
+    year: '2003'
+    title: 2003 年年报
+    title_original: Berkshire Hathaway Inc. 2003 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2003ar/2003ar.pdf
+    pages: 78
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2004
+    year: '2004'
+    title: 2004 年年报
+    title_original: Berkshire Hathaway Inc. 2004 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2004ar/2004ar.pdf
+    pages: 82
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2005
+    year: '2005'
+    title: 2005 年年报
+    title_original: Berkshire Hathaway Inc. 2005 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2005ar/2005ar.pdf
+    pages: 82
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2006
+    year: '2006'
+    title: 2006 年年报
+    title_original: Berkshire Hathaway Inc. 2006 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2006ar/2006ar.pdf
+    pages: 82
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2007
+    year: '2007'
+    title: 2007 年年报
+    title_original: Berkshire Hathaway Inc. 2007 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2007ar/2007ar.pdf
+    pages: 78
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+  - id: annual-report-2008
+    year: '2008'
+    title: 2008 年年报
+    title_original: Berkshire Hathaway Inc. 2008 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2008ar/2008ar.pdf
+    pages: 100
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2008.svg
+  - id: annual-report-2009
+    year: '2009'
+    title: 2009 年年报
+    title_original: Berkshire Hathaway Inc. 2009 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2009ar/2009ar.pdf
+    pages: 100
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2009.svg
+  - id: annual-report-2010
+    year: '2010'
+    title: 2010 年年报
+    title_original: Berkshire Hathaway Inc. 2010 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2010ar/2010ar.pdf
+    pages: 110
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2010.svg
+  - id: annual-report-2011
+    year: '2011'
+    title: 2011 年年报
+    title_original: Berkshire Hathaway Inc. 2011 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2011ar/2011ar.pdf
+    pages: 105
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2011.svg
+  - id: annual-report-2012
+    year: '2012'
+    title: 2012 年年报
+    title_original: Berkshire Hathaway Inc. 2012 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2012ar/2012ar.pdf
+    pages: 112
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2012.svg
+  - id: annual-report-2013
+    year: '2013'
+    title: 2013 年年报
+    title_original: Berkshire Hathaway Inc. 2013 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2013ar/2013ar.pdf
+    pages: 140
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2013.svg
+  - id: annual-report-2014
+    year: '2014'
+    title: 2014 年年报
+    title_original: Berkshire Hathaway Inc. 2014 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2014ar/2014ar.pdf
+    pages: 148
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2014.svg
+  - id: annual-report-2015
+    year: '2015'
+    title: 2015 年年报
+    title_original: Berkshire Hathaway Inc. 2015 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2015ar/2015ar.pdf
+    pages: 124
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2015.svg
+  - id: annual-report-2016
+    year: '2016'
+    title: 2016 年年报
+    title_original: Berkshire Hathaway Inc. 2016 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2016ar/2016ar.pdf
+    pages: 124
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2016.svg
+  - id: annual-report-2017
+    year: '2017'
+    title: 2017 年年报
+    title_original: Berkshire Hathaway Inc. 2017 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2017ar/2017ar.pdf
+    pages: 148
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2017.svg
+  - id: annual-report-2018
+    year: '2018'
+    title: 2018 年年报
+    title_original: Berkshire Hathaway Inc. 2018 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2018ar/2018ar.pdf
+    pages: 140
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2018.svg
+  - id: annual-report-2019
+    year: '2019'
+    title: 2019 年年报
+    title_original: Berkshire Hathaway Inc. 2019 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2019ar/2019ar.pdf
+    pages: 144
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2019.svg
+  - id: annual-report-2020
+    year: '2020'
+    title: 2020 年年报
+    title_original: Berkshire Hathaway Inc. 2020 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2020ar/2020ar.pdf
+    pages: 148
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2020.svg
+  - id: annual-report-2021
+    year: '2021'
+    title: 2021 年年报
+    title_original: Berkshire Hathaway Inc. 2021 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2021ar/2021ar.pdf
+    pages: 143
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2021.svg
+  - id: annual-report-2022
+    year: '2022'
+    title: 2022 年年报
+    title_original: Berkshire Hathaway Inc. 2022 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2022ar/2022ar.pdf
+    pages: 144
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2022.svg
+  - id: annual-report-2023
+    year: '2023'
+    title: 2023 年年报
+    title_original: Berkshire Hathaway Inc. 2023 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2023ar/2023ar.pdf
+    pages: 152
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2023.svg
+  - id: annual-report-2024
+    year: '2024'
+    title: 2024 年年报
+    title_original: Berkshire Hathaway Inc. 2024 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2024ar/2024ar.pdf
+    pages: 150
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2024.svg
+  - id: annual-report-2025
+    year: '2025'
+    title: 2025 年年报
+    title_original: Berkshire Hathaway Inc. 2025 Annual Report
+    author: Berkshire Hathaway Inc.
+    publisher: 伯克希尔·哈撒韦官网（berkshirehathaway.com）
+    url: https://www.berkshirehathaway.com/2025ar/2025ar.pdf
+    pages: 154
+    format: PDF
+    rights: 原件版权归伯克希尔·哈撒韦公司所有；封面缩略图仅用于编目识别。
+    cover: people/warren-buffett/covers/annual-report-2025.svg
