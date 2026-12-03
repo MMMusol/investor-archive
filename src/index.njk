@@ -18,6 +18,23 @@ permalink: /
 </section>
 
 <div class="wrap">
+  {%- for p in archive.memorials %}
+  <section class="band memorial-band" aria-labelledby="mem-{{ p.slug }}">
+    <div class="band-grid">
+      <div class="band-label"><h2 id="mem-{{ p.slug }}">纪念</h2><span class="smallcaps" lang="en">In Memoriam</span></div>
+      <a class="mem-card spot" href="{{ p.url }}">
+        {%- if p.portrait %}<img class="mem-portrait" src="{{ p.portrait.src }}" alt="{{ p.portrait.alt }}" loading="lazy">{% endif %}
+        <span class="mem-body">
+          <span class="mem-name">{{ p.name.zh }}</span>
+          {%- if p.name.en %}<span class="mem-en" lang="en">{{ p.name.en }}</span>{% endif %}
+          <span class="mem-life num">{{ p.lifespan }}</span>
+          <span class="mem-text">{{ p.memorial.html | safe }}</span>
+          <span class="more-link">阅读条目<span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+    </div>
+  </section>
+  {%- endfor %}
   <section class="band" aria-labelledby="roster-t">
     <div class="band-grid">
       <div class="band-label">
