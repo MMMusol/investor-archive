@@ -1,0 +1,98 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: { data: "archive.docPages", size: 1, alias: "dp", addAllPagesToCollections: true },
+  permalink: "{{ dp.doc.url }}",
+  ogType: "article",
+  eleventyComputed: {
+    title: (d) => `${d.dp.doc.title} · ${d.dp.person.displayName}`,
+    description: (d) => `${d.dp.person.displayName}《${d.dp.doc.titleOriginal || d.dp.doc.title}》${d.dp.doc.hasReading ? "的中文导读与摘译" : "的编目信息"}，附原件链接。`,
+    noindex: (d) => !d.dp.person.listed
+  }
+}
+---
+{#- 单份文献：中文导读为主体，摘译可展开对照原文，原件链接至一手来源 -#}
+{%- import "macros/archive.njk" as a with context -%}
+{%- set person = dp.person -%}{%- set m = dp.module -%}{%- set d = dp.doc -%}
+<article class="docpage">
+  <header class="page-head wrap">
+    <nav class="crumbs" aria-label="位置">
+      <ol>
+        <li><a href="/people/">名录</a></li>
+        <li><a href="{{ person.url }}">{{ person.displayName }}</a></li>
+        <li><a href="{{ m.url }}">{{ m.title }}</a></li>
+        <li aria-current="page">{{ d.year }}</li>
+      </ol>
+    </nav>
+    <div class="docpage-head{% if d.cover %} has-cover{% endif %}">
+      <div>
+        <p class="eyebrow"><span>{{ d.sectionTitle }}</span>{% if d.dateLabel %}<span class="sep" aria-hidden="true">/</span><span>{{ d.dateLabel | nums | safe }}</span>{% endif %}{% if d.pages %}<span class="sep" aria-hidden="true">/</span><span>原件 <span class="num">{{ d.pages }}</span> 页</span>{% endif %}</p>
+        <h1>{{ d.title }}</h1>
+        {%- if d.titleOriginal %}<p class="docpage-orig" lang="{{ d.lang }}">{{ d.titleOriginal }}</p>{% endif %}
+        <p class="docpage-actions">
+          {%- if d.url %}<a class="btn" href="{{ d.url }}" rel="noopener">阅读原件{% if d.format %}（{{ d.format }}）{% endif %}<span class="arrow" aria-hidden="true">↗</span></a>{% endif %}
+          {%- if d.excerpts.length %}<a class="more-link" href="#excerpts">摘译 <span class="num">{{ d.excerpts.length }}</span> 段</a>{% endif %}
+        </p>
+      </div>
+      {%- if d.cover %}<div class="docpage-cover tilt">{{ a.docCover(d, "large") }}</div>{% endif %}
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="band" aria-labelledby="reading-t">
+      <div class="band-grid">
+        <div class="band-label"><h2 id="reading-t">导读</h2><span class="smallcaps" lang="en">Reading Notes</span></div>
+        <div>
+          {%- if d.summaryHtml %}
+          <div class="prose docpage-summary">{{ d.summaryHtml | safe }}</div>
+          {%- else %}
+          {{ a.forthcoming("本篇的中文导读与摘译将陆续刊出。原件可先经上方链接阅读。", [], archive.site.copy.forthcoming_default) }}
+          {%- endif %}
+        </div>
+      </div>
+    </section>
+
+    {%- if d.excerpts.length %}
+    <section class="band" id="excerpts" aria-labelledby="excerpts-t">
+      <div class="band-grid">
+        <div class="band-label"><h2 id="excerpts-t">摘译</h2><span class="smallcaps" lang="en">Excerpts</span><p class="band-aside">本站译文。每段可展开对照原文。</p></div>
+        <ol class="excerpts">
+          {%- for x in d.excerpts %}
+          <li class="excerpt reveal" id="x{{ loop.index }}">
+            <a class="pin" href="#x{{ loop.index }}" aria-label="本段链接">¶</a>
+            <blockquote class="ex-zh">{{ x.zhHtml | safe }}</blockquote>
+            {%- if x.locator %}<p class="ex-loc">{{ x.locator }}</p>{% endif %}
+            {%- if x.enHtml %}
+            <details class="ex-en">
+              <summary>对照原文</summary>
+              <div lang="{{ d.lang }}">{{ x.enHtml | safe }}</div>
+            </details>
+            {%- endif %}
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </section>
+    {%- endif %}
+
+    <section class="band" aria-labelledby="about-doc-t">
+      <div class="band-grid">
+        <div class="band-label"><h2 id="about-doc-t">关于原件</h2><span class="smallcaps" lang="en">Original</span></div>
+        <dl class="facts doc-facts">
+          {%- if d.author %}<div><dt>作者</dt><dd>{{ d.author }}</dd></div>{% endif %}
+          {%- if d.dateLabel %}<div><dt>日期</dt><dd>{{ d.dateLabel | nums | safe }}</dd></div>{% endif %}
+          {%- if d.publisher %}<div><dt>原件来源</dt><dd>{{ d.publisher }}</dd></div>{% endif %}
+          {%- if d.pages %}<div><dt>篇幅</dt><dd><span class="num">{{ d.pages }}</span> 页</dd></div>{% endif %}
+          {%- if d.url %}<div class="wide"><dt>原件链接</dt><dd><a href="{{ d.url }}" rel="noopener" class="break">{{ d.url }}</a></dd></div>{% endif %}
+          <div class="wide"><dt>版权</dt><dd>{{ d.rights or "原件版权归作者及原出版方所有。本站提供中文导读与短段摘译，全文请阅读原件。" }}</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="按时间顺序的上一篇与下一篇">
+      {%- if d.prev %}<a class="prev" href="{{ d.prev.url }}"><span class="p-label">上一篇</span><span class="p-title">{{ d.prev.title }}</span></a>{% endif %}
+      {%- if d.next %}<a class="next" href="{{ d.next.url }}"><span class="p-label">下一篇</span><span class="p-title">{{ d.next.title }}</span></a>{% endif %}
+    </nav>
+    <p class="module-more"><a class="more-link" href="{{ m.url }}">返回文献库<span class="arrow" aria-hidden="true">→</span></a></p>
+  </div>
+</article>
