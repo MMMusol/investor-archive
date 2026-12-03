@@ -7,11 +7,16 @@
 .dossier-head .crumbs { margin-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem); }
 .dossier-title-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s7) var(--rail-gap);
   align-items: end;
 }
 @media (min-width: 60rem) {
   .dossier-title-grid.has-portrait { grid-template-columns: minmax(0, 1fr) 17rem; }
+}
+.dossier-title-grid > * { min-width: 0; }
+@media (max-width: 59.99rem) {
+  .portrait { max-width: 15rem; }
 }
 .dossier-head .eyebrow { margin-bottom: var(--s5); }
 .name {
