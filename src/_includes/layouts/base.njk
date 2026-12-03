@@ -38,5 +38,7 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
+  <script src="/assets/vendor/vanilla-tilt.min.js?v={{ buildTime | version }}" defer></script>
+  <script src="/assets/site.js?v={{ buildTime | version }}" defer></script>
 </body>
 </html>
