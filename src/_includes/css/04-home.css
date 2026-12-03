@@ -71,7 +71,7 @@
 .roster-row > a:hover .zh { text-decoration-color: var(--mark); }
 @media (min-width: 60rem) {
   .roster-row > a {
-    grid-template-columns: 3.25rem minmax(0, 16rem) 7rem minmax(0, 1fr);
+    grid-template-columns: 3.25rem minmax(0, 16rem) 9rem minmax(0, 1fr);
     align-items: baseline;
     gap: var(--s6);
   }
@@ -106,7 +106,7 @@
 @media (min-width: 60rem) {
   .roster-heads {
     display: grid;
-    grid-template-columns: 3.25rem minmax(0, 16rem) 7rem minmax(0, 1fr);
+    grid-template-columns: 3.25rem minmax(0, 16rem) 9rem minmax(0, 1fr);
     gap: var(--s6);
   }
 }
