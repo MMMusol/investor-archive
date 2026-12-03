@@ -50,6 +50,14 @@ modules:
     description: 代表性的著作、信件、机构与经历，按类别收录。
     forthcoming: 随馆藏稿陆续刊出。
 
+  - id: documents
+    type: documents
+    title: 文献
+    title_en: Writings & Records
+    description: 本人的信件、报告、演讲与访谈，按年编目；每份附中文导读与摘译，原件链接至一手来源。
+    forthcoming: 文献按年编目，随馆藏稿陆续刊出。
+    inline_limit: 6
+
   - id: sources
     type: sources
     title: 来源
