@@ -71,3 +71,47 @@
     if (m) { input.value = decodeURIComponent(m[1].replace(/\+/g, " ")); apply(); }
   });
 })();
+
+/* 阅读页：中文 / 中英对照切换（记住读者的选择）、阅读进度、目录高亮 */
+(function () {
+  "use strict";
+  var ft = document.querySelector("[data-fulltext]");
+  if (!ft) return;
+  document.documentElement.classList.add("js-reader");
+  var seg = document.querySelector("[data-reader-mode]");
+  var KEY = "ia-reader-mode";
+  function setMode(mode) {
+    ft.classList.toggle("mode-both", mode === "both");
+    ft.classList.toggle("mode-zh", mode !== "both");
+    if (seg) Array.prototype.forEach.call(seg.querySelectorAll("button"), function (b) {
+      var on = b.getAttribute("data-mode") === mode;
+      b.classList.toggle("is-on", on); b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    try { localStorage.setItem(KEY, mode); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (/[?&]lang=both/.test(location.search)) saved = "both";
+  setMode(saved === "both" ? "both" : "zh");
+  if (seg) seg.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button[data-mode]") : null;
+    if (b) setMode(b.getAttribute("data-mode"));
+  });
+
+  var bar = document.querySelector("[data-read-progress]");
+  var links = Array.prototype.slice.call(document.querySelectorAll(".rr-toc a"));
+  var heads = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var r = ft.getBoundingClientRect();
+    var total = r.height - window.innerHeight * 0.6;
+    var p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+    if (bar) bar.style.width = (p * 100).toFixed(1) + "%";
+    var cur = -1;
+    for (var i = 0; i < heads.length; i++) if (heads[i] && heads[i].getBoundingClientRect().top < 120) cur = i;
+    links.forEach(function (a, i) { a.classList.toggle("is-current", i === cur); });
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+})();
