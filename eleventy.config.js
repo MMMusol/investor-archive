@@ -32,6 +32,8 @@ export default function (eleventyConfig) {
 
   for (const glob of FONT_FILES) eleventyConfig.addPassthroughCopy({ [glob]: "assets/fonts" });
   eleventyConfig.addPassthroughCopy({ "src/assets/static": "/" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets" });
+  eleventyConfig.addPassthroughCopy({ "node_modules/vanilla-tilt/dist/vanilla-tilt.min.js": "assets/vendor/vanilla-tilt.min.js" });
   eleventyConfig.addPassthroughCopy({ "content/media": "media" });
 
   // ---- 过滤器 ----
