@@ -1,7 +1,7 @@
 {#- 人物条目：卷首 + 目次 + 模块。样张与真实人物共用同一模板。 -#}
 {%- import "macros/archive.njk" as a with context -%}
-{%- set statusLabel = {"living": "在世", "deceased": "已故"}[person.status] -%}
-<article class="dossier">
+{%- set statusLabel = {"living": "在世", "deceased": "纪念"}[person.status] -%}
+<article class="dossier{% if person.isDeceased %} is-deceased{% endif %}">
   <header class="dossier-head wrap">
     <nav class="crumbs" aria-label="位置">
       <ol>
@@ -25,6 +25,9 @@
         <h1 class="name">{{ person.name.zh or person.name.en }}</h1>
         {%- if person.name.zh and person.name.en %}
         <p class="name-en" lang="en">{{ person.name.en }}{% if person.name.original %}<span class="orig" lang="">{{ person.name.original }}</span>{% endif %}</p>
+        {%- endif %}
+        {%- if person.memorial %}
+        <p class="memorial-line"><span class="mem-mark" aria-hidden="true"></span>{{ person.memorial.html | safe }}{% if person.memorial.source %}<a class="mem-src" href="{{ person.memorial.source.url }}" rel="noopener">讣告原文</a>{% endif %}</p>
         {%- endif %}
         {%- if person.summaryHtml %}
         <p class="dossier-lead">{{ person.summaryHtml | safe }}</p>
