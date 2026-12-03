@@ -78,14 +78,14 @@
 }
 .quote figcaption {
   margin-top: var(--s4);
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) 0;
+  display: block;
   font-size: var(--fs-small);
   color: var(--ink-2);
   line-height: var(--lh-meta);
 }
 .quote .dash { font-family: var(--serif); color: var(--ink-3); margin-right: 0.4em; letter-spacing: -0.05em; }
 .quote figcaption .q-date::before, .quote figcaption .q-loc::before { content: "，"; }
-.quote .translator { flex-basis: 100%; font-size: var(--fs-meta); color: var(--ink-3); margin-top: var(--s1); }
+.quote .translator { display: block; font-size: var(--fs-meta); color: var(--ink-3); margin-top: var(--s1); }
 .quote .context { margin-top: var(--s3); font-size: var(--fs-small); color: var(--ink-2); }
 
 /* ---- 来源：书目式 ---- */
