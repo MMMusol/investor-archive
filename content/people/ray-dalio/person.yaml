@@ -1,0 +1,464 @@
+# 瑞·达里奥 · 人物条目
+# 事实均出自下方「来源」模块所列文献（以桥水官网《Our Founder》与本人官网为主）；中文为本站撰写与翻译。
+# 文献目录见同目录 documents.yaml。
+
+name:
+  zh: 瑞·达里奥
+  en: Ray Dalio
+no: 2
+sort_key: dalio
+status: living
+born:
+  date: "1949"
+nationality: 美国
+roles: [投资人, 桥水基金创始人, 作者]
+summary: 1975 年在纽约两居室公寓里创办桥水基金，把投资与经营之道写成「原则」公之于众；2022 年完成向下一代的交接。
+updated: 2026-12-08
+
+portrait:
+  src: people/ray-dalio/portrait.svg
+  alt: 瑞·达里奥在台上发言。灰白头发，身穿深色开衫与浅蓝衬衫，佩戴耳麦，右手抬起示意。
+  caption: 2018 年 11 月 7 日，里斯本网络峰会（Web Summit）论坛舞台。照片经裁切。
+  credit: Harry Murphy / Web Summit（经 Sportsfile）
+  source_url: https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg
+  license: CC BY 2.0
+
+modules:
+
+  overview:
+    body: |
+      瑞·达里奥（Ray Dalio，1949– ），美国投资人，桥水基金（Bridgewater Associates）创始人。他在纽约长岛一个普通中产家庭长大，父亲是爵士乐手，母亲操持家务；十二岁在高尔夫球场当球童时迷上股票，用攒下的小费买进人生第一只股票。
+
+      1973 年从哈佛商学院取得 MBA，在华尔街两家公司短暂任职后，于 1975 年在纽约的两居室公寓里创办桥水。此后近五十年间，他先后担任桥水的首席执行官、首席投资官与董事长，把它经营成全球最大的对冲基金；「全天候 / 风险平价」与「纯阿尔法」等做法出自他与桥水，并为业界广泛采用。
+
+      他把自己的成功归于一套「任何人都能采用」的原则，而非个人的特别之处。2017 年卸任首席执行官后，他把主要精力转向传授：出版《原则》《债务危机》《变化中的世界秩序》《国家如何破产》等书，并以动画短片《经济机器是怎样运行的》讲解债务周期。2022 年 10 月，桥水的控制权由他移交给运营董事会，完成历时十余年的传承。截至本条目更新之日（2026 年 12 月），他仍在世，并持续就债务、利率与市场公开发表看法。
+
+  life:
+    sections:
+      - id: early-years
+        title: 早年
+        period: 1949–1975
+        entries:
+          - id: born
+            date: "1949"
+            title: 出生
+            body: 生于 1949 年。《原则》第一部分第一章题为「我的探险召唤（1949—1967 年）」。他在纽约长岛一个中产社区长大，父亲是爵士乐手，母亲是家庭主妇。
+            sources: [principles-book, bw-our-founder]
+          - id: first-stock
+            date: 12 岁
+            title: 十二岁买进第一只股票
+            body: 在本地高尔夫球场当球童时，正值股市火热、人人谈股票，他用攒下的球童收入买进东北航空（Northeast Airlines）——「我听说过的唯一一家股价不到 5 美元的公司」。公司濒临破产时被收购，股价涨了两倍。
+            sources: [bw-our-founder]
+          - id: meditation
+            date: "1969"
+            title: 学习超觉冥想
+            body: 开始练习超觉冥想（Transcendental Meditation），他把自己的成功很大程度上归功于此。
+            sources: [bw-our-founder]
+          - id: college
+            date: "1971"
+            title: 大学毕业
+            body: 勉强考进长岛的 C.W. Post 学院，主修金融，以班上第一名毕业。
+            sources: [bw-our-founder]
+          - id: harvard
+            date: "1973"
+            title: 哈佛商学院 MBA
+            body: 大学毕业后直接进入哈佛商学院，1973 年取得 MBA；随后在两家华尔街公司短暂任职。
+            sources: [bw-our-founder]
+
+      - id: bridgewater-years
+        title: 桥水年代
+        period: 1975–2016
+        entries:
+          - id: founds-bridgewater
+            date: "1975"
+            title: 创办桥水
+            body: 在纽约的两居室公寓里创办桥水。
+            sources: [bw-our-founder, ep-about]
+          - id: wilton-barn
+            date: "1981"
+            title: 迁到威尔顿的谷仓
+            body: 把公司办公室搬到康涅狄格州威尔顿的一座谷仓。早年的桥水为机构投资者提供咨询并代为管理敞口，以商品与期货市场为主；他每天经电传向客户发送研究评论《桥水每日观察》（Bridgewater Daily Observations）。
+            sources: [bw-our-founder]
+          - id: world-bank
+            date: "1985"
+            title: 第一笔机构委托
+            body: 研究评论的质量为桥水赢得第一笔直接管理的机构资金——世界银行的 500 万美元账户，此后许多机构投资者相继委托。
+            sources: [bw-our-founder]
+          - id: time-100
+            date: "2012"
+            title: 入选《时代》百大影响力人物
+            body: 因其思想对全球宏观经济政策的影响，入选《时代》杂志「全球最具影响力的 100 人」。2016 年，《财富》杂志称桥水为美国第五「重要的私营公司」。
+            sources: [bw-our-founder]
+
+      - id: transition
+        title: 交接与著述
+        period: 2017–
+        entries:
+          - id: steps-down-ceo
+            date: "2017"
+            title: 卸任首席执行官
+            body: 卸任桥水首席执行官，此后的首要目标转为辅导他人、传授帮助过他的原则与工具。同年出版《原则：生活与工作》，并在 TED2017 发表演讲。
+            sources: [bw-our-founder, principles-book, ted-2017]
+          - id: big-debt-crises
+            date: "2018"
+            title: 《债务危机》
+            body: 为 2008 年金融危机十周年写成《应对大债务危机的原则》，分享他对债务危机如何运作的模板；读者订阅邮件即可免费获得 PDF。
+            sources: [principles-big-debt-crises]
+          - id: steps-down-cio
+            date: 2020 年夏
+            title: 卸任首席投资官
+            body: 桥水成立投资委员会，由格雷格·詹森、鲍勃·普林斯等人领导；他卸任首席投资官，转为辅导这一团队。
+            sources: [bw-our-founder, bw-completed-transition]
+          - id: changing-world-order
+            date: "2021"
+            title: 《变化中的世界秩序》
+            body: 出版《应对变化中的世界秩序的原则》，考察历史上主要帝国的兴衰。
+            sources: [ep-changing-world-order]
+          - id: steps-down-chairman
+            date: 2021 年底
+            title: 卸任董事长
+            body: 作为桥水最终母公司唯一董事，他把权力正式委托给运营董事会。
+            sources: [bw-our-founder, bw-new-leadership]
+          - id: co-ceos
+            date: 2022-01-03
+            title: 新任联席首席执行官
+            body: 运营董事会选任尼尔·巴尔·迪亚与马克·贝尔托利尼为联席首席执行官。公告由达里奥、普林斯、詹森与董事会主席迈克·麦加维克联名发出。
+            sources: [bw-new-leadership]
+          - id: transition-signed
+            date: 2022-02-14
+            title: 签署交接文件
+            body: 当晚签署具有法律约束力的文件，把桥水的控制权由他移交给运营董事会；他继续担任运营董事会成员与「首席投资官导师」，并主持自己的投资研究。
+            sources: [bw-transition-milestone]
+          - id: transition-complete
+            date: 2022-10-04
+            title: 交接完成
+            body: 桥水宣布交接全部完成，公司控制权归属运营董事会；他仍是公司有分量的股东。
+            sources: [bw-completed-transition]
+          - id: how-countries-go-broke
+            date: "2025"
+            title: 《国家如何破产》
+            body: 出版《国家如何破产：大周期》。他在官网自述，正在撰写最后一部书《投资与经济原则》。
+            sources: [ep-about, ep-how-countries-go-broke, bw-our-founder]
+          - id: still-speaking
+            date: 2026-11
+            title: 仍在公开发声
+            body: 2026 年 10–11 月，仍就美国债务、国债供给与利率、人工智能投资热等问题公开发表看法。
+            sources: [bi-2026-11]
+
+  philosophy:
+    intro: 以下各条依据桥水官网与他本人官网的表述整理，表述为本站概括；原话见「语录」与「文献」。
+    sections:
+      - id: principles
+        title: 原则
+        intro: 桥水官网《Our Founder》对他的方法所作的摘要。
+        entries:
+          - id: life-journey
+            title: 人生是认识自己天性的旅程
+            body: 人生是一段旅程：认识自己的天性，找到与之相符的道路。途中不断遇到的现实都能教会你一些东西；善于从中学习，是发挥潜力的关键。
+            sources: [bw-our-founder]
+          - id: machine
+            title: 现实像一部机器
+            body: 我们遇到的一切都是因果关系的结果；同类的事以略有不同的面貌反复发生，研究足够多的案例，就能看清背后的因果，并据此写出应对的原则。
+            sources: [bw-our-founder]
+          - id: explicit
+            title: 把原则写明并加以压力测试
+            body: 明确写出自己的原则、反复检验，能改善决策、提高成功的可能。
+            sources: [bw-our-founder]
+          - id: unknown
+            title: 如何对待未知比已知更重要
+            body: 如何处理你不知道的东西，远比你知道什么更重要。
+            sources: [bw-our-founder]
+          - id: idea-meritocracy
+            title: 创意择优
+            body: 以「有意义的工作与有意义的人际关系」为目标，以「极度求真与极度透明」为途径；最好的想法胜出，不论出自何人、不论职级高低。
+            sources: [bw-our-founder]
+
+      - id: investing
+        title: 投资方法
+        entries:
+          - id: timeless-universal
+            title: 追求永恒而普适的理解
+            body: 同样的事出于基本相同的原因一再发生，因此要研究尽可能多的案例——通常需要理解并模拟所有主要国家至少近百年的市场；过去发生过的大事，将来还可能发生。
+            sources: [bw-our-founder]
+          - id: systematic
+            title: 把原则写成算法
+            body: 投资原则被写成算法，经大量案例回测，做成计算机化的决策系统，与人的判断一同决定持仓。
+            sources: [bw-our-founder]
+          - id: risk
+            title: 风险管理至上
+            body: 在给定风险水平下追求最高回报，而非追求可能的最高回报；只要一段真正糟糕的时期，就足以把投资者淘汰出局。
+            sources: [bw-our-founder]
+          - id: alpha-beta
+            title: 分离阿尔法与贝塔
+            body: 把阿尔法与贝塔分开，并设计成可组合、可重构的收益流；由此发展出「全天候 / 风险平价」与由互不相关的阿尔法构成组合的「纯阿尔法」方法。
+            sources: [bw-our-founder]
+          - id: economic-machine
+            title: 经济是一部机器
+            body: 经济由无数简单的交易构成；推动经济的三股主要力量是生产率增长、短期债务周期与长期债务周期。
+            sources: [ep-economic-machine]
+
+  quotes:
+    inline_limit: 20
+    sections:
+      - id: on-principles
+        title: 论原则
+        entries:
+          - id: principles-are
+            text: 原则，是成功应对现实、从人生中得到你想要的东西的方法。
+            original: Principles are ways of successfully dealing with reality to get what you want out of life.
+            translator: 本站译
+            source: principles-home
+          - id: not-unique
+            text: 我在人生中取得的任何成功，都不是因为我有什么独特之处，而是因为一些原则——我相信任何人都能采用这些原则。
+            original: Whatever success I’ve had in life hasn’t been because of anything unique about me—it’s because of principles that I believe anyone can adopt.
+            translator: 本站译
+            source: principles-for-success
+          - id: harsh-reality
+            text: 要得到你想要的，就必须直面现实，尤其是严酷的现实。
+            original: To get what you want, you must confront reality, especially harsh reality.
+            translator: 本站译
+            source: principles-for-success
+            locator: 第 2 集「拥抱现实，应对现实」
+          - id: bad-things
+            text: 坏事总会降临到你身上。你如何应对它们，将决定你成功还是失败。
+            original: Bad things will happen to you. How you deal with them will determine whether you succeed or fail.
+            translator: 本站译
+            source: principles-for-success
+            locator: 第 4 集「深渊」
+
+      - id: on-work
+        title: 论组织
+        entries:
+          - id: idea-meritocracy
+            text: 一种创意择优的文化：以有意义的工作和有意义的人际关系为目标，以极度求真和极度透明为实现目标的途径。
+            original: an idea meritocracy in which meaningful work and meaningful relationships are the goals, and radical truthfulness and radical transparency are the ways of achieving the goals.
+            translator: 本站译
+            source: bw-our-founder
+            context: 桥水官网引述他为桥水文化设定的目标。
+
+      - id: on-markets
+        title: 论市场与历史
+        entries:
+          - id: first-stock
+            text: 那是我听说过的唯一一家股价不到 5 美元的公司。这当然是个愚蠢的理由，但我走了运：公司濒临破产时被收购，股价涨了两倍。
+            original: the only company that I ever heard of that was selling for less than $5 a share. This was a stupid rationale of course, but I got lucky as the company was nearing bankruptcy but got bought out, which led it to triple.
+            translator: 本站译
+            source: bw-our-founder
+            context: 回忆十二岁买进的第一只股票东北航空。
+          - id: capital-wars
+            text: 在大多数情况下，枪炮战争开打之前，先有经济战、技术战、地缘政治战与资本战交织升级。
+            original: in most cases, before there is a shooting war, there is a mix of escalating economic, technological, geopolitical, and capital wars.
+            translator: 本站译
+            source: cwo-capital-wars
+            locator: 原件第 1 页
+          - id: life-expectancy
+            text: 我们的目的，是让读者对历史上大规模死亡事件的类型与频率有个直观的认识，而不是编一份完整的目录。
+            original: Our goal here is to provide some color on the types and frequency of large death events through time as opposed to creating a complete catalogue.
+            translator: 本站译
+            source: cwo-life-expectancy
+            locator: 原件第 1 页
+
+  works:
+    sections:
+      - id: books
+        title: 著作
+        entries:
+          - id: principles
+            title: 原则：生活与工作
+            title_original: "Principles: Life & Work"
+            kind: 著作
+            date: "2017"
+            publisher: Simon & Schuster
+            description: 分「我的历程」「生活原则」「工作原则」三部分。中文版由中信出版社出版。
+            url: https://www.principles.com/
+          - id: big-debt-crises
+            title: 债务危机：我的应对原则
+            title_original: Principles for Navigating Big Debt Crises
+            kind: 著作
+            date: "2018"
+            description: 为 2008 年金融危机十周年而作；官网提供订阅后免费 PDF。
+            url: https://www.principles.com/big-debt-crises
+          - id: changing-world-order
+            title: 原则：应对变化中的世界秩序
+            title_original: "Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail"
+            kind: 著作
+            date: "2021"
+            description: 考察历史上主要帝国与储备货币的兴衰。
+            url: https://www.economicprinciples.org/the-changing-world-order
+          - id: how-countries-go-broke
+            title: 国家如何破产：大周期
+            title_original: "How Countries Go Broke: The Big Cycle"
+            kind: 著作
+            date: "2025"
+            url: https://www.economicprinciples.org/how-countries-go-broke
+
+      - id: media
+        title: 影像与演讲
+        entries:
+          - id: economic-machine-video
+            title: 经济机器是怎样运行的
+            title_original: How the Economic Machine Works
+            kind: 动画短片
+            description: 约 30 分钟的动画，讲解信贷、利率、加杠杆与去杠杆。
+            url: https://www.economicprinciples.org/how-the-economic-machine-works
+          - id: ted-2017
+            title: 如何打造一家最好的想法胜出的公司
+            title_original: How to build a company where the best ideas win
+            kind: 演讲
+            date: "2017"
+            publisher: TED
+            url: https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win
+          - id: principles-for-success
+            title: 成功的原则
+            title_original: Principles for Success
+            kind: 动画短片
+            description: 8 集、共约 30 分钟的动画系列。
+            url: https://www.principles.com/principles-for-success
+
+      - id: career
+        title: 机构与经历
+        entries:
+          - id: bridgewater
+            title: 桥水基金
+            title_original: Bridgewater Associates
+            kind: 机构
+            date: 1975–
+            description: 1975 年创办；他先后任首席执行官（至 2017 年）、首席投资官（至 2020 年夏）与董事长（至 2021 年底），2022 年 10 月完成控制权移交。
+            url: https://www.bridgewater.com/our-founder
+          - id: daily-observations
+            title: 桥水每日观察
+            title_original: Bridgewater Daily Observations
+            kind: 研究评论
+            description: 早年经电传发给客户的每日研究评论，延续至今。
+            sources: [bw-our-founder]
+
+  sources:
+    sections:
+      - id: primary
+        title: 一手文献
+        entries:
+          - id: bw-our-founder
+            title: Our Founder
+            author: Bridgewater Associates
+            publisher: 桥水官网
+            url: https://www.bridgewater.com/our-founder
+            kind: 机构官网
+            primary: true
+            accessed: 2026-12-08
+          - id: bw-new-leadership
+            title: Bridgewater’s New Leadership
+            author: Ray Dalio, Bob Prince, Greg Jensen, Mike McGavick
+            publisher: 桥水官网
+            date: 2022-01-03
+            url: https://www.bridgewater.com/people/bridgewaters-new-leadership
+            kind: 公司公告
+            primary: true
+          - id: bw-transition-milestone
+            title: Bridgewater’s Transition Milestone
+            publisher: 桥水官网
+            date: 2022-02-15
+            url: https://www.bridgewater.com/people/bridgewaters-transition-milestone
+            kind: 公司公告
+            primary: true
+          - id: bw-completed-transition
+            title: Bridgewater’s Completed Transition
+            publisher: 桥水官网
+            date: 2022-10-04
+            url: https://www.bridgewater.com/people/bridgewaters-completed-transition
+            kind: 公司公告
+            primary: true
+          - id: ep-about
+            title: Ray Dalio（About）
+            publisher: economicprinciples.org（达里奥官网）
+            url: https://www.economicprinciples.org/about
+            kind: 本人官网
+            primary: true
+            accessed: 2026-12-08
+          - id: principles-home
+            title: Principles by Ray Dalio
+            publisher: principles.com（达里奥官网）
+            url: https://www.principles.com/
+            kind: 本人官网
+            primary: true
+          - id: principles-book
+            title: "Principles: Life & Work"
+            author: Ray Dalio
+            publisher: Simon & Schuster
+            date: "2017"
+            url: https://www.principles.com/
+            kind: 著作
+            primary: true
+          - id: principles-big-debt-crises
+            title: Principles for Navigating Big Debt Crises
+            author: Ray Dalio
+            date: "2018"
+            url: https://www.principles.com/big-debt-crises
+            kind: 著作
+            primary: true
+          - id: principles-for-success
+            title: Principles for Success
+            author: Ray Dalio
+            publisher: principles.com
+            url: https://www.principles.com/principles-for-success
+            kind: 动画短片
+            primary: true
+          - id: ep-economic-machine
+            title: How the Economic Machine Works
+            author: Ray Dalio
+            publisher: economicprinciples.org
+            url: https://www.economicprinciples.org/how-the-economic-machine-works
+            kind: 动画短片与研究文章
+            primary: true
+          - id: ep-changing-world-order
+            title: Principles for Dealing with the Changing World Order
+            author: Ray Dalio
+            publisher: economicprinciples.org
+            url: https://www.economicprinciples.org/the-changing-world-order
+            kind: 著作
+            primary: true
+          - id: ep-how-countries-go-broke
+            title: "How Countries Go Broke: The Big Cycle"
+            author: Ray Dalio
+            publisher: economicprinciples.org
+            url: https://www.economicprinciples.org/how-countries-go-broke
+            kind: 著作
+            primary: true
+          - id: cwo-capital-wars
+            title: Capital Wars from 1600 to the Present
+            author: Ray Dalio
+            publisher: economicprinciples.org
+            date: 2021-11
+            url: https://www.economicprinciples.org/downloads/cwo-a-deeper-look-at-capital-wars.pdf
+            kind: 研究附录
+            primary: true
+          - id: cwo-life-expectancy
+            title: Largest Events Driving Changes to Life Expectancy Through Time
+            author: Ray Dalio
+            publisher: economicprinciples.org
+            date: 2021-11
+            url: https://www.economicprinciples.org/downloads/cwo-large-drivers-of-life-expectancy-through-time.pdf
+            kind: 研究附录
+            primary: true
+
+      - id: talks
+        title: 演讲与访谈
+        entries:
+          - id: ted-2017
+            title: How to build a company where the best ideas win
+            author: Ray Dalio
+            publisher: TED
+            date: "2017"
+            url: https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win
+            kind: 演讲
+
+      - id: media
+        title: 报道
+        entries:
+          - id: bi-2026-11
+            title: Ray Dalio says the midterms present new challenges that will rattle markets
+            publisher: Business Insider
+            date: 2026-11-10
+            url: https://businessinsider.com/billionaire-ray-dalio-midterms-bond-market-yields-us-debt-2026-11
+            kind: 报道
+            note: 用于核实截至 2026 年 12 月的在世与公开活动状况。
+            accessed: 2026-12-08
