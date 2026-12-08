@@ -5,8 +5,11 @@
    - 倾斜：封面随指针轻微倾斜（vanilla-tilt，MIT）
    - 浮现：记录进入视口时轻轻上浮（CSS 滚动驱动动画）
    ========================================================= */
-.spot { position: relative; }
+.spot { position: relative; isolation: isolate; }
 .spot > a { position: relative; z-index: 1; }
+/* 整张卡片即链接（如首页「纪念」卡 a.mem-card.spot）：光晕垫在最底层，卡片内容一律浮于其上 */
+.spot::before { z-index: 0; }
+.spot > * { position: relative; z-index: 1; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .spot::before {
     content: "";
