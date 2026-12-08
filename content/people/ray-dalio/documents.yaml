@@ -1,0 +1,146 @@
+# 文献目录：达里奥本人在官网公开的著作、研究与附录。
+# 原件链接均指向 economicprinciples.org / principles.com（达里奥官网）；PDF 不入仓库。
+# 有全文的条目在 documents/<id>.md；其余先行编目，全文随后刊出。
+intro: 达里奥公开发表的著作、研究文章与书籍附录，按类别编目。已刊全文的篇目点开即是中文全文，可一键切换中英对照；其余篇目先列原件，中文全文敬请期待。
+sections:
+- id: cwo-appendix
+  title: 《变化中的世界秩序》附录
+  intro: 2021 年随《应对变化中的世界秩序的原则》在官网公开的补充研究。
+  entries:
+  - id: capital-wars
+    date: 2021-11
+    year: '2021'
+    title: 1600 年至今的资本战
+    title_original: Capital Wars from 1600 to the Present
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/cwo-a-deeper-look-at-capital-wars.pdf
+    pages: 5
+    format: PDF
+    featured: true
+    summary: '达里奥考察 1600 年以来的大国冲突后发现：枪炮战争之前，往往先有经济、技术、地缘政治与资本战的交织升级。本篇把资本战的手段归为三类——冻结或没收资产、封锁资本市场准入、禁运与封锁——按轻重分级，并以一览表汇总 38 个历史案例，再逐一简述一战、二战、古巴、苏伊士、石油禁运、荷兰帝国、拿破仑战争、1812 年战争与美国内战等主要案例。'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: life-expectancy-events
+    date: 2021-11
+    year: '2021'
+    title: 推动人类预期寿命变化的重大事件
+    title_original: Largest Events Driving Changes to Life Expectancy Through Time
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/cwo-large-drivers-of-life-expectancy-through-time.pdf
+    pages: 3
+    format: PDF
+    summary: '书中以图表呈现预期寿命的长期变化，本篇列出推动其起伏的 37 起重大战争、饥荒、内乱与大流行病，注明时间、地区与死亡人数。作者说明清单必然不完整，意在呈现大规模死亡事件的类型与频率。'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: cwo-citations
+    year: '2021'
+    title: 《变化中的世界秩序》引文与参考书目
+    title_original: "The Changing World Order: Citations and Bibliography"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/cwo-citations-and-bibliography.pdf
+    pages: 78
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+
+- id: research
+  title: 研究文章
+  intro: 达里奥官网「Economic Machine」页所列研究文章。
+  entries:
+  - id: how-the-economic-machine-works
+    title: 经济机器是怎样运行的：加杠杆与去杠杆
+    title_original: "Economic Principles: How the Economic Machine Works / Leveragings and Deleveragings"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 110
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+  - id: paradigm-shifts
+    year: '2019'
+    title: 范式转移
+    title_original: Paradigm Shifts
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/Paradigm-Shifts.pdf
+    pages: 45
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+  - id: mp3-mmt
+    year: '2019'
+    title: 是时候更仔细地审视「第三种货币政策」与「现代货币理论」了
+    title_original: It’s Time to Look More Carefully at “Monetary Policy 3 (MP3)” and “Modern Monetary Theory (MMT)”
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/MMT_%20MP3_MK.pdf
+    pages: 20
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+  - id: two-economies
+    year: '2017'
+    title: 两个经济体：前 40% 与后 60%
+    title_original: "Our Biggest Economic, Social, and Political Issue — The Two Economies: The Top 40% and the Bottom 60%"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/bwam102317.pdf
+    pages: 15
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+  - id: populism
+    year: '2017'
+    title: 民粹主义：一种现象
+    title_original: "Populism: The Phenomenon"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/bw-populism-the-phenomenon.pdf
+    pages: 61
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+  - id: ubi-primer
+    title: 全民基本收入简介
+    title_original: Primer on Universal Basic Income
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/Primer-on-Universal-Basic-Income.pdf
+    pages: 7
+    format: PDF
+    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+
+- id: books
+  title: 著作
+  intro: 书籍全文受版权保护，此处只列官网页面；《债务危机》官网提供订阅后免费 PDF。
+  entries:
+  - id: principles-life-and-work
+    year: '2017'
+    title: 原则：生活与工作
+    title_original: "Principles: Life & Work"
+    author: Ray Dalio
+    publisher: Simon & Schuster
+    url: https://www.principles.com/
+    format: 图书
+    rights: 版权归作者与出版方所有；本站仅作编目并链接官网。
+  - id: big-debt-crises
+    year: '2018'
+    title: 债务危机：我的应对原则
+    title_original: Principles for Navigating Big Debt Crises
+    author: Ray Dalio
+    url: https://www.principles.com/big-debt-crises
+    format: 图书 / PDF
+    rights: 版权归作者所有；本站仅作编目并链接官网。
+  - id: changing-world-order
+    year: '2021'
+    title: 原则：应对变化中的世界秩序
+    title_original: "Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail"
+    author: Ray Dalio
+    publisher: Simon & Schuster
+    url: https://www.economicprinciples.org/the-changing-world-order
+    format: 图书
+    rights: 版权归作者与出版方所有；本站仅作编目并链接官网。
+  - id: how-countries-go-broke
+    year: '2025'
+    title: 国家如何破产：大周期
+    title_original: "How Countries Go Broke: The Big Cycle"
+    author: Ray Dalio
+    publisher: Simon & Schuster
+    url: https://www.economicprinciples.org/how-countries-go-broke
+    format: 图书
+    rights: 版权归作者与出版方所有；本站仅作编目并链接官网。
