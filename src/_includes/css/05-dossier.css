@@ -65,7 +65,7 @@
   line-height: var(--lh-meta);
   color: var(--ink-3);
 }
-.portrait .credit { display: block; margin-top: var(--s1); }
+.portrait .credit { display: block; margin-top: var(--s1); white-space: normal; overflow-wrap: anywhere; }
 
 /* ---- 目次 ---- */
 .contents-list {
