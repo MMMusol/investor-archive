@@ -57,7 +57,7 @@ sections:
     url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
     pages: 110
     format: PDF
-    summary: '全书分三部分：第一部分「经济成功的公式」、第二部分「各国经济健康指数及其预示的前景」（20 国，计算机生成的评述）、附录 A「各量表详解」与附录 B「指标清单」；导言所列第三部分「过去 500 年间各经济体的兴衰」未收入本 PDF。全书按章分篇阅读，见本栏各篇；尚未刊出的章节可经「查看原页」阅读原件。'
+    summary: '全书分三部分：第一部分「经济成功的公式」（原件第 24–41 页）、第二部分「各国经济健康指数及其预示的前景」（20 国，计算机生成的评述，第 42–83 页）、附录 A「各量表详解」（第 84–128 页）与附录 B「指标清单」（第 129–132 页）；导言所列第三部分「过去 500 年间各经济体的兴衰」未收入本 PDF。全书按章分篇阅读：已译导言与第一部分全部 6 节，共 7 篇，见本栏；尚缺第二部分、附录 A 与附录 B，可先经「查看原页」阅读原件。'
     rights: 原件版权归作者所有；本站据官网公开 PDF 分篇翻译。
   - id: productivity-reform-01-introduction
     year: '2017'
@@ -103,6 +103,39 @@ sections:
     pages: 4
     format: PDF
     summary: '以简单逻辑设定权重（生产率 65%、负债 35%），不做数据拟合；综合指标与 20 国随后 10 年增长的相关性为 86%，三分之二的预测误差在 1 个百分点以内。附权重与相关性总表。（原件第 29–32 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: productivity-reform-05-projections
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（四）：预测
+    title_original: "Part 1: Projections"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 2
+    format: PDF
+    summary: '20 国未来 10 年实际 GDP 增长的综合估计（经误差调整与未经误差调整两组数值照录原件）：印度约 7%，中国略高于 4%，美国 1.6%–1.9%，南欧垫底；并解释「误差调整」的做法。（原件第 33–34 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: productivity-reform-06-estimates
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（五）：我们的估计是怎样得出的
+    title_original: "Part 1: How We Came to Our Estimates"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 3
+    format: PDF
+    summary: 'GDP 增长拆为劳动年龄人口变化与每名劳动者增长两部分；列出每名劳动者增长的综合估计，以及生产率估计、负债估计两幅图的国家次序。（原件第 35–37 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: productivity-reform-07-productivity-gauge
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（六）：生产率与竞争力的衡量
+    title_original: "Part 1: Productivity and Competitiveness Measures; Our Productivity Gauge"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 4
+    format: PDF
+    summary: '竞争力取决于国民的价值相对于其成本；生产率量表由性价比（教育、劳动生产率、勤奋、投资）与文化（自立、享受生活与追求成就、创新与商业精神、官僚主义、腐败、法治）构成，附相关性与权重表，并评述印度、中国、欧洲、日本等。（原件第 38–41 页）'
     rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
 - id: research
   title: 研究文章
