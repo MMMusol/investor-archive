@@ -4,6 +4,14 @@
 # 字段：date（YYYY-MM-DD）、title（可选）、text（支持行内 Markdown）、links（可选）
 
 entries:
+  - date: 2026-12-09
+    title: 达里奥《生产率与结构性改革》分篇全文（首批）
+    text: 达里奥官网以「Productivity and Structural Reform」为题公开的 110 页 PDF（文件名沿用 how_the_economic_machine_works，2017），按原件章节分篇译出中英对照全文，首批 3 篇：导言、第一部分「经济成功的公式」的生产率与负债两节，均为本站翻译。原编目条目更正为该书「全书」条目，其余章节陆续刊出。
+    links:
+      - label: 导言
+        url: /people/ray-dalio/documents/productivity-reform-01-introduction/
+      - label: 文献库
+        url: /people/ray-dalio/documents/
   - date: 2026-12-08
     title: 刊出第二位人物条目：瑞·达里奥
     text: 桥水基金创始人瑞·达里奥（1949– ，在世）条目上线：简介、生平时间线 19 条、理念与方法 10 条、语录 8 条（均附英文原文与出处）、经历与作品 9 条、来源 16 条，肖像采用维基共享资源 CC BY 2.0 照片。文献库编目 13 份，其中《1600 年至今的资本战》《推动人类预期寿命变化的重大事件》两篇为本站翻译的中英全文，其余附官网原件链接、全文敬请期待。另修正首页「纪念」卡片悬停时光晕遮住文字的问题。
