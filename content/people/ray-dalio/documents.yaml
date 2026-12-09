@@ -43,19 +43,60 @@ sections:
     format: PDF
     rights: 原件版权归作者所有；本站仅作编目并链接原址。
 
-- id: research
-  title: 研究文章
-  intro: 达里奥官网「Economic Machine」页所列研究文章。
+- id: productivity-reform
+  title: 生产率与结构性改革
+  period: '2017'
+  intro: 达里奥官网「Economic Machine」页以「Productivity and Structural Reform」为题提供的 110 页 PDF（文件名沿用 how_the_economic_machine_works，版权页署 2017 年；原件页码 24–133，为《经济原则》汇编的第二部分）。本站按原件章节分篇翻译，陆续刊出。
   entries:
   - id: how-the-economic-machine-works
-    title: 经济机器是怎样运行的：加杠杆与去杠杆
-    title_original: "Economic Principles: How the Economic Machine Works / Leveragings and Deleveragings"
+    year: '2017'
+    title: 生产率与结构性改革：国家为何成功或失败（全书）
+    title_original: "Productivity and Structural Reform: Why Countries Succeed & Fail, and What Should Be Done So Failing Countries Succeed"
     author: Ray Dalio
     publisher: economicprinciples.org
     url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
     pages: 110
     format: PDF
-    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+    summary: '全书分三部分：第一部分「经济成功的公式」、第二部分「各国经济健康指数及其预示的前景」（20 国，计算机生成的评述）、附录 A「各量表详解」与附录 B「指标清单」；导言所列第三部分「过去 500 年间各经济体的兴衰」未收入本 PDF。全书按章分篇阅读，见本栏各篇；尚未刊出的章节可经「查看原页」阅读原件。'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 分篇翻译。
+  - id: productivity-reform-01-introduction
+    year: '2017'
+    title: 生产率与结构性改革 · 导言
+    title_original: "Productivity and Structural Reform — Introduction"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 1
+    format: PDF
+    summary: '导言：以 19 个量表、81 项指标编制 20 国「经济健康指数」，预测未来 10 年实际 GDP 增长；主张像医生看待人体那样，以分析而非意识形态的眼光看待经济，并交代全书三部分的结构。（原件第 24 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: productivity-reform-02-formula
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（一）：经济成功的公式与生产率
+    title_original: "Part 1: The Formula for Economic Success — Productivity"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 3
+    format: PDF
+    summary: '第一部分开篇：经济健康的决定因素永恒而普适；增长的大变化约三分之二由生产率、三分之一由负债驱动；生产率取决于性价比与「生产成本套利」，文化（自立、享受生活与成就、创新、官僚、腐败、法治）是最大驱动因素之一。（原件第 25–27 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+  - id: productivity-reform-03-indebtedness
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（二）：负债程度与人性
+    title_original: "Part 1: The Formula for Economic Success — Indebtedness; Human Nature"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 2
+    format: PDF
+    summary: '债务周期如何围绕生产率趋势造成起伏；何种债务与货币条件预示未来 10 年增长更快；以及由贫而富、由富转衰的心理周期。（原件第 27–28 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
+
+- id: research
+  title: 研究文章
+  intro: 达里奥官网「Economic Machine」页所列研究文章。
+  entries:
   - id: paradigm-shifts
     year: '2019'
     title: 范式转移
