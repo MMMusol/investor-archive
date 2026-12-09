@@ -1,0 +1,13 @@
+# 网址迁移登记：旧网址改动后，在此登记 from（旧）→ to（新），构建时为每条生成静态跳转页。
+# 跳转页带 meta refresh、canonical、noindex 与保留 #锚点的脚本，不进 sitemap。
+# 规则：两端都写站内路径（不含 /investor-archive/ 之类的子路径前缀），以 / 开头、以 / 结尾；
+# from 不得仍是现有页面；to 必须存在（或是另一条跳转的起点，会自动拉直）。登记后不要删除，以免旧链接失效。
+#
+# 字段：from、to、title（新页面标题，显示在跳转页的兜底链接上，可选）、date（迁移日期）、note（说明，可选）
+
+redirects:
+  - from: /people/ray-dalio/documents/how-the-economic-machine-works/
+    to: /people/ray-dalio/documents/productivity-and-structural-reform/
+    title: 生产率与结构性改革：国家为何成功或失败（全书）
+    date: 2026-12-09
+    note: 全书条目原沿用原件 PDF 文件名作 id，更正为与书名对应的 id。
