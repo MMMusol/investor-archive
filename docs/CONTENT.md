@@ -232,6 +232,28 @@ memorial:
 
 肖像与封面放在 `content/media/people/<slug>/`。用 git 推送时可直接放 JPG/PNG；若经只能写文本的接口同步，可把 JPG 以 base64 包进同名 SVG（现有巴菲特的肖像与封面即如此），页面用法完全相同。肖像务必写明来源与授权（`credit`、`source_url`、`license`），优先使用公有领域或开放授权的图片。
 
+## 网址迁移（跳转）
+
+网址一经发布原则上不改。确需更改（如改正文献 id、人物 slug）时：
+
+1. 在内容文件里改成新 id，并更新站内所有引用（companion、刊记 links 等）。
+2. 在 `content/redirects.yaml` 登记一条：
+
+```yaml
+redirects:
+  - from: /people/ray-dalio/documents/how-the-economic-machine-works/   # 旧网址
+    to: /people/ray-dalio/documents/productivity-and-structural-reform/  # 新网址
+    title: 生产率与结构性改革：国家为何成功或失败（全书）               # 可选，显示在兜底链接上
+    date: 2026-12-09
+```
+
+构建时 `src/redirect.njk` 为每条生成一张静态跳转页（放在旧网址处）：`meta refresh` 与 `location.replace` 脚本跳到新地址（自动带子路径前缀，脚本保留 `#锚点` 与查询串），并有 `canonical`、`noindex` 与一条「此页已移至……」的可点击链接兜底。跳转页不进 sitemap，也不进站内集合。
+
+- 两端都写站内路径，不含 `/investor-archive/` 之类的子路径前缀，以 `/` 开头和结尾。
+- `npm run check`：`from` 若仍是现有页面、`to` 若不存在、重复或成环，都会报错；链式跳转（A→B→C）会自动拉直为 A→C。
+- `npm run check:links`：核对每张跳转页的目标存在，并把站内仍指向旧地址的链接列为错误。
+- 已登记的跳转不要删除，以免外部旧链接失效。
+
 ## 六、日常操作
 
 ### 新增一位人物
