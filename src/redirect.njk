@@ -1,0 +1,29 @@
+---js
+{
+  pagination: { data: "archive.redirects", size: 1, alias: "r" },
+  permalink: "{{ r.from }}",
+  eleventyExcludeFromCollections: true,
+  noindex: true
+}
+---
+{#- 网址迁移的静态跳转页：由 content/redirects.yaml 生成，不进 sitemap 与站内集合。
+    meta refresh 兜底（无脚本时），脚本优先并保留 #锚点；可点击链接供以上都失效时使用。 -#}
+{%- set site = archive.site -%}
+{%- set target = r.to | htmlBaseUrl -%}
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>此页已移至新地址 · {{ site.title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ r.to | absoluteUrl(site.url) }}">
+  {#- meta refresh 的 url 会被 HtmlBasePlugin 自动加子路径前缀，故此处写站内路径；脚本里的字符串不会被处理，故用 htmlBaseUrl。 -#}
+  <meta http-equiv="refresh" content="0; url={{ r.to }}">
+  <script>location.replace({{ target | json | safe }} + location.search + location.hash);</script>
+  <style>body{font:16px/1.7 system-ui,sans-serif;max-width:36rem;margin:20vh auto;padding:0 1.5rem;color:#1b1a18;background:#f6f3ec}a{color:inherit}</style>
+</head>
+<body data-redirect-from="{{ r.from }}" data-redirect-to="{{ r.to }}">
+  <p>此页已移至<a href="{{ r.to }}">{{ ("「" + r.title + "」") if r.title else target }}</a>，正在跳转……</p>
+</body>
+</html>
