@@ -93,6 +93,17 @@ sections:
     summary: '债务周期如何围绕生产率趋势造成起伏；何种债务与货币条件预示未来 10 年增长更快；以及由贫而富、由富转衰的心理周期。（原件第 27–28 页）'
     rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
 
+  - id: productivity-reform-04-growth-formula
+    year: '2017'
+    title: 生产率与结构性改革 · 第一部分（三）：未来增长的公式
+    title_original: "Part 1: A Formula for Future Growth"
+    author: Ray Dalio
+    publisher: economicprinciples.org
+    url: https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf
+    pages: 4
+    format: PDF
+    summary: '以简单逻辑设定权重（生产率 65%、负债 35%），不做数据拟合；综合指标与 20 国随后 10 年增长的相关性为 86%，三分之二的预测误差在 1 个百分点以内。附权重与相关性总表。（原件第 29–32 页）'
+    rights: 原件版权归作者所有；本站据官网公开 PDF 翻译，供学习研究。
 - id: research
   title: 研究文章
   intro: 达里奥官网「Economic Machine」页所列研究文章。
