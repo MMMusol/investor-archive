@@ -21,9 +21,9 @@ As we started digging into the different measures that countries have taken, we 
 2. **Blocking Capital Market Access:** Preventing a country from accessing your country’s capital markets, either for accessing capital (such as by blocking debt or equity issuance in your country), or for investing in your country (such as policies to block inbound investment from rival countries). This can also take the form of either withholding ongoing lending or coordinating sales of a country’s assets, with the non-economic purpose of weakening them or coercing particular behaviors.
 3. **Embargoes/Blockades:** Blocking trade in goods or services, either with your own country or in some cases with neutral third parties, for the purpose of weakening the targeted country. This can involve blocking imports of key supplies (such as occurred with the US embargo of oil to Japan in the lead-up to WWII) or blocking exports from the targeted country that represent significant income to that country (such as occurred in France’s blockade of the UK in the Napoleonic Wars).[^1]
 
-1. **冻结／没收资产**：阻止敌国或对手使用、出售其持有的海外资产。轻者针对一国的特定群体冻结资产（如美国目前对伊朗革命卫队的制裁），重者单方面赖债，乃至直接没收一国的资产。
-2. **封锁资本市场准入**：不让一国进入本国资本市场——既不让它在本国融资（如禁止其在本国发行债券或股票），也不让它在本国投资（如出台政策阻止对手国家的入境投资）。形式也可以是停止持续的放贷，或协同抛售一国的资产，目的并非经济上的，而是削弱对方或迫使其采取特定行为。
-3. **禁运／封锁**：阻断商品或服务贸易——与本国的贸易，有时也包括与中立第三方的贸易——以削弱目标国。可以是阻止关键物资的进口（如二战前夕美国对日本的石油禁运），也可以是阻断目标国赖以取得大笔收入的出口（如拿破仑战争中法国对英国的封锁）。[^1]
+1) **冻结／没收资产**：阻止敌国或对手使用、出售其持有的海外资产。轻者针对一国的特定群体冻结资产（如美国目前对伊朗革命卫队的制裁），重者单方面赖债，乃至直接没收一国的资产。
+2) **封锁资本市场准入**：不让一国进入本国资本市场——既不让它在本国融资（如禁止其在本国发行债券或股票），也不让它在本国投资（如出台政策阻止对手国家的入境投资）。形式也可以是停止持续的放贷，或协同抛售一国的资产，目的并非经济上的，而是削弱对方或迫使其采取特定行为。
+3) **禁运／封锁**：阻断商品或服务贸易——与本国的贸易，有时也包括与中立第三方的贸易——以削弱目标国。可以是阻止关键物资的进口（如二战前夕美国对日本的石油禁运），也可以是阻断目标国赖以取得大笔收入的出口（如拿破仑战争中法国对英国的封锁）。[^1]
 
 All three of these levers can take more and less severe forms, as we show in the following diagram. When looking at past cases, particularly recent ones, we generally see a range of levers employed at once (such as simultaneously restricting some trade and engaging in highly targeted asset freezes). And the most severe levers—such as completely cutting a country off from your financial system or freezing all its assets abroad—typically comes after a longer period of tit-for-tat escalation (as occurred with the US and Japan in the lead-up to WWII) or comes in response to a major crisis/provocation from the targeted country (such as the Russian annexation of Crimea).
 
