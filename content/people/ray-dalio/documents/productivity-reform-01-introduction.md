@@ -25,6 +25,6 @@ This study is presented in three parts:
 - In Part 2, “Economic Health Indices by Country, and the Prognoses That They Imply,” we show each of the 20 countries’ economic health indices by component and aggregated, and how these lead to the projected growth over the next 10 years. In this section you can see a synthesis for each country based on an objective review of each of the indicators and their relative importance. Because our understanding has been completely systematized, there is no qualitative judgment used in describing these estimates. In fact, the texts have been computer generated.
 - In Part 3, “The Rises and Declines of Economies Over the Last 500 Years,” we look at how different countries’ shares of the world economy have changed over the last 500 years and why these changes have occurred.
 
-- 第一部分「经济成功的公式」：回溯 70 年，说明各国生产率与负债程度的指标如何本可以预测其随后 10 年的增长率，以及如何用这些经济健康指标来预测、并塑造一国的长期经济健康。只要知道 a）各项生产率指标——例如受过教育的人的成本、政府官僚主义的程度、体制中的腐败程度、人们看重工作还是享受生活等——与 b）随后 10 年经济结果之间的联系，决策者就能决定如何改变这些决定因素，从而影响长期结果。
-- 第二部分「各国经济健康指数及其预示的前景」：逐一列出 20 个国家的经济健康指数（分项与汇总），以及这些指数如何推出未来 10 年的预期增长。在这一部分，你可以看到依据对每项指标及其相对重要性的客观审视，为每个国家所做的综合评述。由于我们的认识已经完全系统化，描述这些估计时没有掺入任何定性判断。事实上，这些文字是由计算机生成的。
-- 第三部分「过去 500 年间各经济体的兴衰」：考察过去 500 年里各国在世界经济中所占份额的变化，以及这些变化为何发生。
+* 第一部分「经济成功的公式」：回溯 70 年，说明各国生产率与负债程度的指标如何本可以预测其随后 10 年的增长率，以及如何用这些经济健康指标来预测、并塑造一国的长期经济健康。只要知道 a）各项生产率指标——例如受过教育的人的成本、政府官僚主义的程度、体制中的腐败程度、人们看重工作还是享受生活等——与 b）随后 10 年经济结果之间的联系，决策者就能决定如何改变这些决定因素，从而影响长期结果。
+* 第二部分「各国经济健康指数及其预示的前景」：逐一列出 20 个国家的经济健康指数（分项与汇总），以及这些指数如何推出未来 10 年的预期增长。在这一部分，你可以看到依据对每项指标及其相对重要性的客观审视，为每个国家所做的综合评述。由于我们的认识已经完全系统化，描述这些估计时没有掺入任何定性判断。事实上，这些文字是由计算机生成的。
+* 第三部分「过去 500 年间各经济体的兴衰」：考察过去 500 年里各国在世界经济中所占份额的变化，以及这些变化为何发生。
