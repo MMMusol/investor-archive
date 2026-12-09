@@ -5,6 +5,12 @@
 
 entries:
   - date: 2026-12-09
+    title: 达里奥研究文章中英全文：《全民基本收入简介》
+    text: 《全民基本收入简介》（7 页）刊出中英对照全文（本站译），两张数据表照录原件数值，图表以中文说明图题。另修正列表排版：中英两段同为列表时曾被合成一段、英文列表误入中文栏，已改正（《1600 年至今的资本战》《生产率与结构性改革 · 导言》同步更正）。
+    links:
+      - label: 全民基本收入简介
+        url: /people/ray-dalio/documents/ubi-primer/
+  - date: 2026-12-09
     title: 文献网址更正
     text: 达里奥《生产率与结构性改革》全书条目的网址改为 /people/ray-dalio/documents/productivity-and-structural-reform/，旧网址（沿用原件 PDF 文件名的 how-the-economic-machine-works）自动跳转到新地址，锚点保留。同时新增通用的网址迁移登记 content/redirects.yaml。
     links:
