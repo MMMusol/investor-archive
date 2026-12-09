@@ -188,7 +188,8 @@ sections:
     url: https://www.economicprinciples.org/downloads/Primer-on-Universal-Basic-Income.pdf
     pages: 7
     format: PDF
-    rights: 原件版权归作者所有；本站仅作编目并链接原址。
+    summary: '达里奥官网「Economic Machine」页所列的一份简报（原件未署作者与日期）。介绍全民基本收入的四个特征（全民、无条件、基本、长期），各国试点与知名支持者，正反两方的主要论点，以往无条件现金转移支付实验的发现（发达国家工作投入略降、发展中国家储蓄投资增加），并粗算在美国实施的成本：按每人每年 12,000 美元计约 3.9 万亿美元，相当于 GDP 的 21%。'
+    rights: 原件版权归原作者所有；本站据官网公开 PDF 翻译，供学习研究。
 
 - id: books
   title: 著作
